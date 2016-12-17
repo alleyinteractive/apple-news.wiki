@@ -3,8 +3,8 @@
 Welcome to the Apple News wiki. Looking for one of the following?
 
 1. [Installation](installation)
- 1. Automatic
- 2. Manual
+ 1. [Automatic](installation#automatic-installation)
+ 2. [Manual](installation#manual-installation)
 1. [Configuration](configuration)
  1. Getting Started
  1. API Settings
