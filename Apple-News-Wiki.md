@@ -1,5 +1,3 @@
-# Apple News Wiki
-
 Welcome to the Apple News wiki. Looking for one of the following?
 
 1. [Installation](installation)
