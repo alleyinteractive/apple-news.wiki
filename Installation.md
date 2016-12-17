@@ -1,5 +1,3 @@
-# Installation
-
 There are two ways to install the plugin, automatically or manually.
 
 ## Automatic Installation
