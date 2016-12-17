@@ -11,7 +11,7 @@ There are two ways to install the plugin, automatically or manually.
 
 ## Manual Installation
 
-1. Download the plugin from either WordPress.org or github.
+1. Download the plugin from either [WordPress.org](https://wordpress.org/plugins/publish-to-apple-news/) or [github](/alleyinteractive/apple-news/archive/master.zip).
 1. Unzip the file after the download completes.
 1. Upload the entire folder into your WordPress plugins directory, which is usually located in wp-content/plugins.
 1. Log into your WordPress dashboard, which is usually located at /wp-admin.
