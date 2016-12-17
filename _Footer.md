@@ -1,0 +1,1 @@
+For support, please visit the [WordPress.org support forum](https://wordpress.org/support/plugin/publish-to-apple-news) or [file an issue](https://github.com/alleyinteractive/apple-news/issues) in github.
