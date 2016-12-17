@@ -4,7 +4,7 @@ Welcome to the Apple News wiki. Looking for one of the following?
 
 1. [Installation](installation)
 1. [Configuration](configuration)
-11. General Settings
+a. general
 1. [Usage](usage)
 1. [Contributing](contributing)
 1. [Changelog](changelog)
