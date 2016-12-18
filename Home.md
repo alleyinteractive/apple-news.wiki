@@ -16,7 +16,7 @@ Welcome to the Apple News wiki. Looking for one of the following?
  1. [Publishing and managing articles from the Apple News list](usage#publishing-and-managing-articles-from-the-apple-news-list)
  1. [Publishing from the post edit screen](usage#publishing-from-the-post-edit-screen)
  1. [Tips](usage#tips)
- 1. [Action and filter hooks](usage#action-and-filter-hooks)
  1. [Troubleshooting](usage#troubleshooting)
+1. [Action and filter hooks](action-and-filter-hooks)
 1. [Contributing](contributing)
 1. [Changelog](changelog)
