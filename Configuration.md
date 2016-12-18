@@ -117,6 +117,8 @@ Headings are used for `<h1>` through `<h6>` tags that are present in your conten
 **Header 5 font size**
  
 **Header 6 font size**
+
+Read more about formatting headings in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Heading.html#//apple_ref/doc/uid/TP40015408-CH19-SW1).
  
 ###Pull quote
 
@@ -128,18 +130,23 @@ Pull quotes are a block of text that can appear in the middle of your article to
 
 **Pull quote color**
 
-Pull quote also have a top and bottom border to make them stand out from the content.
+Pull quotes also have a top and bottom border to make them stand out from the content.
  
 **Pull quote border color**
  
-**Pull quote border style**
+**Pull quote border style**: can be solid, dashed or dotted.
 
 **Pull quote border width**
  
-**Pull quote transformation**
+**Pull quote transformation**: this can automatically uppercase the pull quote content.
+
+Read more about formatting pull quotes in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Pullquote.html#//apple_ref/doc/uid/TP40015408-CH31-SW1).
+
 ###Gallery
 
 **Gallery type**: Can either be a standard gallery, or mosaic.
+
+Read more about formatting galleries in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Gallery.html#//apple_ref/doc/uid/TP40015408-CH17-SW1).
 
 ###Advertisement
 
@@ -147,7 +154,9 @@ Pull quote also have a top and bottom border to make them stand out from the con
 
 **Ad Frequency**: A number between 1 and 10 defining the frequency for automatically inserting Banner Advertisement components into articles. For more information, see the Apple News Format Reference.
 
-**Ad Margin**: The margin to use above and below inserted ads.  
+**Ad Margin**: The margin to use above and below inserted ads.
+
+Read more about advertisements in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/BannerAdvertisement.html#//apple_ref/doc/uid/TP40015408-CH8-SW1).
 
 ## Advanced Settings
 
