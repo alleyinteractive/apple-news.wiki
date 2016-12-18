@@ -69,6 +69,12 @@ If all goes well, you'll see the following success notice in the dashboard:
 
 Please note that if you are using asynchronous publishing, you may not see the message immediately.
 
+### Downloading posts
+
+You can download the [Apple News format JSON file](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/AppleNewsFormat.html#//apple_ref/doc/uid/TP40015408-CH79-SW1) for any post whether published or not by clicking on the Download link pictured above. This will create a file named like `article-1234.json` where 1234 is the actual post ID. Please note that if you're using these files with the [News Preview tool](#using-the-news-preview-tool), you have to rename them to `article.json`. The post ID is included by default in case you want to export multiple files so they won't overwrite each other.
+
+Unfortunately, if you're [using bundled images](Configuration#image-settings), they don't export with the JSON file. This is in order to maintain compatibility with the widest range of web hosts since some won't allow us to dynamically produce a ZIP file containing all the post content.
+
 ## Tips
 
 In general, little effort should be required to prepare your content itself for publishing to Apple News once you've configured this plugin to your desired settings. Even so, these simple tips will help your content look its best:
