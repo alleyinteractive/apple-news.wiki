@@ -5,12 +5,15 @@
 
 ## Publishing and managing articles from the Apple News list
 
-Once the [configuration steps](configuration) are completed, you're ready to publish content to Apple News. If you've chosen to automatically publish your blog content to Apple News, all posts created and updated from this time forward will automatically be pushed to your Apple News channel. If you've disabled Automatic Publishing to Apple News, the following section describes the tools you'll use to manually publish selected posts from your WordPress site to Apple News.
+Once the [configuration steps](configuration) are completed, you're ready to publish content to Apple News. If you've chosen to automatically publish your blog content to Apple News, all posts will automatically be pushed to your Apple News channel when published.
 
-In addition, no matter which Automatic Publishing option you've selected, this section describes how you can override general settings for any specific post as desired.
+The Apple News menu in the dashboard takes you to a list of posts that are eligible for publishing to Apple News.
 
+![Apple News Menu](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/apple-news-menu.png) 
 
-The “Apple News” menu (not to be confused with the site-wide Settings > Apple News described in the previous section) provides important tools and settings for specific posts.
+It includes all posts of the types you've selected in [Post Type Options](configuration#post-type-options) that are published.
+
+![Apple News List](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/apple-news-list.png)
 
 ### Controlling Individual Posts
 
