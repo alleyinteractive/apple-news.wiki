@@ -46,4 +46,34 @@ This action fires before a post is pushed to Apple News. `$this->id` is the Word
 
 This action fires after a post is pushed to Apple News. `$this->id` is the WordPress post ID and `$result` contains an array with the full API response from Apple News.
 
+### includes/apple-exporter/class-workspace.php
+
+`do_action( 'apple_news_before_clean_up' );`
+
+This action fires before the workspace is cleaned up. The workspace is simply a set of meta values that store information about the post, such as images and errors that occur during publishing. It's no longer needed once the post is published so this information is removed to not clutter your database. This hook might be useful if you wanted to do something with this information prior to clean up.
+
+`do_action( 'apple_news_after_clean_up' );`
+
+This action fires after the workspace is cleaned up and the above meta values are deleted.
+
+### admin/partials/page_bulk_export.php
+
+`do_action( 'apple_news_before_bulk_export_table' )`
+
+This allows you to insert content or otherwise take an action before the table on the bulk export screen.
+
+`do_action( 'apple_news_after_bulk_export_table' )`
+
+This allows you to insert content or otherwise take an action after the table on the bulk export screen.
+
+### admin/partials/page_index.php
+
+`do_action( 'apple_news_before_index_table' )`
+
+This allows you to insert content or otherwise take an action before the Apple News list table.
+
+`do_action( 'apple_news_after_index_table' )`
+
+This allows you to insert content or otherwise take an action after the Apple News list table.
+
 ## Filter hooks
