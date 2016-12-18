@@ -22,10 +22,10 @@ The fields at the top of the table can be used to filter posts by the following 
 
 **Status**: This is the current status of the post in Apple News and can be one of the following:
 
-1. Published: Published and live in your Apple News channel
-1. Not Published: Never sent to Apple News.
-1. Pending: Sent to Apple News, but not yet live.
-1. Deleted: Deleted from your Apple News channel. 
+* Published: Published and live in your Apple News channel
+* Not Published: Never sent to Apple News.
+* Pending: Sent to Apple News, but not yet live.
+* Deleted: Deleted from your Apple News channel. 
 
 ### Controlling Individual Posts
 
