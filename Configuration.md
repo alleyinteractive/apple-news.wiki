@@ -1,3 +1,10 @@
+1. [Getting Started](#getting-started)
+1. [API Settings](#api-settings)
+1. [Post Type Options](#post-type-options)
+1. [Formatting](#formatting)
+1. [Advanced Settings](#advanced-settings)
+1. [Developer Tools](#developer-tools)
+
 ## Getting Started
 
 Once the Publish to Apple News plugin has been installed and activated, the next step is configuration. To begin, choose Settings > Apple News from the WordPress Admin panel.
