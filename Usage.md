@@ -1,3 +1,8 @@
+1. [Publishing from the post edit screen](#publishing-from-the-post-edit-screen)
+1. [Publishing and managing articles from the Apple News list](#publishing-and-managing-articles-from-the-apple-news-list)
+1. [Action and filter hooks](#action-and-filter-hooks)
+1. [Troubleshooting](#troubleshooting)
+
 ## Publishing and managing articles from the Apple News list
 
 Once the [configuration steps](configuration) are completed, you're ready to publish content to Apple News. If you've chosen to automatically publish your blog content to Apple News, all posts created and updated from this time forward will automatically be pushed to your Apple News channel. If you've disabled Automatic Publishing to Apple News, the following section describes the tools you'll use to manually publish selected posts from your WordPress site to Apple News.
