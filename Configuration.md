@@ -13,6 +13,8 @@ Once the Publish to Apple News plugin has been installed and activated, the next
 
 This plugin is not responsible for setting up or managing your News Publisher channel with Apple, nor does using this plugin guarantee that Apple News will accept your content. Please see the [Apple Developer](https://developer.apple.com/) and [Apple News Publisher documentation](https://developer.apple.com/news-publisher/) and terms on [Apple's website](http://www.apple.com/) for complete information.
 
+Once you've entered or updated settings, please remember to click the Save Changes button at the bottom of the screen.
+
 ## API Settings
 
 To enable content from your WordPress blog to be published to your Apple News channel, you must obtain and enter your Apple News API credentials from Apple. These can be found in your [iCloud Publisher account](https://www.icloud.com/#newspublisher) under Channel Info > API Key.
@@ -195,3 +197,5 @@ As of version 1.2.0, all warnings provide direct links to the support forums for
 ## Developer Tools
 
 To assist with troubleshooting, you can enable debugging. This will automatically send an email to the specified address every time a post is published with the full request and response from the Apple News API. When reporting an issue, this information can be invaluable for us to help you with troubleshooting.
+
+![Developer Tools](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/settings-developer-tools.png)
