@@ -94,4 +94,14 @@ This allows you to insert content or take an action before a specific setting fi
 
 This allows you to insert content or take an action after a specific setting field on the Apple News settings page. `$setting_name` contains the name of the field and `$setting_meta` contains an array of information about the field.
 
+### admin/partials/page_single_push.php
+
+`do_action( 'apple_news_before_single_settings' )`
+
+This allows you to insert content or take an action at the top of the single post publish page for Apple News.
+
+`do_action( 'apple_news_after_single_settings' )`
+
+This allows you to insert content or take an action at the bottom of the single post publish page for Apple News.
+
 ## Filter hooks
