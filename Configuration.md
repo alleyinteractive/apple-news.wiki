@@ -45,15 +45,14 @@ The Publish to Apple News plugin creates a default layout for Apple News. Howeve
 
 ![Formatting Settings](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/settings-formatting.png)
 
-First, some general notes on settings:
+### General notes
 
 1. All sizes are in points. Please enter only the number. Note that Apple does automatically adjust some font sizes automatically for different device screen sizes and orientations and therefore font sizes may not always be exact. If you want to test settings, please [download Xcode and the News Preview tool](usage#using-the-news-preview-tool).
 1. Colors can be selected using the WordPress color picker or by entering the HTML color code in `#123456` format.
 1. Font dropdowns show a live preview of the font on macOS only.
 
-The following components can currently be customized via the formatting settings:
-
 ### Layout Spacing
+
 **Layout margin**: The left and right margins for components that aren't full width, such as the cover.
 
 **Layout gutter**: The spacing between columns of components.
@@ -65,9 +64,13 @@ Read more about layout options in the [Apple News Format Reference](https://deve
 The body corresponds to the main paragraphs of text in your content. Anything enclosed in a `<p>` tag gets converted to a body component. You can format the body with the following options:
 	
 **Body font size**
+
 **Body font color**
+
 **Body font hyperlink color**
+
 **Body background color**
+
 **Body alignment**: Can be left, right or center.
 
 Read more about formatting the body in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Body.html#//apple_ref/doc/uid/TP40015408-CH9-SW1).
@@ -77,76 +80,75 @@ Read more about formatting the body in the [Apple News Format Reference](https:/
 The first letter at the beginning of your post can be converted to a drop cap, which is a large letter that span multiple paragraphs. It's a nice visual touch for your readers, though not required. You can format the drop cap with the following options:
 
 **Drop cap font**
+
 **Use initial drop cap**: Turns the drop cap on and off.
+
 **Drop cap font color**
 
 Read more about formatting the drop cap in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/DropCapStyle.html#//apple_ref/doc/uid/TP40015408-CH61-SW1).
  
 ### Byline	
+
+The byline displays the article's author and publish date.
+
 **Byline font**
 **Byline font size**
 **Byline font color**
-**Byline format**
-by #author# | #M j, Y | g:i A#
+**Byline format**: Two tokens can be present, #author# to denote the location of the author name and a [PHP date format](http://php.net/manual/en/function.date.php) string also encapsulated by #. The default format is "by #author# | #M j, Y | g:i A#". Note that byline format updates only preview on save.
 
-Set the byline format. Two tokens can be present, #author# to denote the location of the author name and a PHP date format string also encapsulated by #. The default format is "by #author# | #M j, Y | g:i A#". Note that byline format updates only preview on save.
-(The byline displays the article's author and date)
-Headings	
-AvenirNext-Bold
- 
-Header font color  
-#333333
- 
-Header 1 font size  
-48
- 
-Header 2 font size  
-32
- 
-Header 3 font size  
-24
- 
-Header 4 font size  
-21
- 
-Header 5 font size  
-18
- 
-Header 6 font size  
-16
- 
-Pull quote	
-AvenirNext-Bold
- 
-Pull quote font size  
-48
- 
-Pull quote color  
-#53585f
- 
-Pull quote border color  
-#53585f
- 
-Pull quote border style   
-Pull quote border width  
-3
- 
-Pull quote transformation   
-(Articles can have an optional Pull quote.)
-Gallery	Gallery type   
-(Can either be a standard gallery, or mosaic.)
-Advertisement	Enable advertisements   
-Ad Frequency  
-1
+Read more about formatting the byline in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Byline.html#//apple_ref/doc/uid/TP40015408-CH10-SW1).
 
-A number between 1 and 10 defining the frequency for automatically inserting Banner Advertisement components into articles. For more information, see the Apple News Format Reference.
-Ad Margin  
-15
+### Headings
 
-The margin to use above and below inserted ads.  
+Headings are used for `<h1>` through `<h6>` tags that are present in your content.
+
+**Header font**
+
+**Header font color**
+ 
+**Header 1 font size**
+ 
+**Header 2 font size**
+ 
+**Header 3 font size**
+ 
+**Header 4 font size**
+ 
+**Header 5 font size**
+ 
+**Header 6 font size**
+ 
+###Pull quote
+
+Pull quotes are a block of text that can appear in the middle of your article to highlight an important quote or concept. These can be added when you publish.
+
+**Pull quote font**
+
+**Pull quote font size**
+
+**Pull quote color**
+
+Pull quote also have a top and bottom border to make them stand out from the content.
+ 
+**Pull quote border color**
+ 
+**Pull quote border style**
+
+**Pull quote border width**
+ 
+**Pull quote transformation**
+###Gallery
+
+**Gallery type**: Can either be a standard gallery, or mosaic.
+
+###Advertisement
+
+**Enable advertisements**
+
+**Ad Frequency**: A number between 1 and 10 defining the frequency for automatically inserting Banner Advertisement components into articles. For more information, see the Apple News Format Reference.
+
+**Ad Margin**: The margin to use above and below inserted ads.  
 
 ## Advanced Settings
-
-Advanced settings allow you to set custom content height settings. In most cases, the default settings will provide the best results. However, you can also enter custom values if desired (values are typographical point sizes). To return to the default values, simply clear any values entered into these fields.
 
 ## Developer Tools
