@@ -28,6 +28,22 @@ This action fires before an article is deleted from Apple News. `$remote_id` is 
 
 `do_action( 'apple_news_after_delete', $remote_id, $this->id );`
 
-This action fires after an article is deleted from Apple News. `$remote_id` is the Apple News ID and `$this->id` corresponds to the WordPress post ID.
+This action fires after an article is deleted from Apple News. `$remote_id` is the Apple News ID and `$this->id` is the WordPress post ID.
+
+### admin/apple-actions/index/class-export.php
+
+`do_action( 'apple_news_do_fetch_exporter', $this->id );`
+
+This action fires before the Apple News Exporter is initialized, which is the class that is primarily responsible for directing the conversion from WordPress to Apple News format. If you needed to modify the post in some way prior to this process starting, this is a good place to hook. `$this->id` is the WordPress post ID.
+
+### admin/apple-actions/index/class-push.php
+
+`do_action( 'apple_news_before_push', $this->id );`
+
+This action fires before a post is pushed to Apple News. `$this->id` is the WordPress post ID.
+
+`do_action( 'apple_news_after_push', $this->id, $result );`
+
+This action fires after a post is pushed to Apple News. `$this->id` is the WordPress post ID and `$result` contains an array with the full API response from Apple News.
 
 ## Filter hooks
