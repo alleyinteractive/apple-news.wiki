@@ -75,6 +75,23 @@ You can download the [Apple News format JSON file](https://developer.apple.com/l
 
 Unfortunately, if you're [using bundled images](Configuration#image-settings), they don't export with the JSON file. This is in order to maintain compatibility with the widest range of web hosts since some won't allow us to dynamically produce a ZIP file containing all the post content.
 
+### Updating posts
+
+Once a post is published to Apple News, the available row actions available change.
+
+![Published Row Actions](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/table-row-actions-published.png)
+
+If you are not using [automatic updates](Configuration#api-settings) you can simply click Publish again to update the post. If the post needs updating, it will be noted as "Needs to be updated" in the Sync Status column. If the post does not need to be updated, nothing will happen when you click Publish.
+
+### Deleting posts
+
+If you need to delete a published post from Apple News, simply click the Delete link next to that post. Apple News will display a placeholder indicating that the post is no longer available.
+
+### Sharing posts
+If you click the "Copy URL" link, the plugin will display the direct link to the post in Apple News. If accessed from a device with the app installed, your post will open in Apple News. If clicked from a desktop or incompatible device, it will automatically redirect back to the URL for the post on your website, referred to as the "canonical URL".
+
+![News URL](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/news-url.png)
+
 ## Tips
 
 In general, little effort should be required to prepare your content itself for publishing to Apple News once you've configured this plugin to your desired settings. Even so, these simple tips will help your content look its best:
