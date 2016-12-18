@@ -27,6 +27,37 @@ The fields at the top of the table can be used to filter posts by the following 
 * Pending: Sent to Apple News, but not yet live.
 * Deleted: Deleted from your Apple News channel. 
 
+**Show Posts From** and **Show Posts To**: Use a date picker to select posts that were published only within a certain date range.
+
+**Search**: Use the box at the left to search posts by title, excerpt or content.
+
+There are also standard pagination controls at the top and bottom to manually page through the posts.
+
+### Bulk publishing
+
+Using the checkboxes at the left and the bulk actions menu at the top left, you can select multiple posts to publish. 
+
+1. Check off the posts you want to bulk publish or click the box at the very top to select all posts on that screen.
+1. Select "Publish" from the bulk actions menu in the top left.
+1. Click "Apply" next to the bulk publishing menu to start the process. You'll be taken to a screen where you can review the posts to be published. ![Bulk Publishing](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/bulk-export-pending.png)
+1. If all looks OK, click the Publish All button to get started. **Do not leave this screen until all posts are successfully published.** When bulk publishing is complete, posts will be marked as status Success and the Publish All button text will change to Done. ![Bulk Publishing Success](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/bulk-export-success.png)
+
+### Publishing Individual Posts
+
+If you mouse over the row of any unpublished post in the table, you'll see an action for Publish.
+
+![Unpublished Row Actions](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/table-row-actions-unpublished.png)
+
+Clicking that link will start the process to publish an individual post. You'll be taken to a screen where you can set post specific options.
+
+![Publish Options](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/publish-from-list.png)
+
+**Sections**: These correspond to the sections that you've [defined in your Apple News channel]().
+
+**Preview**: Whether or not to publish this as a draft. These will appear in the list of "Drafts from CMS" in iCloud Publisher. Please note that if your channel is not yet approved by Apple, you can only publish as draft.
+
+**Pull quote**: This is where you can defined a pull quote to appear in the middle of your article. See [Formatting Options](configuration#pull-quote) and the [Apple News Publisher documentation](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Pullquote.html#//apple_ref/doc/uid/TP40015408-CH31-SW1) for more information.
+
 ### Controlling Individual Posts
 
 The top section of the “Apple News” pane provides a dashboard-like view that displays each post you've published on your WordPress blog, as well as whether each post has been published to your Apple News channel, and if so, the date of the latest update. In addition, individual and bulk controls give you granular control over each post.
