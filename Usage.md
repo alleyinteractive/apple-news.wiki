@@ -101,14 +101,6 @@ By default, your exported posts should be ready to include advertising content s
 
 ## Troubleshooting
 
-### Resolving Image Issues
-
-Until recently, Apple News required all images to be bundled with the API request. Some hosts do not support allow_url_fopen, which is required for this functionality to work. Apple News now supports remote images so if you are experiencing any errors with images, please go to Settings > Apple News and set Use Remote Images to 'yes' under Advanced Settings. Please note that in order for this to work, your images must be publicly accessible which is the case for most sites. However, if you're testing on a local development site, your images are likely not accessible and therefore you should set this to 'no'.
-
-### Checking for errors
-
-If a post is stuck pending publishing to Apple News and no error notice was received in the WordPress dashboard, this likely means that a fatal error occurred during publishing. In order to find out what happened, please check your PHP error logs. This is important troubleshooting information to provide when asking for support. If you don't know where the error logs are located for your site, please ask your web host.
-
 ### Using the News Preview tool
 
 Apple provides a handy tool called the [News Preview tool](https://developer.apple.com/news-preview/) to let you preview how posts will look in Apple News. You'll also need to install [Xcode](https://developer.apple.com/xcode/) in order to use the Simulator for various iOS devices. Unfortunately there is currently no equivalent for non-macOS users.
@@ -128,3 +120,11 @@ You can then simply drag and drop any exported JSON file from the Apple News plu
 If there are errors, the tool will let you know or simply display a check mark at the left if all is OK. You can then click on any of the available devices at the right to preview your content in that device. Note that if you make changes to the `article.json` file, the News Preview tool will automatically refresh the Simulator.
 
 If you are on a Mac, we strongly suggest you try to resolve problems using the News Preview tool before reaching out for support.
+
+### Resolving Image Issues
+
+Until recently, Apple News required all images to be bundled with the API request. Some hosts do not support allow_url_fopen, which is required for this functionality to work. Apple News now supports remote images so if you are experiencing any errors with images, please go to Settings > Apple News and set Use Remote Images to 'yes' under Advanced Settings. Please note that in order for this to work, your images must be publicly accessible which is the case for most sites. However, if you're testing on a local development site, your images are likely not accessible and therefore you should set this to 'no'.
+
+### Checking for errors
+
+If a post is stuck pending publishing to Apple News and no error notice was received in the WordPress dashboard, this likely means that a fatal error occurred during publishing. In order to find out what happened, please check your PHP error logs. This is important troubleshooting information to provide when asking for support. If you don't know where the error logs are located for your site, please ask your web host.
