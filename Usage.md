@@ -63,6 +63,8 @@ By default, your exported posts should be ready to include advertising content s
 
 ## Publishing from the post edit screen
 
+## Action and filter hooks
+
 ## Troubleshooting
 
 ### Resolving Image Issues
