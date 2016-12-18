@@ -34,7 +34,102 @@ You can also choose whether or not you want a meta box for handling per post set
 
 ## Formatting
 
-The Publish to Apple News plugin creates a default layout for Apple News. 
+The Publish to Apple News plugin creates a default layout for Apple News. However, many of the individual component settings can be highly customized so you can create your own unique design for your Apple News content. Starting with version 1.2.0, we've also introduced a live web preview that shows an approximation of what your content will look like in Apple News. If you're on macOS, you can also see a live preview of all fonts that you select.
+
+![Formatting Settings](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/settings-formatting.png)
+
+The following components can currently be customized via the formatting settings:
+
+### Layout Spacing
+**Layout margin**: The left and right margins for components that aren't full width, such as the cover.
+**Layout gutter**: The spacing between columns of components.
+
+Read more about layout options in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Layout.html#//apple_ref/doc/uid/TP40015408-CH65-SW1).
+
+### Body
+
+The body corresponds to the main paragraphs of text in your content. Anything enclosed in a `<p>` tag gets converted to a body component. You can format the body with the following options:
+	
+**Body font size**
+**Body font color**
+**Body font hyperlink color**
+**Body background color**
+**Body alignment**: Can be left, right or center.
+
+Read more about formatting the body in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Body.html#//apple_ref/doc/uid/TP40015408-CH9-SW1).
+
+### Dropcap
+
+The first letter at the beginning of your post can be converted to a dropcap, which is a large letter that span multiple paragraphs. It's a nice visual touch for your readers, though not required. You can format the dropcap with the following options:
+
+**Dropcap font**
+**Use initial dropcap**: Turns the dropcap on and off.
+**Dropcap font color**
+
+Read more about formatting the dropcap in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/DropCapStyle.html#//apple_ref/doc/uid/TP40015408-CH61-SW1).
+ 
+### Byline	
+**Byline font**
+**Byline font size**
+**Byline font color**
+**Byline format**
+by #author# | #M j, Y | g:i A#
+
+Set the byline format. Two tokens can be present, #author# to denote the location of the author name and a PHP date format string also encapsulated by #. The default format is "by #author# | #M j, Y | g:i A#". Note that byline format updates only preview on save.
+(The byline displays the article's author and date)
+Headings	
+AvenirNext-Bold
+ 
+Header font color  
+#333333
+ 
+Header 1 font size  
+48
+ 
+Header 2 font size  
+32
+ 
+Header 3 font size  
+24
+ 
+Header 4 font size  
+21
+ 
+Header 5 font size  
+18
+ 
+Header 6 font size  
+16
+ 
+Pull quote	
+AvenirNext-Bold
+ 
+Pull quote font size  
+48
+ 
+Pull quote color  
+#53585f
+ 
+Pull quote border color  
+#53585f
+ 
+Pull quote border style   
+Pull quote border width  
+3
+ 
+Pull quote transformation   
+(Articles can have an optional Pull quote.)
+Gallery	Gallery type   
+(Can either be a standard gallery, or mosaic.)
+Advertisement	Enable advertisements   
+Ad Frequency  
+1
+
+A number between 1 and 10 defining the frequency for automatically inserting Banner Advertisement components into articles. For more information, see the Apple News Format Reference.
+Ad Margin  
+15
+
+The margin to use above and below inserted ads.  
 
 ## Advanced Settings
 
