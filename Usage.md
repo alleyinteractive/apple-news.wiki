@@ -119,6 +119,10 @@ If you click the "Copy News URL" link, the plugin will display the direct link t
 
 ![News URL](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/news-url.png)
 
+## Publishing from the post edit screen
+
+All of the functionality described [in the previous section](#publishing-individual-posts) for publishing articles is also available on the post edit screen. Please make sure you've [enabled the Apple News meta box](Configuration#post-type-options) in your settings.
+
 ## Tips
 
 In general, little effort should be required to prepare your content itself for publishing to Apple News once you've configured this plugin to your desired settings. Even so, these simple tips will help your content look its best:
@@ -144,8 +148,6 @@ You can add image galleries the same way you do in WordPress, by using the “Ad
 While this plugin is not responsible for managing advertising options for your Apple News channel, it does provide simple settings to help you prepare your content for this. Please see the Apple News Publisher and iAds documentation and terms on Apple's website for more information about advertising options on Apple News.
 
 By default, your exported posts should be ready to include advertising content somewhere in the middle of your content. If you don't want your WordPress content to be prepared in this way, simply set the “Advertisement” option in the plugin settings to No.
-
-## Publishing from the post edit screen
 
 ## Action and filter hooks
 
