@@ -22,11 +22,14 @@ We use Vagrant ourselves and [VVV](https://github.com/Varying-Vagrant-Vagrants/V
 
 ## Unit tests
 
+All pull requests must have accompanying unit tests if they do not already exist. Any new features will not be considered for merging unless they have unit tests. All tests should be added in the `tests` directory, which follows the same directory structure as the main plugin.
+
 You'll need [PHPUnit](https://phpunit.de/) v4.5 or greater to run tests and [Composer](https://getcomposer.org/) to complete the installation. Initially, you'll need to set up the test environment, you can do so by running this command from the main plugin directory:
 
 `bin/install-wp-tests.sh <db-name> <db-user> <db-pass> [db-host] [wp-version]`
 
 To install dependencies that are required by the unit tests, simply run this command from the main plugin directory:
+
 `composer install`
 
 After completing the above steps, to run tests, execute the command `phpunit` from the main plugin directory.
