@@ -4,13 +4,25 @@ Once the Publish to Apple News plugin has been installed and activated, the next
 
 ![Apple News Settings Menu](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/settings-menu.png)
 
-This plugin is not responsible for setting up or managing your News Publisher channel with Apple, nor does using this plugin guarantee that Apple News will accept your content. Please see the Apple Developer and Apple News Publisher documentation and terms on Apple's website for complete information.
+This plugin is not responsible for setting up or managing your News Publisher channel with Apple, nor does using this plugin guarantee that Apple News will accept your content. Please see the [Apple Developer](https://developer.apple.com/) and [Apple News Publisher documentation](https://developer.apple.com/news-publisher/) and terms on [Apple's website](http://www.apple.com/) for complete information.
 
 ## API Settings
 
-To enable content from your WordPress blog to be published to your Apple News channel, you must obtain and enter your Apple News API credentials from Apple to enable your WordPress content to be published to Apple News.
+To enable content from your WordPress blog to be published to your Apple News channel, you must obtain and enter your Apple News API credentials from Apple. These can be found in your [iCloud Publisher account](https://www.icloud.com/#newspublisher) under Channel Info > API Key.
 
-To obtain these credentials, click the “Apple News documentation” link at the top of the “API Settings” subsection of Settings > Apple News. This link will direct you to instructions for obtaining your credentials. Once you receive them from Apple, enter your private API Key, Secret, and Channel settings into the “Apple News API” fields. Once entered, you can begin publishing WordPress site content to Apple News.
+![iCloud API Key](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/icloud-api-key.png)
+
+Please note that once you obtain your secret, it cannot be obtained again unless you replace the API Key. Once you have these settings, copy them into the API Key, Secret, and Channel fields at the top of the Apple News settings page. 
+
+![API Settings](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/settings-api-settings.png)
+
+Once entered and if your channel has been approved, you can begin publishing WordPress posts to Apple News.
+
+You will also notice a few more general settings underneath these fields. This determines how content will be published to your Apple News channel from WordPress.
+
+1. **Automatically publish to Apple News**: Set this to 'yes' to automatically publish every post to your Apple News channel when it's published in WordPress.
+1. **Automatically update Apple News**: Set this to 'yes' to automatically update every published post in Apple News when it's updated in WordPress.
+1. **Asynchronously publish to Apple News**: Publish to Apple News using a single scheduled event rather than on publish. This is generally only necessary if you're forced to use bundled images and you're having issues with timeouts on publish. We generally recommend leaving this set to 'no' and using remote images.
 
 ## Post Type Options
 
