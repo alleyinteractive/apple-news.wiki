@@ -121,7 +121,17 @@ If you click the "Copy News URL" link, the plugin will display the direct link t
 
 ## Publishing from the post edit screen
 
-All of the functionality described [in the previous section](#publishing-individual-posts) for publishing articles is also available on the post edit screen. Please make sure you've [enabled the Apple News meta box](Configuration#post-type-options) in your settings.
+All of the functionality described [in the previous section](#publishing-individual-posts) for publishing articles is also available on the post edit screen. Please make sure you've [enabled the Apple News meta box](Configuration#post-type-options) in your settings. Since we've previously described these fields, we won't go into detail again but instead focus on the workflow from the post edit screen.
+
+![Apple News Meta Box](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/edit-post-metabox.png)
+
+Just as from the Apple News list, you can enter all the same post-specific information right here on the post edit screen. Just as with any other meta box, all of the information here saves when the post is saved, even if it's not yet published. This is especially useful if you're using automatic publishing. This allows you to preconfigure posts for Apple News before they go live.
+
+If you're ready to publish the post to Apple News and it's already been published in WordPress, simply click the Publish to Apple News button at the bottom of the meta box. Please note that if you have [automatic publishing enabled](Configuration#api-settings) you will not see this button since the post will be automatically published to Apple News when it's published in WordPress.
+
+Once the post is published, the button will be replaced with information about the post in Apple News:
+
+![Publish Information](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/publish-information.png)
 
 ## Tips
 
