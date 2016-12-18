@@ -126,3 +126,5 @@ You can then simply drag and drop any exported JSON file from the Apple News plu
 ![News Preview Tool](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/news-preview-tool.png)
 
 If there are errors, the tool will let you know or simply display a check mark at the left if all is OK. You can then click on any of the available devices at the right to preview your content in that device. Note that if you make changes to the `article.json` file, the News Preview tool will automatically refresh the Simulator.
+
+If you are on a Mac, we strongly suggest you try to resolve problems using the News Preview tool before reaching out for support.
