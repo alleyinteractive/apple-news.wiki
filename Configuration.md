@@ -45,6 +45,12 @@ The Publish to Apple News plugin creates a default layout for Apple News. Howeve
 
 ![Formatting Settings](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/settings-formatting.png)
 
+First, some general notes on settings:
+
+1. All sizes are in points. Please enter only the number. Note that Apple does automatically adjust some font sizes automatically for different device screen sizes and orientations and therefore font sizes may not always be exact. If you want to test settings, please [download Xcode and the News Preview tool](usage#using-the-news-preview-tool).
+1. Colors can be selected using the WordPress color picker or by entering the HTML color code in `#123456` format.
+1. Font dropdowns show a live preview of the font on macOS only.
+
 The following components can currently be customized via the formatting settings:
 
 ### Layout Spacing
@@ -68,13 +74,13 @@ Read more about formatting the body in the [Apple News Format Reference](https:/
 
 ### Dropcap
 
-The first letter at the beginning of your post can be converted to a dropcap, which is a large letter that span multiple paragraphs. It's a nice visual touch for your readers, though not required. You can format the dropcap with the following options:
+The first letter at the beginning of your post can be converted to a drop cap, which is a large letter that span multiple paragraphs. It's a nice visual touch for your readers, though not required. You can format the drop cap with the following options:
 
-**Dropcap font**
-**Use initial dropcap**: Turns the dropcap on and off.
-**Dropcap font color**
+**Drop cap font**
+**Use initial drop cap**: Turns the drop cap on and off.
+**Drop cap font color**
 
-Read more about formatting the dropcap in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/DropCapStyle.html#//apple_ref/doc/uid/TP40015408-CH61-SW1).
+Read more about formatting the drop cap in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/DropCapStyle.html#//apple_ref/doc/uid/TP40015408-CH61-SW1).
  
 ### Byline	
 **Byline font**
