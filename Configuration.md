@@ -2,6 +2,8 @@
 
 Once the Publish to Apple News plugin has been installed and activated, the next step is configuration. To begin, choose Settings > Apple News from the WordPress Admin panel.
 
+![Apple News Settings Menu](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/settings-menu.png)
+
 This plugin is not responsible for setting up or managing your News Publisher channel with Apple, nor does using this plugin guarantee that Apple News will accept your content. Please see the Apple Developer and Apple News Publisher documentation and terms on Apple's website for complete information.
 
 ## API Settings
