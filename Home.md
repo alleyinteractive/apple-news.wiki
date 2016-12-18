@@ -18,5 +18,7 @@ Welcome to the Apple News wiki. Looking for one of the following?
  1. [Tips](usage#tips)
  1. [Troubleshooting](usage#troubleshooting)
 1. [Action and filter hooks](action-and-filter-hooks)
+ 1. [Action Hooks](action-and-filter-hooks#action-hooks)
+ 1. [Filter Hooks](action-and-filter-hooks#filter-hooks)
 1. [Contributing](contributing)
 1. [Changelog](changelog)
