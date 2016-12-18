@@ -21,6 +21,7 @@ The Apple News list gives you full control over all content in your Apple News c
 The fields at the top of the table can be used to filter posts by the following criteria:
 
 **Status**: This is the current status of the post in Apple News and can be one of the following:
+
 1. Published: Published and live in your Apple News channel
 1. Not Published: Never sent to Apple News.
 1. Pending: Sent to Apple News, but not yet live.
