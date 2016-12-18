@@ -159,8 +159,6 @@ While this plugin is not responsible for managing advertising options for your A
 
 By default, your exported posts should be ready to include advertising content somewhere in the middle of your content. If you don't want your WordPress content to be prepared in this way, simply set the “Advertisement” option in the plugin settings to No.
 
-## Action and filter hooks
-
 ## Troubleshooting
 
 ### Using the News Preview tool
