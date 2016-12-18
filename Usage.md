@@ -18,6 +18,33 @@ It includes all posts of the types you've selected in [Post Type Options](config
 
 The Apple News list gives you full control over all content in your Apple News channel. Let's look at all of the features available.
 
+### Columns
+
+The columns of the table provide the following information about each post:
+
+**Title**: The title of the post in WordPress.
+
+**Last updated at**: The last time the post was updated in Apple News.
+
+**Apple News Status**: This is the live status of the post in Apple News. It can be any of the following values:
+
+* PROCESSING: The article has been published and is going through processing.
+* LIVE: The article has been published, finished processing, and is visible in the News app.
+* PROCESSING_UPDATE: A previous version of the article is visible in the News app, and an update is currently in processing.
+* TAKEN_DOWN: The article was previously visible in the News app, but was taken down.
+* FAILED_PROCESSING: The article failed during processing and is not visible in the News app.
+* FAILED_PROCESSING_UPDATE: A previous version of the article is visible in the News app, but an update failed during processing.
+
+Please see the [Apple News API Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/News_API_Ref/ReadArticle.html#//apple_ref/doc/uid/TP40015409-CH13-SW1) for more information.
+
+**Sync Status**: This indicates the status of the post as it is currently synced with Apple News. This can be any of the following values:
+
+* Not published: Never sent to Apple News.
+* Published: Live in Apple News.
+* Pending: Sent to Apple News, but pending going live.
+* Needs to be updated: Live in Apple News, but there are changes in WordPress that need to be sent to Apple News.
+* Deleted: Previously published, but now removed from Apple News.
+
 ### Search and filter posts
 The fields at the top of the table can be used to filter posts by the following criteria:
 
@@ -88,7 +115,7 @@ If you are not using [automatic updates](Configuration#api-settings) you can sim
 If you need to delete a published post from Apple News, simply click the Delete link next to that post. Apple News will display a placeholder indicating that the post is no longer available.
 
 ### Sharing posts
-If you click the "Copy URL" link, the plugin will display the direct link to the post in Apple News. If accessed from a device with the app installed, your post will open in Apple News. If clicked from a desktop or incompatible device, it will automatically redirect back to the URL for the post on your website, referred to as the "canonical URL".
+If you click the "Copy News URL" link, the plugin will display the direct link to the post in Apple News. If accessed from a device with the app installed, your post will open in Apple News. If clicked from a desktop or incompatible device, it will automatically redirect back to the URL for the post on your website, referred to as the "canonical URL".
 
 ![News URL](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/news-url.png)
 
