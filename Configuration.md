@@ -158,6 +158,16 @@ Read more about formatting galleries in the [Apple News Format Reference](https:
 
 Read more about advertisements in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/BannerAdvertisement.html#//apple_ref/doc/uid/TP40015408-CH8-SW1).
 
+### Component order
+
+Drag these to change the order of the cover (i.e. your featured image), title and byline at the top of the article. Note that if you don't set a featured image, Apple News will automatically promote the first image in your post content to this location.
+
 ## Advanced Settings
+
+Advanced settings allow for control over additional options for global formatting and debugging.
+
+![Advanced Settings](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/settings-advanced-settings.png)
+
+###
 
 ## Developer Tools
