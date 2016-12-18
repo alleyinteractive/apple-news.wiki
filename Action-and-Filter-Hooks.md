@@ -60,20 +60,38 @@ This action fires after the workspace is cleaned up and the above meta values ar
 
 `do_action( 'apple_news_before_bulk_export_table' )`
 
-This allows you to insert content or otherwise take an action before the table on the bulk export screen.
+This allows you to insert content or take an action before the table on the bulk export screen.
 
 `do_action( 'apple_news_after_bulk_export_table' )`
 
-This allows you to insert content or otherwise take an action after the table on the bulk export screen.
+This allows you to insert content or take an action after the table on the bulk export screen.
 
 ### admin/partials/page_index.php
 
 `do_action( 'apple_news_before_index_table' )`
 
-This allows you to insert content or otherwise take an action before the Apple News list table.
+This allows you to insert content or take an action before the Apple News list table.
 
 `do_action( 'apple_news_after_index_table' )`
 
-This allows you to insert content or otherwise take an action after the Apple News list table.
+This allows you to insert content or take an action after the Apple News list table.
+
+### admin/partials/page_options.php
+
+`do_action( 'apple_news_before_setting_group', $group )`
+
+This allows you to insert content or take an action before a specific group of settings on the Apple News settings page. `$group` contains an array of information about the group.
+
+`do_action( 'apple_news_after_setting_group', $group )`
+
+This allows you to insert content or take an action after a specific group of settings on the Apple News settings page. `$group` contains an array of information about the group.
+
+`do_action( 'apple_news_before_setting', $setting_name, $setting_meta )`
+
+This allows you to insert content or take an action before a specific setting field on the Apple News settings page. `$setting_name` contains the name of the field and `$setting_meta` contains an array of information about the field.
+
+`do_action( 'apple_news_after_setting', $setting_name, $setting_meta )`
+
+This allows you to insert content or take an action after a specific setting field on the Apple News settings page. `$setting_name` contains the name of the field and `$setting_meta` contains an array of information about the field.
 
 ## Filter hooks
