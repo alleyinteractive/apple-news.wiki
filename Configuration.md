@@ -42,6 +42,7 @@ The following components can currently be customized via the formatting settings
 
 ### Layout Spacing
 **Layout margin**: The left and right margins for components that aren't full width, such as the cover.
+
 **Layout gutter**: The spacing between columns of components.
 
 Read more about layout options in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Layout.html#//apple_ref/doc/uid/TP40015408-CH65-SW1).
