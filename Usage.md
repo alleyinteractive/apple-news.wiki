@@ -1,7 +1,6 @@
 1. [Publishing and managing articles from the Apple News list](#publishing-and-managing-articles-from-the-apple-news-list)
 1. [Publishing from the post edit screen](#publishing-from-the-post-edit-screen)
 1. [Tips](#tips)
-1. [Action and filter hooks](#action-and-filter-hooks)
 1. [Troubleshooting](#troubleshooting)
 
 ## Publishing and managing articles from the Apple News list
