@@ -168,6 +168,30 @@ Advanced settings allow for control over additional options for global formattin
 
 ![Advanced Settings](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/settings-advanced-settings.png)
 
-###
+### Line Heights
+
+This allows you to edit the global line height of three major components, the body, the pull quote and all headings.
+
+### Alerts
+
+Alerts allow you to be notified of issues while publishing content. They can be set to one of three options:
+
+**none**: Generates no alerts.
+
+**warn**: Generate an alert when an issue is encountered.
+
+**fail**: Generate an alert and halt publishing to Apple News when an issue is encountered.
+
+Alerts can be enabled for two different types of issues:
+
+**Component Alerts**: These are generated when something is detected in your post content that cannot be published to Apple News, such as an unsupported HTML tag or embed. Although the plugin automatically removes these components, it may make your content look broken in Apple News. Therefore, you can use this settings to be alerted or automatically halt publishing.
+
+**JSON Alerts**: If the plugin detects something that appears to be invalid in the final JSON document before pushing your content to Apple News, such as an exposed unicode character, this setting can be used to get a warning or halt publishing.
+
+As of version 1.2.0, all warnings provide direct links to the support forums for the plugin on [WordPress.org](https://wordpress.org/support/plugin/publish-to-apple-news) and [github](https://github.com/alleyinteractive/apple-news/issues) so you can easily report issues.
+
+![Error Notice](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/error-notice.png)
 
 ## Developer Tools
+
+To assist with troubleshooting, you can enable debugging. This will automatically send an email to the specified address every time a post is published with the full request and response from the Apple News API. When reporting an issue, this information can be invaluable for us to help you with troubleshooting.
