@@ -194,6 +194,12 @@ As of version 1.2.0, all warnings provide direct links to the support forums for
 
 ![Error Notice](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/error-notice.png)
 
+### Image Settings
+
+This is where you can specify whether or not to use remote images. The Apple News API originally required all images to be bundled with the content in the API request. However, it can now download the images remotely after the API request is made, which is referred to as using remote images. This is much faster and virtually immune to timeouts when publishing. Therefore, it is **strong recommended you set this to 'yes'**.
+
+If your images are not publicly accessible, such as in a local development environment, you should set this to 'no' and use bundled images. To use remote images, the Apple News API must be able to access your images at a publicly available URL.
+
 ## Developer Tools
 
 To assist with troubleshooting, you can enable debugging. This will automatically send an email to the specified address every time a post is published with the full request and response from the Apple News API. When reporting an issue, this information can be invaluable for us to help you with troubleshooting.
