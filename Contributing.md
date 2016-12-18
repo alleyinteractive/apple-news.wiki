@@ -32,5 +32,8 @@ To install dependencies that are required by the unit tests, simply run this com
 
 `composer install`
 
-After completing the above steps, to run tests, execute the command `phpunit` from the main plugin directory.
+After completing the above steps, to run tests, execute the command `phpunit` from the main plugin diew versrectory.
 
+## Release schedule
+
+We try to release new versions of the plugin regularly. Any [issues](https://github.com/alleyinteractive/apple-news/issues) scheduled for resolution in a specific plugin version are noted using [milestones](https://github.com/alleyinteractive/apple-news/milestones). If you make a contribution, it will go live with the next version of the plugin once approved.
