@@ -1,5 +1,6 @@
-1. [Publishing from the post edit screen](#publishing-from-the-post-edit-screen)
 1. [Publishing and managing articles from the Apple News list](#publishing-and-managing-articles-from-the-apple-news-list)
+1. [Publishing from the post edit screen](#publishing-from-the-post-edit-screen)
+1. [Tips](#tips)
 1. [Action and filter hooks](#action-and-filter-hooks)
 1. [Troubleshooting](#troubleshooting)
 
@@ -68,19 +69,7 @@ If all goes well, you'll see the following success notice in the dashboard:
 
 Please note that if you are using asynchronous publishing, you may not see the message immediately.
 
-### Controlling Individual Posts
-
-The top section of the “Apple News” pane provides a dashboard-like view that displays each post you've published on your WordPress blog, as well as whether each post has been published to your Apple News channel, and if so, the date of the latest update. In addition, individual and bulk controls give you granular control over each post.
-
-As described above, if you've chosen to automatically publish content to Apple News, each new post that you publish (or later update) on your own WordPress site will also be automatically pushed to your Apple News channel. In this case, your primary use of these settings will likely be to override any posts you choose not to publish to Apple News.
-
-On the other hand, if you've chosen not to automatically publish your content to Apple News, you will likely use these settings much more frequently. These settings will be the tool you'll use each time you wish to initially publish — or later update — WordPress posts to Apple News.
-
-### Individual Controls
-
-To publish a single post to your Apple News channel (or perform other actions), locate the desired post in the list of your locally published content, and hover your mouse immediately below the post's title. This will display a contextual menu, presenting the following choices: “Download” and “Publish”. In additio
-
-### Tips
+## Tips
 
 In general, little effort should be required to prepare your content itself for publishing to Apple News once you've configured this plugin to your desired settings. Even so, these simple tips will help your content look its best:
 
