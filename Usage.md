@@ -107,6 +107,22 @@ Until recently, Apple News required all images to be bundled with the API reques
 
 ### Checking for errors
 
+If a post is stuck pending publishing to Apple News and no error notice was received in the WordPress dashboard, this likely means that a fatal error occurred during publishing. In order to find out what happened, please check your PHP error logs. This is important troubleshooting information to provide when asking for support. If you don't know where the error logs are located for your site, please ask your web host.
+
 ### Using the News Preview tool
 
-### Debugging
+Apple provides a handy tool called the [News Preview tool](https://developer.apple.com/news-preview/) to let you preview how posts will look in Apple News. You'll also need to install [Xcode](https://developer.apple.com/xcode/) in order to use the Simulator for various iOS devices. Unfortunately there is currently no equivalent for non-macOS users.
+
+To use the News Preview tool, open the tool and go to the News Preview menu and select Preferences.
+
+![News Preview Menu](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/news-preview-menu.png)
+
+Enter your [channel ID](configuration#api-settings) which you can copy and paste from the [Apple News API Settings](configuration#api-settings).
+
+![News Preview Settings](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/news-preview-settings.png)
+
+You can then simply drag and drop any exported JSON file from the Apple News plugin. Please remember to rename the file to exactly `article.json`. If you are using bundled images, you must manually export those from WordPress (right clicking and saving to your desktop works fine) and place all of the images and the `article.json` file into a folder before dragging onto the News Preview tool.
+
+![News Preview Tool](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/news-preview-tool.png)
+
+If there are errors, the tool will let you know or simply display a check mark at the left if all is OK. You can then click on any of the available devices at the right to preview your content in that device. Note that if you make changes to the `article.json` file, the News Preview tool will automatically refresh the Simulator.
