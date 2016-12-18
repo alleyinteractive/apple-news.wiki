@@ -34,7 +34,7 @@ You can also choose whether or not you want a meta box for handling per post set
 
 ## Formatting
 
-The “Formatting” subsection of Settings > Apple News provides options that determine the general appearance for how posts in Apple News should appear. These settings are relatively detailed, giving you a higher level of control over how your content should appear. Note that if you do not apply specific preferences, the default settings have been designed so that your content will have a consistent, professional appearance.
+The Publish to Apple News plugin creates a default layout for Apple News. 
 
 ## Advanced Settings
 
