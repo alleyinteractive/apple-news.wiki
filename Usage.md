@@ -15,6 +15,17 @@ It includes all posts of the types you've selected in [Post Type Options](config
 
 ![Apple News List](https://github.com/alleyinteractive/apple-news/blob/242-documentation/assets/images/apple-news-list.png)
 
+The Apple News list gives you full control over all content in your Apple News channel. Let's look at all of the features available.
+
+### Search and filter posts
+The fields at the top of the table can be used to filter posts by the following criteria:
+
+**Status**: This is the current status of the post in Apple News and can be one of the following:
+1. Published: Published and live in your Apple News channel
+1. Not Published: Never sent to Apple News.
+1. Pending: Sent to Apple News, but not yet live.
+1. Deleted: Deleted from your Apple News channel. 
+
 ### Controlling Individual Posts
 
 The top section of the “Apple News” pane provides a dashboard-like view that displays each post you've published on your WordPress blog, as well as whether each post has been published to your Apple News channel, and if so, the date of the latest update. In addition, individual and bulk controls give you granular control over each post.
