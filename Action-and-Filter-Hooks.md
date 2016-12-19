@@ -251,3 +251,45 @@ Modifies the available fonts on for all font dropdowns on the settings page.
 
 Modifies the HTML output for the description of any field. `$name` contains the field name.
 
+### admin/class-admin-apple-settings.php
+
+`apply_filters( 'apple_news_settings_sections', $this->sections )`
+
+Modifies the available sections on the settings page.
+
+`apply_filters( 'apple_news_settings_capability', 'manage_options' )`
+
+Modifies the capability required to edit Apple News settings. Defaults to `manage_options`.
+
+`apply_filters( 'apple_news_loaded_settings', $this->loaded_settings )`
+
+Modifies the current settings in the database immediately after they're loaded. However, it does not change the settings in the database.
+
+### includes/apple-exporter/builders/class-advertising-settings.php
+
+`apply_filters( 'apple_news_advertising_settings', $advertising_settings, $this->content_id() )`
+
+Modifies the advertising settings for a post before publishing to Apple News. `$advertising_settings` contains the default settings [specified on the settings page](Configuration#advertisement). `$this->content_id()` contains the current post ID. This is useful for creating custom rules that enable or disable advertisements for individual posts.
+
+### includes/apple-exporter/class-component-factory.php
+
+`apply_filters( 'apple_news_initialize_components', self::$components )`
+
+Allows you to add custom component classes to the plugin. See the source code for more details on how this is used and for more information on components, please read the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Component.html#//apple_ref/doc/uid/TP40015408-CH5-SW1).
+
+`apply_filters( 'apple_news_register_component', $classname, $shortname )`
+
+Allows you to modify a specific component class before it's registered. `$classname` contains the PHP class name for the component and `$shortname` contains the internal name used to refer to this component. This would allow you to replace an existing component class with your own custom version.
+
+### includes/apple-exporter/builders/class-component-layouts.php
+
+`apply_filters( 'apple_news_component_layouts', $this->layouts )`
+
+Modifies available component layouts. For more information on component layouts, please read the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/ComponentLayout.html#//apple_ref/doc/uid/TP40015408-CH56-SW1).
+
+### includes/apple-exporter/builders/class-component-text-styles.php
+
+`apply_filters( 'apple_news_component_text_styles', $this->styles )`
+
+Modifies available component text styles. For more information on component text styles, please read the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/TextStyle.html#//apple_ref/doc/uid/TP40015408-CH77-SW1).
+
