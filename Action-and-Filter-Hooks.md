@@ -205,3 +205,49 @@ If you've added custom statuses to Apple News, this allows you to make them avai
 `apply_filters( 'apple_news_post_status_cache_expiration', $cache_expiration, $state )`
 
 Allows you to modify the cache time for API responses. Most responses are cached to avoid repeatedly hitting the API, which would slow down your admin dashboard. `$cache_expiration` is the current cache time and `$state` corresponds to the current [Apple News API status](https://developer.apple.com/library/content/documentation/General/Conceptual/News_API_Ref/ReadArticle.html#//apple_ref/doc/uid/TP40015409-CH13-SW1) for that post. Different statuses are cached for different times since some are more likely to change quickly than others.
+
+### admin/class-admin-apple-notice.php
+
+`apply_filters( 'apple_news_notice_message', $message, $type )`
+
+Allows you to change any success, info or error notice that appears in the dashboard. `$message` contains the text of the message and `$type` indicates whether it indicates info, success or error.
+
+### admin/class-admin-apple-post-sync.php
+
+`apply_filters( 'apple_news_publish_capability', 'manage_options' )`
+
+[See above](#adminclass-admin-apple-bulk-export-pagephp).
+
+`apply_filters( 'apple_news_delete_capability', 'manage_options' )`
+
+Modifies the capability required to delete a single post from Apple News. Defaults to `manage_options`.
+
+### admin/settings/class-admin-apple-settings-section-post-types.php
+
+```
+apply_filters( 'apple_news_post_types', get_post_types( array(
+	'public' => true,
+	'show_ui' => true,
+), 'objects' )
+```
+
+Modifies the post types available for selection in the [Post Type Options](Configuration#post-type-options) settings.
+
+### admin/settings/class-admin-apple-settings-section.php
+
+`apply_filters( 'apple_news_section_settings', $this->settings, $page );`
+
+Modifies the setting values for the settings page. `$this->settings` contains an array of settings. `$page` contains the name of the settings page.
+
+`apply_filters( 'apple_news_section_groups', $this->groups, $page )`
+
+Modifies the groups for the settings page. This could be used to add or remove a group or reorder them. `$this->groups` contains an array of groups. `$page` contains the name of the settings page.
+
+`apply_filters( 'apple_news_fonts_list', self::$fonts );`
+
+Modifies the available fonts on for all font dropdowns on the settings page.
+
+`apply_filters( 'apple_news_field_description_output_html', '<br/><i>' . $description . '</i>', $name )`
+
+Modifies the HTML output for the description of any field. `$name` contains the field name.
+
