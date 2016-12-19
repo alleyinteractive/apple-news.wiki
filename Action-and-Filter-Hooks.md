@@ -146,6 +146,16 @@ Modifies the contents of a post after `the_content` filter is called. This could
 
 Modifies the [settings](configuration) used for formatting content.
 
+### admin/apple-actions/index/class-push.php
+
+`apply_filters( 'apple_news_is_post_in_sync', $in_sync, $this->id, $api_time, $local_time )`
+
+Modifies whether or not the post is in sync with Apple News. By default, the plugin simply compares the last modified time to the last time it was pushed to Apple News. If you want to apply custom logic, you can do that by modifying `$in_sync`. The most common use case is to not update posts based on custom criteria. `$this->id` contains the post ID. `$api_time` contains the timestamp when the article was last pushed to Apple News. `$local_time` contains a timestamp with the last time the post was updated in WordPress.
+
+`apply_filters( 'apple_news_skip_push', false, $this->id )`
+
+Allows you to stop publication of a post to Apple News based on your own custom logic. A common use case is to not publish posts with a certain category or tag. By default this is always `false` as all posts are published once they reach this step. `$this->id` contains the post ID.
+
 ### admin/class-admin-apple-bulk-export-page.php
 
 `apply_filters( 'apple_news_bulk_export_capability', 'manage_options' )`
@@ -354,3 +364,55 @@ apply_filters( 'apple_news_layout', array(
 
 Modifies the layout settings from the [Apple News formatting options](Configuration#formatting). The second parameter `$this->content_id()` is the current post ID, allowing you to use this to manipulate these settings for specific posts.
 
+### includes/apple-exporter/class-markdown.php
+
+`apply_filters( 'apple_news_parse_markdown', $this->parse_nodes( $nodes ), $nodes )`
+
+Modifies the nodes that were parsed from the content into markdown format. `$this->parse_nodes( $nodes )` contains the resulting array of markdown. `$nodes` contains an array of the HTML nodes from the body content prior to markdown conversion.
+
+`apply_filters( 'apple_news_markdown_hyperlink', $node->getAttribute( 'href' ) )`
+
+Modifies the URL for a specific hyperlink if for some reason it needed to be reformatted for Apple News, such as to add tracking parameters to track traffic originating from Apple News.
+
+### includes/apple-exporter/builders/class-metadata.php
+
+`apply_filters( 'apple_news_metadata', $meta, $this->content_id() )`
+
+Modifies the metadata for a post. `$meta` is an array of metadata about the post. For more information on metadata, please read the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Metadata.html#//apple_ref/doc/uid/TP40015408-CH3-SW1). `$this->content_id()` contains the current post ID.
+
+### includes/apple-push-api/request/class-request.php
+
+```
+apply_filters( 'apple_news_request_args', array(
+	'timeout' => 30, // required because we need to package all images
+	'reject_unsafe_urls' => true,
+) )
+```
+
+Modifies the arguments sent to the WordPress HTTP API, which is used to communicate with Apple News. Please only modify these settings if you are certain and read the [core documentation on the HTTP API](https://codex.wordpress.org/HTTP_API).
+
+`apply_filters( 'apple_news_post_args', wp_parse_args( $args, $this->default_args ) )`
+
+Modifies the arguments sent to the WordPress HTTP API but only for POST requests.
+
+`apply_filters( 'apple_news_delete_args', wp_parse_args( $args, $this->default_args ) )`
+
+Modifies the arguments sent to the WordPress HTTP API but only for DELETE requests.
+
+`apply_filters( 'apple_news_get_args', wp_parse_args( $args, $this->default_args ) )`
+
+Modifies the arguments sent to the WordPress HTTP API but only for GET requests.
+
+`apply_filters( 'apple_news_api_post_meta', $meta )`
+
+Adds custom metadata to the request. This is different than the metadata added to a post. For more information on API meta, please read the [Apple News API Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/News_API_Ref/index.html#//apple_ref/doc/uid/TP40015409-CH2-SW1).
+
+### includes/apple-exporter/class-workspace.php
+
+`apply_filters( 'apple_news_bundle_source', $source, $filename, $this->content_id )`
+
+Modifies the path to a bundled asset. `$source` contains the full path to the asset. `$filename` contains only the filename. `$this->content_id` contains the post ID. This is most commonly used to replace an image asset before publishing to Apple News.
+
+`apply_filters( 'apple_news_write_json', $content, $this->content_id )`
+
+Similar to `apple_news_generate_json`
