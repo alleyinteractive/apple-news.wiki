@@ -415,4 +415,16 @@ Modifies the path to a bundled asset. `$source` contains the full path to the as
 
 `apply_filters( 'apple_news_write_json', $content, $this->content_id )`
 
-Similar to `apple_news_generate_json`
+Similar to [apple_news_generate_json](#includesapple-exporterclass-exporterphp), but modifies the JSON before it's written to the workspace. `$this->content_id` contains the post ID.
+
+`apply_filters( 'apple_news_get_json', $json, $this->content_id )`
+
+Similar to [apple_news_generate_json](#includesapple-exporterclass-exporterphp), but modifies the JSON as it's retrieved from the workspace. `$this->content_id` contains the post ID.
+
+`apply_filters( 'apple_news_get_bundles', get_post_meta( $this->content_id, self::BUNDLE_META_KEY ), $this->content_id )`
+
+Modifies the list of bundled assets. This is an array of images that were located in the post and need to be sent to Apple News. `$this->content_id` contains the post ID.
+
+`apply_filters( 'apple_news_get_errors', get_post_meta( $this->content_id, self::ERRORS_META_KEY ), $this->content_id )`
+
+Modifies the list of errors encountered during publishing. This would allow you to manipulate this list prior to them being used for validation against your [alert settings](Configuration#advanced-settings) and before they are displayed as notices in the dashboard.
