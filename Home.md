@@ -1,6 +1,6 @@
-# Apple News Wiki
+# Publish to Apple News Plugin Wiki
 
-Welcome to the Apple News wiki. Looking for one of the following?
+Welcome to the Publish to Apple News Plugin wiki. Looking for one of the following?
 
 1. [Installation](installation)
  1. [Automatic Installation](installation#automatic-installation)
