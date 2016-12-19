@@ -110,6 +110,42 @@ This allows you to insert content or take an action at the bottom of the single 
 
 Filter hooks are used to modify a variable. The first parameter is always the data to be modified and additional parameters may also be provided that are relevant to that specific filter. If you're hooking a filter your function must return the data, even if unmodified, or it will simply delete the value.
 
+### includes/apple-exporter/class-exporter.php
+
+`apply_filters( 'apple_news_generate_json', $json, $this->content_id() )`
+
+One of the most powerful filters available. This allows you to change any aspect of the final JSON right before it is sent to Apple News. Some sites use this to replace the content with their own custom templates. `$json` actually contains a PHP array representation of the JSON right before it's encoded for easy editing. `$this->content_id()` contains the post ID.
+
+### admin/apple-actions/index/class-export.php
+
+`apply_filters( 'apple_news_exporter_title', $post->post_title, $post->ID )`
+
+Modifies the title of a specific post for Apple News. 
+
+`apply_filters( 'apple_news_exporter_excerpt', $excerpt, $post->ID )`
+
+Modifies the excerpt a specific post for Apple News. 
+
+`apply_filters( 'apple_news_exporter_post_thumb', $post_thumb, $post->ID )`
+
+Modifies the thumbnail used for a post for Apple News.
+
+`apply_filters( 'apple_news_exporter_byline', $byline, $post->ID )`
+
+Modifies the byline of the post for Apple News.
+
+`apply_filters( 'apple_news_exporter_content_pre', $post->post_content, $post->ID )`
+
+Modifies the contents of a post before `the_content` filter is called. This could be useful to remove shortcodes or oEmbeds that are known to be incompatible with Apple News before they are rendered.
+
+`apply_filters( 'apple_news_exporter_content', $content, $post->ID )`
+
+Modifies the contents of a post after `the_content` filter is called. This could be useful to remove content known to be incompatible with Apple News.
+
+`apply_filters( 'apple_news_content_settings', $settings )`
+
+Modifies the [settings](configuration) used for formatting content.
+
 ### admin/class-admin-apple-bulk-export-page.php
 
 `apply_filters( 'apple_news_bulk_export_capability', 'manage_options' )`
@@ -292,4 +328,29 @@ Modifies available component layouts. For more information on component layouts,
 `apply_filters( 'apple_news_component_text_styles', $this->styles )`
 
 Modifies available component text styles. For more information on component text styles, please read the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/TextStyle.html#//apple_ref/doc/uid/TP40015408-CH77-SW1).
+
+### includes/apple-exporter/components/class-component.php
+
+`apply_filters( 'apple_news_' . $this->get_component_name() . '_json', $this->json )`
+
+This dynamic hook modifies the final JSON output produced by a specific component.
+
+### includes/apple-exporter/components/class-image.php
+
+`apply_filters( 'apple_news_build_image_src', $matches[1], $text )`
+
+Modifies the path to a specific image. `$matches[1]` contains the image src and `$text` contains the post content where it was located.
+
+### includes/apple-exporter/builders/class-layout.php
+
+```
+apply_filters( 'apple_news_layout', array(
+	'columns' => intval( $this->get_setting( 'layout_columns' ) ),
+	'width'   => intval( $this->get_setting( 'layout_width' ) ),
+	'margin'  => intval( $this->get_setting( 'layout_margin' ) ),  // Defaults to 100
+	'gutter'  => intval( $this->get_setting( 'layout_gutter' ) ),  // Defaults to 20
+), $this->content_id() )
+```
+
+Modifies the layout settings from the [Apple News formatting options](Configuration#formatting). The second parameter `$this->content_id()` is the current post ID, allowing you to use this to manipulate these settings for specific posts.
 
