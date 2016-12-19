@@ -4,6 +4,8 @@ We're providing documentation here on these hooks so everyone is aware of what's
 
 ## Action hooks
 
+Action hooks are used to trigger custom functions that rely on knowing when a specific piece of code executes or to insert additional content on template pages. They sometimes are accompanied by parameters that are relevant to the specific action.
+
 ### admin/class-admin-apple-async.php
 
 `do_action( 'apple_news_before_async_push' );`
@@ -105,3 +107,27 @@ This allows you to insert content or take an action at the top of the single pos
 This allows you to insert content or take an action at the bottom of the single post publish page for Apple News.
 
 ## Filter hooks
+
+Filter hooks are used to modify a variable. The first parameter is always the data to be modified and additional parameters may also be provided that are relevant to that specific filter. If you're hooking a filter your function must return the data, even if unmodified, or it will simply delete the value.
+
+### admin/class-admin-apple-bulk-export-page.php
+
+`apply_filters( 'apple_news_bulk_export_capability', 'manage_options' )`
+
+Modifies the capability required to bulk publish posts to Apple News. Defaults to `manage_options`.
+
+`apply_filters( 'apple_news_publish_capability', 'manage_options' )`
+
+Modifies the capability required to publish a single post to Apple News. Defaults to `manage_options`.
+
+### /admin/class-admin-apple-index-page.php
+
+`apply_filters( 'apple_news_list_capability', 'manage_options' )`
+
+Modifies the capability required to view the Apple News list. Defaults to `manage_options`.
+
+### admin/class-admin-apple-meta-boxes.php
+
+`apply_filters( 'apple_news_publish_capability', 'manage_options' )`
+
+[See above]().
