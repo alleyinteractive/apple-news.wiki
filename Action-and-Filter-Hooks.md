@@ -130,4 +130,13 @@ Modifies the capability required to view the Apple News list. Defaults to `manag
 
 `apply_filters( 'apple_news_publish_capability', 'manage_options' )`
 
-[See above]().
+[See above](#adminclass-admin-apple-bulk-export-pagephp).
+
+`apply_filters( 'apple_news_publish_meta_box_context', 'side' )`
+
+Changes the context (i.e. column) where the Apple News meta box appears by default on the post edit screen. Defaults to `side`. For proper usage, please read the documentation on [add_meta_box](https://developer.wordpress.org/reference/functions/add_meta_box/).
+
+`apply_filters( 'apple_news_publish_meta_box_priority', 'high' )`
+
+Changes the priority (i.e. vertical location) where the Apple News meta box appears by default on the post edit screen. Defaults to `side`. For proper usage, please read the documentation on [add_meta_box](https://developer.wordpress.org/reference/functions/add_meta_box/).
+
