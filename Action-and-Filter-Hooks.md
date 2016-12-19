@@ -140,3 +140,68 @@ Changes the context (i.e. column) where the Apple News meta box appears by defau
 
 Changes the priority (i.e. vertical location) where the Apple News meta box appears by default on the post edit screen. Defaults to `side`. For proper usage, please read the documentation on [add_meta_box](https://developer.wordpress.org/reference/functions/add_meta_box/).
 
+### admin/class-admin-apple-news-list-table.php
+
+`apply_filters( 'apple_news_column_default', $default, $column_name, $item )`
+
+Allows you to set the value for any column in any row on the Apple News list. `$default` contains the current value, `$column_name` contains the column name and `$item` contains an array of information about the current row.
+
+```apply_filters( 'apple_news_column_title', sprintf( '%1$s <span>(id:%2$s)</span> %3$s',
+	esc_html( $item->post_title ),
+	absint( $item->ID ),
+	$this->row_actions( $actions ) // can't be escaped but all elements are fully escaped above
+)```
+
+Allows you to change the title of a post in the title column. Values contain the post title, post ID and available row actions, in that order.
+
+```
+apply_filters( 'apple_news_export_list_columns', array(
+	'cb'		=> '<input type="checkbox">',
+	'title'		=> __( 'Title', 'apple-news' ),
+	'updated_at'	=> __( 'Last updated at', 'apple-news' ),
+	'status'	=> __( 'Apple News Status', 'apple-news' ),
+	'sync'		=> __( 'Sync Status', 'apple-news' ),
+)
+```
+
+Allows you to add, edit or delete the columns on the Apple News list table.
+
+```
+apply_filters( 'apple_news_bulk_actions', array(
+	Admin_Apple_Index_Page::namespace_action( 'push' ) => __( 'Publish', 'apple-news' ),
+)
+```
+
+Allows you to add, edit or delete available bulk actions on the Apple News list table.
+
+`apply_filters( 'apple_news_export_table_get_posts_args', $args )`
+
+Allows you to manipulate the `$args` sent to WP_Query to populate the posts on the Apple News list table.
+
+```
+apply_filters( 'apple_news_export_table_pagination_args', array(
+	'total_items' => $total_items,
+	'per_page'    => $this->per_page,
+	'total_pages' => ceil( $total_items / $this->per_page ),
+) )
+```
+
+Allows you to manipulate the arguments for paginating the Apple News list table.
+
+```
+apply_filters( 'apple_news_publish_statuses', array(
+	'' => __( 'Show All Statuses', 'apple-news' ),
+	'published' => __( 'Published', 'apple-news' ),
+	'not_published' => __( 'Not Published', 'apple-news' ),
+	'pending' => __( 'Pending', 'apple-news' ),
+	'deleted' => __( 'Deleted', 'apple-news' ),
+)
+```
+
+If you've added custom statuses to Apple News, this allows you to make them available for filtering the Apple News list table.
+
+### admin/class-admin-apple-news.php
+
+`apply_filters( 'apple_news_post_status_cache_expiration', $cache_expiration, $state )`
+
+Allows you to modify the cache time for API responses. Most responses are cached to avoid repeatedly hitting the API, which would slow down your admin dashboard. `$cache_expiration` is the current cache time and `$state` corresponds to the current [Apple News API status](https://developer.apple.com/library/content/documentation/General/Conceptual/News_API_Ref/ReadArticle.html#//apple_ref/doc/uid/TP40015409-CH13-SW1) for that post. Different statuses are cached for different times since some are more likely to change quickly than others.
