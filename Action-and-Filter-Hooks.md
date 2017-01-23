@@ -391,7 +391,7 @@ apply_filters( 'apple_news_request_args', array(
 
 Modifies the arguments sent to the WordPress HTTP API, which is used to communicate with Apple News. Please only modify these settings if you are certain and read the [core documentation on the HTTP API](https://codex.wordpress.org/HTTP_API).
 
-`apply_filters( 'apple_news_post_args', wp_parse_args( $args, $this->default_args ) )`
+`apply_filters( 'apple_news_post_args', wp_parse_args( $args, $this->default_args ), $post_id )`
 
 Modifies the arguments sent to the WordPress HTTP API but only for POST requests.
 
@@ -403,7 +403,7 @@ Modifies the arguments sent to the WordPress HTTP API but only for DELETE reques
 
 Modifies the arguments sent to the WordPress HTTP API but only for GET requests.
 
-`apply_filters( 'apple_news_api_post_meta', $meta )`
+`apply_filters( 'apple_news_api_post_meta', $meta, $post_id )`
 
 Adds custom metadata to the request. This is different than the metadata added to a post. For more information on API meta, please read the [Apple News API Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/News_API_Ref/index.html#//apple_ref/doc/uid/TP40015409-CH2-SW1).
 
