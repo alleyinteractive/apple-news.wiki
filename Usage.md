@@ -7,9 +7,9 @@
 
 Once the [configuration steps](configuration) are completed, you're ready to publish content to Apple News. If you've chosen to automatically publish your blog content to Apple News, all posts will automatically be pushed to your Apple News channel when published.
 
-The Apple News menu in the dashboard takes you to a list of posts that are eligible for publishing to Apple News.
+The Apple News menu in the dashboard takes you to a list of posts that are eligible for publishing to Apple News. Either click the top menu or the submenu labeled "Articles".
 
-![Apple News Menu](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/apple-news-menu.png) 
+![Apple News Menu](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/apple-news-menu-articles.png) 
 
 It includes all posts of the types you've selected in [Post Type Options](configuration#post-type-options) that are published.
 
@@ -117,6 +117,11 @@ If you need to delete a published post from Apple News, simply click the Delete 
 If you click the "Copy News URL" link, the plugin will display the direct link to the post in Apple News. If accessed from a device with the app installed, your post will open in Apple News. If clicked from a desktop or incompatible device, it will automatically redirect back to the URL for the post on your website, referred to as the "canonical URL".
 
 ![News URL](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/news-url.png)
+
+### Resetting a stuck post
+Occasionally, an error might cause a post to get stuck in pending status. If you're certain this has happened and the post isn't ever going to publish, you can click the Reset link for the post and then try to publish it again.
+
+![Apple News List](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/apple-news-list-reset.png)
 
 ## Publishing from the post edit screen
 
