@@ -111,7 +111,7 @@ If you are not using [automatic updates](Configuration#api-settings) you can sim
 
 ### Deleting posts
 
-If you need to delete a published post from Apple News, simply click the Delete link next to that post. Apple News will display a placeholder indicating that the post is no longer available.
+If you need to delete a published post from Apple News, simply click the Delete link next to that post and confirm that you want to delete it. Apple News will display a placeholder indicating that the post is no longer available.
 
 ### Sharing posts
 If you click the "Copy News URL" link, the plugin will display the direct link to the post in Apple News. If accessed from a device with the app installed, your post will open in Apple News. If clicked from a desktop or incompatible device, it will automatically redirect back to the URL for the post on your website, referred to as the "canonical URL".
