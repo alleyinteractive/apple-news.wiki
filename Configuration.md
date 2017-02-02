@@ -44,7 +44,7 @@ You can also choose whether or not you want a meta box for handling per post set
 
 ## Formatting
 
-Since version 1.2.2, formatting settings have been replaced by [Themes](#themes).
+Since version 1.2.2, formatting settings have been replaced by [Themes](themes).
 
 ## Advanced Settings
 
