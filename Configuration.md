@@ -29,8 +29,9 @@ Once entered and if your channel has been approved, you can begin publishing Wor
 
 You will also notice a few more general settings underneath these fields. This determines how content will be published to your Apple News channel from WordPress.
 
-1. **Automatically publish to Apple News**: Set this to 'yes' to automatically publish every post to your Apple News channel when it's published in WordPress.
-1. **Automatically update Apple News**: Set this to 'yes' to automatically update every published post in Apple News when it's updated in WordPress.
+1. **Automatically publish to Apple News when published in WordPress**: Set this to 'yes' to automatically publish every post to your Apple News channel when it's published in WordPress.
+1. **Automatically update in Apple News when updated in WordPress**: Set this to 'yes' to automatically update every published post in Apple News when it's updated in WordPress.
+1. **Automatically delete from Apple News when deleted in WordPress**: Set this to 'yes' to automatically delete posts from Apple News when they're deleted in WordPress.
 1. **Asynchronously publish to Apple News**: Publish to Apple News using a single scheduled event rather than on publish. This is generally only necessary if you're forced to use bundled images and you're having issues with timeouts on publish. We generally recommend leaving this set to 'no' and [using remote images](#image-settings).
 
 ## Post Type Options
