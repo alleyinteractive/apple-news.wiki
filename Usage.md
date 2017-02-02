@@ -131,7 +131,7 @@ All of the functionality described [in the previous section](#publishing-individ
 
 ![Apple News Meta Box](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/edit-post-metabox.png)
 
-Just as from the Apple News list, you can enter all the same post-specific information right here on the post edit screen. Just as with any other meta box, all of the information here saves when the post is saved, even if it's not yet published. This is especially useful if you're using automatic publishing. This allows you to preconfigure posts for Apple News before they go live.
+Just as from the [Apple News list](#publishing-individual-posts), you can enter all the same post-specific information right here on the post edit screen. Just as with any other meta box, all of the information here saves when the post is saved, even if it's not yet published. This is especially useful if you're using automatic publishing. This allows you to preconfigure posts for Apple News before they go live.
 
 If you're ready to publish the post to Apple News and it's already been published in WordPress, simply click the Publish to Apple News button at the bottom of the meta box. Please note that if you have [automatic publishing enabled](Configuration#api-settings) you will not see this button since the post will be automatically published to Apple News when it's published in WordPress.
 
