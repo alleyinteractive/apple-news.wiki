@@ -192,3 +192,7 @@ Until recently, Apple News required all images to be bundled with the API reques
 ### Checking for errors
 
 If a post is stuck pending publishing to Apple News and no error notice was received in the WordPress dashboard, this likely means that a fatal error occurred during publishing. In order to find out what happened, please check your PHP error logs. This is important troubleshooting information to provide when asking for support. If you don't know where the error logs are located for your site, please ask your web host.
+
+### Post is stuck in pending
+
+See [resetting a stuck post](#resetting-a-stuck-post)
