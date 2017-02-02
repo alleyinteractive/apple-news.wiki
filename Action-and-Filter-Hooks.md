@@ -297,6 +297,12 @@ Modifies the available fonts on for all font dropdowns on the settings page.
 
 Modifies the HTML output for the description of any field. `$name` contains the field name.
 
+### admin/class-admin-apple-sections.php
+
+`apply_filters( 'apple_news_section_taxonomy', 'category' )`
+
+Modifies which taxonomy is used for [section mapping](Sections#mapping-sections-to-categories).
+
 ### admin/class-admin-apple-settings.php
 
 `apply_filters( 'apple_news_settings_sections', $this->sections )`
