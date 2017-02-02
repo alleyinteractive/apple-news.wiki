@@ -28,4 +28,4 @@ Click the Add Category button next to the desired section and just start typing 
 
 When finished, click the Save Changes button at the bottom of the screen to save your new mappings.
 
-For advanced developers, please note that the taxonomy used for mapping can be filtered.
+For advanced developers, please note that the taxonomy used for mapping can be [filtered](Action-and-Filter-Hooks#adminclass-admin-apple-sectionsphp).
