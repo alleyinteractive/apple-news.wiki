@@ -195,4 +195,4 @@ If a post is stuck pending publishing to Apple News and no error notice was rece
 
 ### Post is stuck in pending
 
-See [resetting a stuck post](#resetting-a-stuck-post)
+See [resetting a stuck post](#resetting-a-stuck-post).
