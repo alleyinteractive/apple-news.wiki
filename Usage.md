@@ -83,6 +83,8 @@ Clicking that link will start the process to publish an individual post. You'll 
 
 **Preview**: Whether or not to publish this as a draft. These will appear in the list of "Drafts from CMS" in iCloud Publisher. Please note that if your channel is not yet approved by Apple, you can only publish as draft.
 
+**Sponsored**: Whether or not this is a sponsored post. Apple News will display a small indicator that this is a sponsored post in your channel. Sponsored posts are not allowed without this designation.
+
 **Pull quote**: This is where you can defined a pull quote to appear in the middle of your article. See [Formatting Options](configuration#pull-quote) and the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Pullquote.html#//apple_ref/doc/uid/TP40015408-CH31-SW1) for more information.
 
 **Pull quote position**: This determines whether the pull quote appears in the top third, middle or bottom third of the post content.
