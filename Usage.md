@@ -137,6 +137,8 @@ All of the functionality described [in the previous section](#publishing-individ
 
 Just as from the [Apple News list](#publishing-individual-posts), you can enter all the same post-specific information right here on the post edit screen. Just as with any other meta box, all of the information here saves when the post is saved, even if it's not yet published. This is especially useful if you're using automatic publishing. This allows you to preconfigure posts for Apple News before they go live.
 
+Please note that some of the fields are collapsed by default in order to not clutter the interface. Simply click on the desired section and the fields will be exposed, similar to the WordPress customizer.
+
 If you're ready to publish the post to Apple News and it's already been published in WordPress, simply click the Publish to Apple News button at the bottom of the meta box. Please note that if you have [automatic publishing enabled](Configuration#api-settings) you will not see this button since the post will be automatically published to Apple News when it's published in WordPress.
 
 Once the post is published, the button will be replaced with information about the post in Apple News:
@@ -169,7 +171,19 @@ For more information on how videos are used in the Apple News feed, please refer
 
 ### Image Galleries
 
-You can add image galleries the same way you do in WordPress, by using the “Add Media” button in the WordPress editor. Once there, navigate to “Create Gallery” and choose any images you want. By default, galleries will be shown as a horizontal slide. If desired, you can change this to “Mosaic” style in the plugin settings. For more information on galleries, see the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Gallery.html#//apple_ref/doc/uid/TP40015408-CH17-SW1).
+You can add image galleries the same way you do in WordPress, by using the “Add Media” button in the WordPress editor. Once there, navigate to “Create Gallery” and choose any images you want. By default, galleries will be shown as a horizontal slide. If desired, you can change this to “Mosaic” style in the plugin settings. Captions in galleries are also automatically included in Apple News. For more information on galleries, see the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Gallery.html#//apple_ref/doc/uid/TP40015408-CH17-SW1).
+
+### Embeds
+
+The following embeds in your WordPress content are supported by the plugin and automatically converted into Apple News components:
+
+* HTML5 Audio
+* HTML5 Video
+* YouTube
+* Vimeo
+* Instagram
+* Twitter
+* Facebook
 
 ### Advertisement
 
