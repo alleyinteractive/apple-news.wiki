@@ -9,7 +9,7 @@ Once the [configuration steps](configuration) are completed, you're ready to pub
 
 The Apple News menu in the dashboard takes you to a list of posts that are eligible for publishing to Apple News. Either click the top menu or the submenu labeled "Articles".
 
-![Apple News Menu](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/apple-news-menu-articles.png) 
+![Apple News Menu](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/apple-news-menu-articles.png)
 
 It includes all posts of the types you've selected in [Post Type Options](configuration#post-type-options) that are published.
 
@@ -52,7 +52,7 @@ The fields at the top of the table can be used to filter posts by the following 
 * Published: Published and live in your Apple News channel
 * Not Published: Never sent to Apple News.
 * Pending: Sent to Apple News, but not yet live.
-* Deleted: Deleted from your Apple News channel. 
+* Deleted: Deleted from your Apple News channel.
 
 **Show Posts From** and **Show Posts To**: Use a date picker to select posts that were published only within a certain date range.
 
@@ -62,7 +62,7 @@ There are also standard pagination controls at the top and bottom to manually pa
 
 ### Bulk publishing
 
-Using the checkboxes at the left and the bulk actions menu at the top left, you can select multiple posts to publish. 
+Using the checkboxes at the left and the bulk actions menu at the top left, you can select multiple posts to publish.
 
 1. Check off the posts you want to bulk publish or click the box at the very top to select all posts on that screen.
 1. Select "Publish" from the bulk actions menu in the top left.
@@ -147,13 +147,21 @@ In general, little effort should be required to prepare your content itself for 
 
 By default, images inserted in your content will be placed inline, and will follow WordPress placement rules. You may find your images will be presented better within Apple News if you take the time to set the appearance of each image. To do this, in the WordPress text editor, click on an image, which will display a contextual alignment menu. This will provide you with a series of simple granular controls, allowing you to determine more precisely where each image will be displayed when your post appears in Apple News.
 
-The featured image on your post will automatically be used as the Apple News cover image. If no featured image is found, the first available image in the post will be used as the cover and will be automatically removed from the body in order to avoid duplication.
-
 Note that images smaller than the body width on a given device will always be aligned. If you want to display an image without alignment, make sure it's big enough to be full width.
 
-### Covers
+### Cover Art
 
-You may also select an image to appear as a banner at the top of your post. To do this, choose a featured image by clicking on the “Set Featured Image” link when creating or updating a post. The image will displayed full width at the top of the selected post.
+The featured image on your post will be used as the default Apple News cover image. The image will displayed full width at the top of the selected post. If no featured image is found, the first available image in the post will be used as the cover and will be automatically removed from the body in order to avoid duplication.
+
+You can also specify specific cover art images when publishing both from the (post edit screen)[usage#publishing-from-the-post-edit-screen] and the [Apple News list](usage#publishing-and-managing-articles-from-the-apple-news-list).
+
+You can read more about how cover art is used in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/CoverArt.html#//apple_ref/doc/uid/TP40015408-CH108-SW1).
+
+### Video in Feed
+
+Apple News also support videos in the Apple News feed provided to readers in the app. If you have an HTML5 compatible MP4 `<video>` in your post, the first one that is detected will automatically be added to the Apple News meta data for use by Apple News. If your video includes a poster image, it will also automatically be provided to Apple News as the stillURL for that video.
+
+For more information on how videos are used in the Apple News feed, please refer to the documentation for videoURL in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Metadata.html).
 
 ### Image Galleries
 
