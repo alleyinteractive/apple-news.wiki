@@ -1,5 +1,5 @@
 ## 1.2.3
-* Allow mapping themes to Apple News sections
+* Allowed mapping themes to Apple News sections
 * Added support for videos in the feed
 * Added support for maturity rating
 * Added support for cover art
