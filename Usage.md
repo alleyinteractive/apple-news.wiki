@@ -85,9 +85,13 @@ Clicking that link will start the process to publish an individual post. You'll 
 
 **Sponsored**: Whether or not this is a sponsored post. Apple News will display a small indicator that this is a sponsored post in your channel. Sponsored posts are not allowed without this designation.
 
+**Maturity Rating**: This allows you to set an optional maturity rating on the post. Values can be Kids, Mature or General. For more information on maturity ratings, please read the [Create Article endpoint documentation in the Apple News API Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/News_API_Ref/CreateArticle.html#//apple_ref/doc/uid/TP40015409-CH14-SW1).
+
 **Pull quote**: This is where you can defined a pull quote to appear in the middle of your article. See [Formatting Options](configuration#pull-quote) and the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Pullquote.html#//apple_ref/doc/uid/TP40015408-CH31-SW1) for more information.
 
 **Pull quote position**: This determines whether the pull quote appears in the top third, middle or bottom third of the post content.
+
+**Cover art**: You can set one or more cover art images below. Only one image is required in order to enable cover art functionality. The image you provide will be cropped and/or resized to the minimum dimensions listed, and smaller versions will be created by Apple News as necessary. You can read more about how cover art is used in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/CoverArt.html#//apple_ref/doc/uid/TP40015408-CH108-SW1).
 
 When you're ready to publish, just click Save Settings and Publish to Apple News. All settings entered are stored with the post and can be edited later from the [Apple News meta box on the post edit screen](#publishing-from-the-post-edit-screen).
 
