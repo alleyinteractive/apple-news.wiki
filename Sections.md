@@ -29,3 +29,15 @@ Click the Add Category button next to the desired section and just start typing 
 When finished, click the Save Changes button at the bottom of the screen to save your new mappings.
 
 For advanced developers, please note that the taxonomy used for mapping can be [filtered](Action-and-Filter-Hooks#adminclass-admin-apple-sectionsphp).
+
+## Mapping Themes to Sections
+
+You can also map a theme to automatically be used for posts with a specific Apple News section, if you want to use something other than the active theme. This will only work for posts with precisely one Apple News section to avoid conflicts.
+
+To configure this, click the Sections submenu under the Apple News menu in the admin dashboard. You'll reach the same screen shown above for [mapping sections to categories](#mapping-sections-to-categories).
+
+![Select Theme for Section](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/section-select-theme.png)
+
+In the rightmost column, you can select from all of the available themes. Any post matching only this Apple News section will now use the selected theme.
+
+When finished, click the Save Changes button at the bottom of the screen to save your new mappings.
