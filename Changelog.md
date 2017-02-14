@@ -1,3 +1,11 @@
+## 1.2.3
+* Allow mapping themes to Apple News sections
+* Added support for videos in the feed
+* Added support for maturity rating
+* Added support for cover art
+* Added support for the Facebook component
+* Added support for captions in galleries
+
 ## 1.2.2
 * Created Apple News themes and moved all formatting settings to themes
 * Added support for sponsored content (isSponsored)
