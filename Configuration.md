@@ -52,10 +52,6 @@ Advanced settings allow for control over additional options for global formattin
 
 ![Advanced Settings](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/settings-advanced-settings.png)
 
-### Line Heights
-
-This allows you to edit the global line height of three major components, the body, the pull quote and all headings.
-
 ### Alerts
 
 Alerts allow you to be notified of issues while publishing content. They can be set to one of three options:
@@ -78,9 +74,15 @@ As of version 1.2.0, all warnings provide direct links to the support forums for
 
 ### Image Settings
 
-This is where you can specify whether or not to use remote images. The Apple News API originally required all images to be bundled with the content in the API request. However, it can now download the images remotely after the API request is made, which is referred to as using remote images. This is much faster and virtually immune to timeouts when publishing. Therefore, it is **strong recommended you set this to 'yes'**.
+**Use Remote Images?** This is where you can specify whether or not to use remote images. The Apple News API originally required all images to be bundled with the content in the API request. However, it can now download the images remotely after the API request is made, which is referred to as using remote images. This is much faster and virtually immune to timeouts when publishing. Therefore, it is **strongly recommended you set this to 'yes'**.
 
 If your images are not publicly accessible, such as in a local development environment, you should set this to 'no' and use bundled images. To use remote images, the Apple News API must be able to access your images at a publicly available URL.
+
+**Use Full-Bleed Images?** This setting overrides the normal display settings for images so that they span edge-to-edge without a gutter. This setting works best with landscape-oriented images.
+
+### Formatting Settings
+
+**Enable HTML Support?** When this setting is enabled, body fields will use Apple News HTML format instead of Markdown, which allows for certain inline formatting options to be applied, such as <code> and <pre> tags.
 
 ## Developer Tools
 
