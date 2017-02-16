@@ -82,7 +82,7 @@ If your images are not publicly accessible, such as in a local development envir
 
 ### Formatting Settings
 
-**Enable HTML Support?** When this setting is enabled, body fields will use Apple News HTML format instead of Markdown, which allows for certain inline formatting options to be applied, such as <code> and <pre> tags.
+**Enable HTML Support?** When this setting is enabled, body fields will use Apple News HTML format instead of Markdown, which allows for certain inline formatting options to be applied, such as &lt;code&gt; and &lt;pre&gt; tags.
 
 ## Developer Tools
 
