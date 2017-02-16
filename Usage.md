@@ -159,7 +159,7 @@ Note that images smaller than the body width on a given device will always be al
 
 The featured image on your post will be used as the default Apple News cover image. The image will displayed full width at the top of the selected post. If no featured image is found, the first available image in the post will be used as the cover and will be automatically removed from the body in order to avoid duplication.
 
-You can also specify specific cover art images when publishing both from the (post edit screen)[usage#publishing-from-the-post-edit-screen] and the [Apple News list](usage#publishing-and-managing-articles-from-the-apple-news-list).
+You can also specify specific cover art images when publishing both from the [post edit screen](usage#publishing-from-the-post-edit-screen) and the [Apple News list](usage#publishing-and-managing-articles-from-the-apple-news-list).
 
 You can read more about how cover art is used in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/CoverArt.html#//apple_ref/doc/uid/TP40015408-CH108-SW1).
 
