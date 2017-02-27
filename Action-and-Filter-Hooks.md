@@ -166,7 +166,7 @@ Modifies the capability required to bulk publish posts to Apple News. Defaults t
 
 Modifies the capability required to publish a single post to Apple News. Defaults to `manage_options`.
 
-### /admin/class-admin-apple-index-page.php
+### admin/class-admin-apple-index-page.php
 
 `apply_filters( 'apple_news_list_capability', 'manage_options' )`
 
@@ -267,6 +267,12 @@ Allows you to change any success, info or error notice that appears in the dashb
 `apply_filters( 'apple_news_delete_capability', 'manage_options' )`
 
 Modifies the capability required to delete a single post from Apple News. Defaults to `manage_options`.
+
+### admin/partials/page-json.php
+
+`apply_filters( 'apple_news_json_editor_ace_theme', 'ace/theme/textmate', $component, $field_name );`
+
+Modifies the JSON editor theme. `$field_name` contains the name of the component being edited. `$field_name` contains the name of the specific field.
 
 ### admin/settings/class-admin-apple-settings-section-post-types.php
 
