@@ -12,7 +12,7 @@ You will then see a form that shows the editable JSON specs for that component.
 
 ![Component JSON editing](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/json-edit-component.png)
 
-Some specs will include values in the format `%%token%%`. These are tokens that represent dynamic values that will be inserted into the JSON when the post is published to Apple News. These may be post-specific values or values that come from the theme. You may remove tokens if you want, but you cannot add new ones since there are a specific set of tokens that are supported by each spec.
+Some specs will include values in the format `#token#`. These are tokens that represent dynamic values that will be inserted into the JSON when the post is published to Apple News. These may be post-specific values or values that come from the theme. You may remove tokens if you want, but you cannot add new ones since there are a specific set of tokens that are supported by each spec.
 
 When you have finished editing, click the Save JSON button. The new specs will now be used for that component when publishing posts to Apple News moving forward.
 
