@@ -122,3 +122,82 @@ The style for level 5 (H5) components.
 ### Level 6 Style
 The style for level 6 (H6) components.
 
+## Image
+
+### JSON without caption
+Main component JSON for images without captions.
+
+### JSON with caption
+Main component JSON for images with captions.
+
+### Anchored Layout
+Layout for images that are anchored to another component.
+
+### Non-anchored Layout
+Layout for images that are not anchored to another component.
+
+### Non-anchored with Full Bleed Images Layout
+Layout for images that are not anchored to another component when [full bleed images](Configuration#image-settings) are enabled.
+
+## Instagram
+
+### JSON
+The main component JSON.
+
+## Intro
+
+### JSON
+The main component JSON.
+
+### Style
+The default component style.
+
+## Quote
+
+### Blockquote Without Border JSON
+Main component JSON when borders are not enabled for blockquotes in the [theme](Themes#blockquote).
+
+### Blockquote With Border JSON
+Main component JSON when borders are enabled for blockquotes in the [theme](Themes#blockquote).
+
+### Blockquote Layout
+The default blockquote layout.
+
+### Blockquote Style
+The default blockquote style.
+
+### Pull quote Without Border JSON
+Main component JSON when borders are not enabled for blockquotes in the [theme](Themes#pull-quote).
+
+### Pull quote With Border JSON
+Main component JSON when borders are enabled for blockquotes in the [theme](Themes#pull-quote).
+
+### Pull quote Layout
+The default blockquote layout.
+
+### Pull quote Styke
+The default blockquote style.
+
+## Title
+
+### JSON
+The main component JSON.
+
+### Style
+The default component style.
+
+### Layout
+The default component layout.
+
+## Tweet
+
+### JSON
+The main component JSON.
+
+### Layout
+The default component layout.
+
+## Video
+
+### JSON
+The main component JSON.
