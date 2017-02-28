@@ -1,0 +1,1 @@
+For advanced users, the Apple News plugin allows you to customize JSON.
