@@ -26,7 +26,6 @@ The main component JSON.
 ### Layout
 The default component layout.
 
-
 ## Audio
 
 ### JSON
