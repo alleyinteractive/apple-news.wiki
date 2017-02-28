@@ -43,13 +43,17 @@ The body corresponds to the main paragraphs of text in your content. Anything en
 
 **Body font size**
 
+**Body line height**
+
+**Body tracking**: Percentage of font size.
+
 **Body font color**
 
 **Body font hyperlink color**
 
 **Body background color**
 
-**Body alignment**: Can be left, right or center.
+**Body orientation**: Can be left, right or center. Controls margins on larger screens. Left orientation includes one column of margin on the right, right orientation includes one column of margin on the left, and center orientation includes one column of margin on either side.
 
 Read more about formatting the body in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Body.html#//apple_ref/doc/uid/TP40015408-CH9-SW1).
 
@@ -57,11 +61,21 @@ Read more about formatting the body in the [Apple News Format Reference](https:/
 
 The first letter at the beginning of your post can be converted to a drop cap, which is a large letter that span multiple paragraphs. It's a nice visual touch for your readers, though not required. You can format the drop cap with the following options:
 
-**Drop cap font**
-
 **Use initial drop cap**: Turns the drop cap on and off.
 
+**Drop cap background color**
+
 **Drop cap font color**
+
+**Drop cap font face**
+
+**Drop cap number of characters**
+
+**Drop cap number of lines**: Must be an integer between 2 and 10. Actual number of lines occupied will vary based on device size.
+
+**Drop cap number of raised lines**
+
+**Drop cap padding**
 
 Read more about formatting the drop cap in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/DropCapStyle.html#//apple_ref/doc/uid/TP40015408-CH61-SW1).
 
@@ -69,8 +83,10 @@ Read more about formatting the drop cap in the [Apple News Format Reference](htt
 
 The byline displays the article's author and publish date.
 
-**Byline font**
+**Byline font face**
 **Byline font size**
+**Byline line height**
+**Byline tracking**: Percentage of font size.
 **Byline font color**
 **Byline format**: Two tokens can be present, #author# to denote the location of the author name and a [PHP date format](http://php.net/manual/en/function.date.php) string also encapsulated by #. The default format is "by #author# | #M j, Y | g:i A#". Note that byline format updates only preview on save.
 
@@ -88,7 +104,7 @@ Headings are used for `<h1>` through `<h6>` tags that are present in your conten
 
 **Header 1 line height**
 
-**Header 1 tracking (in percentage of font size)**
+**Header 1 tracking**: Percentage of font size.
 
 **Header 2 font face**
 
@@ -98,7 +114,7 @@ Headings are used for `<h1>` through `<h6>` tags that are present in your conten
 
 **Header 2 line height**
 
-**Header 2 tracking (in percentage of font size)**
+**Header 2 tracking**: Percentage of font size.
 
 **Header 3 font face**
 
@@ -108,7 +124,7 @@ Headings are used for `<h1>` through `<h6>` tags that are present in your conten
 
 **Header 3 line height**
 
-**Header 3 tracking (in percentage of font size)**
+**Header 3 tracking**: Percentage of font size.
 
 **Header 4 font face**
 
@@ -118,7 +134,7 @@ Headings are used for `<h1>` through `<h6>` tags that are present in your conten
 
 **Header 4 line height**
 
-**Header 4 tracking (in percentage of font size)**
+**Header 4 tracking**: Percentage of font size.
 
 **Header 5 font face**
 
@@ -128,7 +144,7 @@ Headings are used for `<h1>` through `<h6>` tags that are present in your conten
 
 **Header 5 line height**
 
-**Header 5 tracking (in percentage of font size)**
+**Header 5 tracking**: Percentage of font size.
 
 **Header 6 font face**
 
@@ -138,10 +154,22 @@ Headings are used for `<h1>` through `<h6>` tags that are present in your conten
 
 **Header 6 line height**
 
-**Header 6 tracking (in percentage of font size)**
+**Header 6 tracking**: Percentage of font size.
 
 
 Read more about formatting headings in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Heading.html#//apple_ref/doc/uid/TP40015408-CH19-SW1).
+
+###Image caption
+
+**Caption font face**
+
+**Caption font size**
+
+**Caption line height**
+
+**Caption tracking**: Percentage of font size.
+
+**Caption font color**
 
 ###Pull quote
 
@@ -153,9 +181,11 @@ Pull quotes are a block of text that can appear in the middle of your article to
 
 **Pull quote line height**
 
-**Pull quote tracking (in percentage of font size)**
+**Pull quote tracking**: Percentage of font size.
 
 **Pull quote color**
+
+**Pull hanging punctuation**: If set to "yes," adds smart quotes (if not already present) and sets the hanging punctuation option to true.
 
 Pull quotes also have a top and bottom border to make them stand out from the content.
 
@@ -179,7 +209,7 @@ Blockquotes are a block of text that can appear throughout your article to highl
 
 **Blockquote line height**
 
-**Blockquote tracking (in percentage of font size)**
+**Blockquote tracking**: Percentage of font size.
 
 **Blockquote color**
 
@@ -194,6 +224,18 @@ Blockquote also have a left border and background to make them stand out from th
 **Blockquote background color**
 
 Read more about formatting blockquotes in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Quote.html#//apple_ref/doc/uid/TP40015408-CH32-SW1).
+
+###Monospaced (`<pre>`, `<code>`, `<samp>`)
+
+**Monospaced font face**
+
+**Monospaced font size**
+
+**Monospaced line height**
+
+**Monospaced tracking**: Percentage of font size.
+
+**Monospaced font color**
 
 ###Gallery
 
@@ -213,7 +255,7 @@ Read more about advertisements in the [Apple News Format Reference](https://deve
 
 ### Component order
 
-Drag these to change the order of the cover (i.e. your featured image), title and byline at the top of the article. Note that if you don't set a featured image, Apple News will automatically promote the first image in your post content to this location.
+Drag these to change the order of the cover (i.e. your featured image), title and byline at the top of the article. Note that if you don't set a featured image, Apple News will automatically promote the first image in your post content to this location. If you want to remove any or all of these components, drag them to the Inactive column on the right.
 
 ## Deleting Themes
 
