@@ -21,7 +21,104 @@ The following components and JSON specs are supported:
 ## Advertisement
 
 ### JSON
-Main component JSON.
+The main component JSON.
 
 ### Layout
 The default component layout.
+
+## Audio
+
+### JSON
+The main component JSON.
+
+## Body
+
+### JSON
+The main component JSON.
+
+### Layout
+The default component layout.
+
+### Layout for Last Component
+Layout settings for the last body component only.
+
+### Default Style
+The default component style.
+
+### Drop Cap Style
+The style for the first body component when drop caps are enabled.
+
+## Byline
+
+### JSON
+The main component JSON.
+
+### Style
+The default component style.
+
+### Layout
+The default component layout.
+
+## Cover
+
+### JSON
+The main component JSON.
+
+### Layout
+The default component layout.
+
+### Below Text Layout
+The component layout to use when the cover is positioned below text.
+
+## Divider
+
+### JSON
+The main component JSON.
+
+### Layout
+The default component layout.
+
+## Embed Web Video (Youtube/Vimeo)
+
+### JSON
+The main component JSON.
+
+## Facebook
+
+### JSON
+The main component JSON.
+
+## Gallery
+
+### JSON
+The main component JSON.
+
+### Layout
+The default component layout.
+
+## Heading
+
+### JSON
+The main component JSON.
+
+### Layout
+The default component layout.
+
+### Level 1 Style
+The style for level 1 (H1) components.
+
+### Level 2 Style
+The style for level 2 (H2) components.
+
+### Level 3 Style
+The style for level 3 (H3) components.
+
+### Level 4 Style
+The style for level 4 (H4) components.
+
+### Level 5 Style
+The style for level 5 (H5) components.
+
+### Level 6 Style
+The style for level 6 (H6) components.
+
