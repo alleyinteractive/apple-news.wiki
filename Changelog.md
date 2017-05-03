@@ -1,3 +1,25 @@
+## 1.2.7
+* Fixed a bug where HTML tags were being stripped before being sent to the API.
+* Fixed a bug where older theme files couldn't be imported if new formatting settings were added.
+
+## 1.2.6
+* WP Standards: Ensured all instances of in_array use the strict parameter
+* WP Standards: Replaced all remaining instances of == with ===
+* WP Standards: Replaced all remaining instances of != with !==
+* WP Standards: Ensured all calls to wp_die with translated strings were escaped
+* WP Standards: Added escaping in a few additional places
+* WP Standards: Replaced all remaining instances of json_encode with wp_json_encode
+* Bugfix: Root-relative URLs for images, audio, and video are now supported
+* Bugfix: Images, audio, and video with blank or invalid URLs are no longer included, avoiding an error with the API
+* Bugfix: Image blocks with multiple src attributes (e.g., when using a lazyload plugin with a raw <img> tag in the <noscript> block) are now intelligently probed
+
+## 1.2.5
+* Bugfix: Fixed version of PHPUnit at 5.7.* for PHP 7.* and 4.8.* for PHP 5.* in the Travis configuration to fix a bug with incompatibility with PHPUnit 6
+* Bugfix: Set the base URL for the Apple News API to https://news-api.apple.com everywhere for better adherence to official guidance in the API docs (props to ffffelix for providing the initial PR)
+* Bugfix: Made the administrator email on the settings screen no longer required if debug mode is set to "no"
+* Bugfix: Converted the error that occurs when a list of sections cannot be retrieved from the API to a non-fatal to fix a problem where the content of the editor would appear white-on-white
+* Bugfix: Resolved an error that occurs on some systems during plugin activation on the Add New screen due to a duplicated root plugin file in the WordPress.org version of the plugin
+
 ## 1.2.4
 * Added an interface for customizing of component JSON
 * Added support for making certain components inactive
