@@ -196,7 +196,8 @@ Allows you to set the value for any column in any row on the Apple News list. `$
 	esc_html( $item->post_title ),
 	absint( $item->ID ),
 	$this->row_actions( $actions ) // can't be escaped but all elements are fully escaped above
-)```
+)
+```
 
 Allows you to change the title of a post in the title column. Values contain the post title, post ID and available row actions, in that order.
 
