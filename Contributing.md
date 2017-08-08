@@ -1,6 +1,6 @@
 ## Coding standards
 
-All [PHP](https://make.wordpress.org/core/handbook/best-practices/coding-standards/php/), [JavaScript](https://make.wordpress.org/core/handbook/best-practices/coding-standards/javascript/), [CSS](https://make.wordpress.org/core/handbook/best-practices/coding-standards/css/) and [HTML](https://make.wordpress.org/core/handbook/best-practices/coding-standards/html/) code must follow [WordPress Coding Standards]().
+All [PHP](https://make.wordpress.org/core/handbook/best-practices/coding-standards/php/), [JavaScript](https://make.wordpress.org/core/handbook/best-practices/coding-standards/javascript/), [CSS](https://make.wordpress.org/core/handbook/best-practices/coding-standards/css/) and [HTML](https://make.wordpress.org/core/handbook/best-practices/coding-standards/html/) code must follow [WordPress Coding Standards](https://make.wordpress.org/core/handbook/best-practices/coding-standards/).
 
 ## Requirements
 
