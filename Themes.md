@@ -1,4 +1,4 @@
-Themes allow you to create custom sets of formatting settings for your posts. The Publish to Apple News plugin creates a default theme for Apple News. However, many of the individual component settings can be highly customized so you can create your own unique design for your Apple News content.
+Themes allow you to create custom sets of formatting settings for your posts. The Publish to Apple News plugin creates a set of default themes for Apple News. You can choose one of the example themes as a starting point, and can customize individual component settings so you can create your own unique design for your Apple News content.
 
 
 To get started, click the Themes submenu under Apple News.
@@ -8,7 +8,7 @@ To get started, click the Themes submenu under Apple News.
 
 ## Creating Themes
 
-Apple News automatically adds a Default theme. If you were using the plugin prior to version 1.2.2 when themes were introduced, your current Formatting settings will automatically be imported into the Default theme.
+Apple News automatically adds a Default theme as well as several example themes. If you were using the plugin prior to version 1.2.2 when themes were introduced, your current Formatting settings will automatically be imported into the Default theme. If you were using the plugin prior to version 1.3.0 when additional example themes were introduced, you can load them by using the Load Example Themes button on the Themes page.
 
 ![Theme List](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/themes-list.png)
 
@@ -257,13 +257,17 @@ Read more about advertisements in the [Apple News Format Reference](https://deve
 
 Drag these to change the order of the cover (i.e. your featured image), title and byline at the top of the article. Note that if you don't set a featured image, Apple News will automatically promote the first image in your post content to this location. If you want to remove any or all of these components, drag them to the Inactive column on the right.
 
+### Screenshots
+
+You can optionally provide a URL to a screenshot of your theme. The URL can be to an image in the media library of your site, but does not need to be. Screenshots should be 1200x900 in PNG format.
+
 ## Deleting Themes
 
-From the main theme list, click the Delete link next to any theme to remove it. Please note that you cannot delete the active theme. To delete the active theme, you must first switch to another theme. If there is only one theme installed, it cannot be deleted.
+From the main theme list, click the Delete button on any theme to remove it. Please note that you cannot delete the active theme. To delete the active theme, you must first switch to another theme. If there is only one theme installed, it cannot be deleted.
 
 ## Exporting Themes
 
-From the main theme list, click the Export link to download a JSON file of your theme settings. The name of the theme is stored within the file, so it's safe to rename this file as you wish. This file can be shared with other sites to import the theme settings.
+From the main theme list, click the Export button on any theme to download a JSON file of your theme settings. The name of the theme is stored within the file, so it's safe to rename this file as you wish. This file can be shared with other sites to import the theme settings.
 
 ## Importing Themes
 
