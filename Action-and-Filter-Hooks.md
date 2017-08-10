@@ -48,16 +48,6 @@ This action fires before a post is pushed to Apple News. `$this->id` is the Word
 
 This action fires after a post is pushed to Apple News. `$this->id` is the WordPress post ID and `$result` contains an array with the full API response from Apple News.
 
-### includes/apple-exporter/class-workspace.php
-
-`do_action( 'apple_news_before_clean_up' );`
-
-This action fires before the workspace is cleaned up. The workspace is simply a set of meta values that store information about the post, such as images and errors that occur during publishing. It's no longer needed once the post is published so this information is removed to not clutter your database. This hook might be useful if you wanted to do something with this information prior to clean up.
-
-`do_action( 'apple_news_after_clean_up' );`
-
-This action fires after the workspace is cleaned up and the above meta values are deleted.
-
 ### admin/partials/page_bulk_export.php
 
 `do_action( 'apple_news_before_bulk_export_table' )`
@@ -78,7 +68,7 @@ This allows you to insert content or take an action before the Apple News list t
 
 This allows you to insert content or take an action after the Apple News list table.
 
-### admin/partials/page_options.php
+### admin/partials/page_options_section.php, admin/partials/page_options_section_hidden.php, and admin/partials/page_theme_edit.php
 
 `do_action( 'apple_news_before_setting_group', $group )`
 
@@ -105,6 +95,16 @@ This allows you to insert content or take an action at the top of the single pos
 `do_action( 'apple_news_after_single_settings' )`
 
 This allows you to insert content or take an action at the bottom of the single post publish page for Apple News.
+
+### includes/apple-exporter/class-workspace.php
+
+`do_action( 'apple_news_before_clean_up' );`
+
+This action fires before the workspace is cleaned up. The workspace is simply a set of meta values that store information about the post, such as images and errors that occur during publishing. It's no longer needed once the post is published so this information is removed to not clutter your database. This hook might be useful if you wanted to do something with this information prior to clean up.
+
+`do_action( 'apple_news_after_clean_up' );`
+
+This action fires after the workspace is cleaned up and the above meta values are deleted.
 
 ## Filter hooks
 
