@@ -159,7 +159,7 @@ Headings are used for `<h1>` through `<h6>` tags that are present in your conten
 
 Read more about formatting headings in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Heading.html#//apple_ref/doc/uid/TP40015408-CH19-SW1).
 
-###Image caption
+### Image caption
 
 **Caption font face**
 
@@ -171,7 +171,7 @@ Read more about formatting headings in the [Apple News Format Reference](https:/
 
 **Caption font color**
 
-###Pull quote
+### Pull quote
 
 Pull quotes are a block of text that can appear in the middle of your article to highlight an important quote or concept. These can be added when you publish.
 
@@ -199,7 +199,7 @@ Pull quotes also have a top and bottom border to make them stand out from the co
 
 Read more about formatting pull quotes in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Pullquote.html#//apple_ref/doc/uid/TP40015408-CH31-SW1).
 
-###Blockquote
+### Blockquote
 
 Blockquotes are a block of text that can appear throughout your article to highlight an important quotes. They are created using the `<blockquote>` tag in WordPress.
 
@@ -225,7 +225,7 @@ Blockquote also have a left border and background to make them stand out from th
 
 Read more about formatting blockquotes in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Quote.html#//apple_ref/doc/uid/TP40015408-CH32-SW1).
 
-###Monospaced (`<pre>`, `<code>`, `<samp>`)
+### Monospaced (`<pre>`, `<code>`, `<samp>`)
 
 **Monospaced font face**
 
@@ -237,13 +237,13 @@ Read more about formatting blockquotes in the [Apple News Format Reference](http
 
 **Monospaced font color**
 
-###Gallery
+### Gallery
 
 **Gallery type**: Can either be a standard gallery, or mosaic.
 
 Read more about formatting galleries in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Gallery.html#//apple_ref/doc/uid/TP40015408-CH17-SW1).
 
-###Advertisement
+### Advertisement
 
 **Enable advertisements**
 
