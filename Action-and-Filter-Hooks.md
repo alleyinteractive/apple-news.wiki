@@ -110,52 +110,6 @@ This action fires after the workspace is cleaned up and the above meta values ar
 
 Filter hooks are used to modify a variable. The first parameter is always the data to be modified and additional parameters may also be provided that are relevant to that specific filter. If you're hooking a filter your function must return the data, even if unmodified, or it will simply delete the value.
 
-### includes/apple-exporter/class-exporter.php
-
-`apply_filters( 'apple_news_generate_json', $json, $this->content_id() )`
-
-One of the most powerful filters available. This allows you to change any aspect of the final JSON right before it is sent to Apple News. Some sites use this to replace the content with their own custom templates. `$json` actually contains a PHP array representation of the JSON right before it's encoded for easy editing. `$this->content_id()` contains the post ID.
-
-### admin/apple-actions/index/class-export.php
-
-`apply_filters( 'apple_news_exporter_title', $post->post_title, $post->ID )`
-
-Modifies the title of a specific post for Apple News. 
-
-`apply_filters( 'apple_news_exporter_excerpt', $excerpt, $post->ID )`
-
-Modifies the excerpt a specific post for Apple News. 
-
-`apply_filters( 'apple_news_exporter_post_thumb', $post_thumb, $post->ID )`
-
-Modifies the thumbnail used for a post for Apple News.
-
-`apply_filters( 'apple_news_exporter_byline', $byline, $post->ID )`
-
-Modifies the byline of the post for Apple News.
-
-`apply_filters( 'apple_news_exporter_content_pre', $post->post_content, $post->ID )`
-
-Modifies the contents of a post before `the_content` filter is called. This could be useful to remove shortcodes or oEmbeds that are known to be incompatible with Apple News before they are rendered.
-
-`apply_filters( 'apple_news_exporter_content', $content, $post->ID )`
-
-Modifies the contents of a post after `the_content` filter is called. This could be useful to remove content known to be incompatible with Apple News.
-
-`apply_filters( 'apple_news_content_settings', $settings )`
-
-Modifies the [settings](configuration) used for formatting content.
-
-### admin/apple-actions/index/class-push.php
-
-`apply_filters( 'apple_news_is_post_in_sync', $in_sync, $this->id, $api_time, $local_time )`
-
-Modifies whether or not the post is in sync with Apple News. By default, the plugin simply compares the last modified time to the last time it was pushed to Apple News. If you want to apply custom logic, you can do that by modifying `$in_sync`. The most common use case is to not update posts based on custom criteria. `$this->id` contains the post ID. `$api_time` contains the timestamp when the article was last pushed to Apple News. `$local_time` contains a timestamp with the last time the post was updated in WordPress.
-
-`apply_filters( 'apple_news_skip_push', false, $this->id )`
-
-Allows you to stop publication of a post to Apple News based on your own custom logic. A common use case is to not publish posts with a certain category or tag. By default this is always `false` as all posts are published once they reach this step. `$this->id` contains the post ID.
-
 ### admin/class-admin-apple-bulk-export-page.php
 
 `apply_filters( 'apple_news_bulk_export_capability', 'manage_options' )`
@@ -172,11 +126,13 @@ Modifies the capability required to publish a single post to Apple News. Default
 
 Modifies the capability required to view the Apple News list. Defaults to `manage_options`.
 
+### admin/class-admin-apple-json.php
+
+`apply_filters( 'apple_news_settings_capability', 'manage_options' )`
+
+Modifies the capability required to edit Apple News settings. Defaults to `manage_options`.
+
 ### admin/class-admin-apple-meta-boxes.php
-
-`apply_filters( 'apple_news_publish_capability', 'manage_options' )`
-
-[See above](#adminclass-admin-apple-bulk-export-pagephp).
 
 `apply_filters( 'apple_news_publish_meta_box_context', 'side' )`
 
@@ -269,7 +225,87 @@ Allows you to change any success, info or error notice that appears in the dashb
 
 Modifies the capability required to delete a single post from Apple News. Defaults to `manage_options`.
 
-### admin/partials/page-json.php
+### admin/class-admin-apple-sections.php
+
+`apply_filters( 'apple_news_section_taxonomy', 'category' )`
+
+Modifies which taxonomy is used for [section mapping](Sections#mapping-sections-to-categories).
+
+`apply_filters( 'apple_news_settings_capability', 'manage_options' )`
+
+Modifies the capability required to edit Apple News settings. Defaults to `manage_options`.
+
+### admin/class-admin-apple-settings.php
+
+`apply_filters( 'apple_news_settings_sections', $this->sections )`
+
+Modifies the available sections on the settings page.
+
+`apply_filters( 'apple_news_settings_capability', 'manage_options' )`
+
+Modifies the capability required to edit Apple News settings. Defaults to `manage_options`.
+
+`apply_filters( 'apple_news_loaded_settings', $this->loaded_settings )`
+
+Modifies the current settings in the database immediately after they're loaded. However, it does not change the settings in the database.
+
+### admin/class-admin-apple-themes.php
+
+`apply_filters( 'apple_news_field_description_output_html', '<br/><i>' . $description . '</i>', $name )`
+
+Modifies the HTML output for the description of any field. `$name` contains the field name.
+
+`apply_filters( 'apple_news_settings_capability', 'manage_options' )`
+
+Modifies the capability required to edit Apple News settings. Defaults to `manage_options`.
+
+### admin/apple-actions/index/class-export.php
+
+`apply_filters( 'apple_news_exporter_title', $post->post_title, $post->ID )`
+
+Modifies the title of a specific post for Apple News.
+
+`apply_filters( 'apple_news_exporter_excerpt', $excerpt, $post->ID )`
+
+Modifies the excerpt a specific post for Apple News.
+
+`apply_filters( 'apple_news_exporter_post_thumb', $post_thumb, $post->ID )`
+
+Modifies the thumbnail used for a post for Apple News.
+
+`apply_filters( 'apple_news_exporter_byline', $byline, $post->ID )`
+
+Modifies the byline of the post for Apple News.
+
+`apply_filters( 'apple_news_exporter_content_pre', $post->post_content, $post->ID )`
+
+Modifies the contents of a post before `the_content` filter is called. This could be useful to remove shortcodes or oEmbeds that are known to be incompatible with Apple News before they are rendered.
+
+`apply_filters( 'apple_news_exporter_content', $content, $post->ID )`
+
+Modifies the contents of a post after `the_content` filter is called. This could be useful to remove content known to be incompatible with Apple News.
+
+`apply_filters( 'apple_news_content_settings', $settings )`
+
+Modifies the [settings](configuration) used for formatting content.
+
+### admin/apple-actions/index/class-push.php
+
+`apply_filters( 'apple_news_is_post_in_sync', $in_sync, $this->id, $api_time, $local_time )`
+
+Modifies whether or not the post is in sync with Apple News. By default, the plugin simply compares the last modified time to the last time it was pushed to Apple News. If you want to apply custom logic, you can do that by modifying `$in_sync`. The most common use case is to not update posts based on custom criteria. `$this->id` contains the post ID. `$api_time` contains the timestamp when the article was last pushed to Apple News. `$local_time` contains a timestamp with the last time the post was updated in WordPress.
+
+`apply_filters( 'apple_news_skip_push', false, $this->id )`
+
+Allows you to stop publication of a post to Apple News based on your own custom logic. A common use case is to not publish posts with a certain category or tag. By default this is always `false` as all posts are published once they reach this step. `$this->id` contains the post ID.
+
+### admin/partials/metabox_publish.php
+
+`apply_filters( 'apple_news_publish_capability', 'manage_options' )`
+
+Modifies the capability required to publish a single post to Apple News. Defaults to `manage_options`.
+
+### admin/partials/page_json.php
 
 `apply_filters( 'apple_news_json_editor_ace_theme', 'ace/theme/textmate', $component, $field_name );`
 
@@ -296,39 +332,9 @@ Modifies the setting values for the settings page. `$this->settings` contains an
 
 Modifies the groups for the settings page. This could be used to add or remove a group or reorder them. `$this->groups` contains an array of groups. `$page` contains the name of the settings page.
 
-`apply_filters( 'apple_news_fonts_list', self::$fonts );`
-
-Modifies the available fonts on for all font dropdowns on the settings page.
-
 `apply_filters( 'apple_news_field_description_output_html', '<br/><i>' . $description . '</i>', $name )`
 
 Modifies the HTML output for the description of any field. `$name` contains the field name.
-
-### admin/class-admin-apple-sections.php
-
-`apply_filters( 'apple_news_section_taxonomy', 'category' )`
-
-Modifies which taxonomy is used for [section mapping](Sections#mapping-sections-to-categories).
-
-### admin/class-admin-apple-settings.php
-
-`apply_filters( 'apple_news_settings_sections', $this->sections )`
-
-Modifies the available sections on the settings page.
-
-`apply_filters( 'apple_news_settings_capability', 'manage_options' )`
-
-Modifies the capability required to edit Apple News settings. Defaults to `manage_options`.
-
-`apply_filters( 'apple_news_loaded_settings', $this->loaded_settings )`
-
-Modifies the current settings in the database immediately after they're loaded. However, it does not change the settings in the database.
-
-### includes/apple-exporter/builders/class-advertising-settings.php
-
-`apply_filters( 'apple_news_advertising_settings', $advertising_settings, $this->content_id() )`
-
-Modifies the advertising settings for a post before publishing to Apple News. `$advertising_settings` contains the default settings [specified on the settings page](Configuration#advertisement). `$this->content_id()` contains the current post ID. This is useful for creating custom rules that enable or disable advertisements for individual posts.
 
 ### includes/apple-exporter/class-component-factory.php
 
@@ -340,11 +346,98 @@ Allows you to add custom component classes to the plugin. See the source code fo
 
 Allows you to modify a specific component class before it's registered. `$classname` contains the PHP class name for the component and `$shortname` contains the internal name used to refer to this component. This would allow you to replace an existing component class with your own custom version.
 
+### includes/apple-exporter/class-component-spec.php
+
+`apply_filters( 'apple_news_postmeta_json_token', $value, $post_id, $meta_key )`
+
+Allows for filtering a postmeta value used in Apple News JSON.
+
+### includes/apple-exporter/class-exporter.php
+
+`apply_filters( 'apple_news_generate_json', $json, $this->content_id() )`
+
+One of the most powerful filters available. This allows you to change any aspect of the final JSON right before it is sent to Apple News. Some sites use this to replace the content with their own custom templates. `$json` actually contains a PHP array representation of the JSON right before it's encoded for easy editing. `$this->content_id()` contains the post ID.
+
+### includes/apple-exporter/class-markdown.php
+
+`apply_filters( 'apple_news_markdown_hyperlink', $node->getAttribute( 'href' ) )`
+
+Modifies the URL for a specific hyperlink if for some reason it needed to be reformatted for Apple News, such as to add tracking parameters to track traffic originating from Apple News.
+
+## includes/apple-exporter/class-parser.php
+
+`apply_filters( 'apple_news_parse_html', $content, $html )`
+
+Allows for filtering of the formatted content before return.
+
+`apply_filters( 'apple_news_parse_markdown', $this->parse_nodes( $nodes ), $nodes )`
+
+Modifies the nodes that were parsed from the content into markdown format. `$this->parse_nodes( $nodes )` contains the resulting array of markdown. `$nodes` contains an array of the HTML nodes from the body content prior to markdown conversion.
+
+### includes/apple-exporter/class-workspace.php
+
+`apply_filters( 'apple_news_bundle_source', $source, $filename, $this->content_id )`
+
+Modifies the path to a bundled asset. `$source` contains the full path to the asset. `$filename` contains only the filename. `$this->content_id` contains the post ID. This is most commonly used to replace an image asset before publishing to Apple News.
+
+`apply_filters( 'apple_news_write_json', $content, $this->content_id )`
+
+Similar to [apple_news_generate_json](#includesapple-exporterclass-exporterphp), but modifies the JSON before it's written to the workspace. `$this->content_id` contains the post ID.
+
+`apply_filters( 'apple_news_get_json', $json, $this->content_id )`
+
+Similar to [apple_news_generate_json](#includesapple-exporterclass-exporterphp), but modifies the JSON as it's retrieved from the workspace. `$this->content_id` contains the post ID.
+
+`apply_filters( 'apple_news_get_bundles', get_post_meta( $this->content_id, self::BUNDLE_META_KEY ), $this->content_id )`
+
+Modifies the list of bundled assets. This is an array of images that were located in the post and need to be sent to Apple News. `$this->content_id` contains the post ID.
+
+`apply_filters( 'apple_news_get_errors', get_post_meta( $this->content_id, self::ERRORS_META_KEY ), $this->content_id )`
+
+Modifies the list of errors encountered during publishing. This would allow you to manipulate this list prior to them being used for validation against your [alert settings](Configuration#advanced-settings) and before they are displayed as notices in the dashboard.
+
+### includes/apple-exporter/builders/class-advertising-settings.php
+
+`apply_filters( 'apple_news_advertising_settings', $advertising_settings, $this->content_id() )`
+
+Modifies the advertising settings for a post before publishing to Apple News. `$advertising_settings` contains the default settings [specified on the settings page](Configuration#advertisement). `$this->content_id()` contains the current post ID. This is useful for creating custom rules that enable or disable advertisements for individual posts.
+
+### includes/apple-exporter/class-builder.php
+
+`apply_filters( 'apple_news_bundle_source', $source, $filename, $this->content_id )`
+
+Modifies the path to a bundled asset. `$source` contains the full path to the asset. `$filename` contains only the filename. `$this->content_id` contains the post ID. This is most commonly used to replace an image asset before publishing to Apple News.
+
 ### includes/apple-exporter/builders/class-component-layouts.php
 
 `apply_filters( 'apple_news_component_layouts', $this->layouts )`
 
 Modifies available component layouts. For more information on component layouts, please read the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/ComponentLayout.html#//apple_ref/doc/uid/TP40015408-CH56-SW1).
+
+### includes/apple-exporter/builders/class-components.php
+
+`apply_filters( 'apple_news_characters_per_line_anchored', $cpl, $body_size, $body_orientation, $body_font )`
+
+Allows for filtering of the estimated characters per line.
+
+### includes/apple-exporter/builders/class-layout.php
+
+```
+apply_filters( 'apple_news_layout', array(
+	'columns' => intval( $this->get_setting( 'layout_columns' ) ),
+	'width'   => intval( $this->get_setting( 'layout_width' ) ),
+	'margin'  => intval( $this->get_setting( 'layout_margin' ) ),  // Defaults to 100
+	'gutter'  => intval( $this->get_setting( 'layout_gutter' ) ),  // Defaults to 20
+), $this->content_id() )
+```
+
+Modifies the layout settings from the [Apple News formatting options](Configuration#formatting). The second parameter `$this->content_id()` is the current post ID, allowing you to use this to manipulate these settings for specific posts.
+
+### includes/apple-exporter/builders/class-metadata.php
+
+`apply_filters( 'apple_news_metadata', $meta, $this->content_id() )`
+
+Modifies the metadata for a post. `$meta` is an array of metadata about the post. For more information on metadata, please read the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Metadata.html#//apple_ref/doc/uid/TP40015408-CH3-SW1). `$this->content_id()` contains the current post ID.
 
 ### includes/apple-exporter/builders/class-component-text-styles.php
 
@@ -364,34 +457,11 @@ This dynamic hook modifies the final JSON output produced by a specific componen
 
 Modifies the path to a specific image. `$matches[1]` contains the image src and `$text` contains the post content where it was located.
 
-### includes/apple-exporter/builders/class-layout.php
+### includes/apple-exporter/components/class-quote.php
 
-```
-apply_filters( 'apple_news_layout', array(
-	'columns' => intval( $this->get_setting( 'layout_columns' ) ),
-	'width'   => intval( $this->get_setting( 'layout_width' ) ),
-	'margin'  => intval( $this->get_setting( 'layout_margin' ) ),  // Defaults to 100
-	'gutter'  => intval( $this->get_setting( 'layout_gutter' ) ),  // Defaults to 20
-), $this->content_id() )
-```
+`apply_filters( 'apple_news_apply_hanging_punctuation', $modified_text, $text )`
 
-Modifies the layout settings from the [Apple News formatting options](Configuration#formatting). The second parameter `$this->content_id()` is the current post ID, allowing you to use this to manipulate these settings for specific posts.
-
-### includes/apple-exporter/class-markdown.php
-
-`apply_filters( 'apple_news_parse_markdown', $this->parse_nodes( $nodes ), $nodes )`
-
-Modifies the nodes that were parsed from the content into markdown format. `$this->parse_nodes( $nodes )` contains the resulting array of markdown. `$nodes` contains an array of the HTML nodes from the body content prior to markdown conversion.
-
-`apply_filters( 'apple_news_markdown_hyperlink', $node->getAttribute( 'href' ) )`
-
-Modifies the URL for a specific hyperlink if for some reason it needed to be reformatted for Apple News, such as to add tracking parameters to track traffic originating from Apple News.
-
-### includes/apple-exporter/builders/class-metadata.php
-
-`apply_filters( 'apple_news_metadata', $meta, $this->content_id() )`
-
-Modifies the metadata for a post. `$meta` is an array of metadata about the post. For more information on metadata, please read the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Metadata.html#//apple_ref/doc/uid/TP40015408-CH3-SW1). `$this->content_id()` contains the current post ID.
+Allows for modification of a quote with hanging punctuation enabled.
 
 ### includes/apple-push-api/request/class-request.php
 
@@ -419,25 +489,3 @@ Modifies the arguments sent to the WordPress HTTP API but only for GET requests.
 `apply_filters( 'apple_news_api_post_meta', $meta, $post_id )`
 
 Adds custom metadata to the request. This is different than the metadata added to a post. For more information on API meta, please read the [Apple News API Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/News_API_Ref/index.html#//apple_ref/doc/uid/TP40015409-CH2-SW1).
-
-### includes/apple-exporter/class-workspace.php
-
-`apply_filters( 'apple_news_bundle_source', $source, $filename, $this->content_id )`
-
-Modifies the path to a bundled asset. `$source` contains the full path to the asset. `$filename` contains only the filename. `$this->content_id` contains the post ID. This is most commonly used to replace an image asset before publishing to Apple News.
-
-`apply_filters( 'apple_news_write_json', $content, $this->content_id )`
-
-Similar to [apple_news_generate_json](#includesapple-exporterclass-exporterphp), but modifies the JSON before it's written to the workspace. `$this->content_id` contains the post ID.
-
-`apply_filters( 'apple_news_get_json', $json, $this->content_id )`
-
-Similar to [apple_news_generate_json](#includesapple-exporterclass-exporterphp), but modifies the JSON as it's retrieved from the workspace. `$this->content_id` contains the post ID.
-
-`apply_filters( 'apple_news_get_bundles', get_post_meta( $this->content_id, self::BUNDLE_META_KEY ), $this->content_id )`
-
-Modifies the list of bundled assets. This is an array of images that were located in the post and need to be sent to Apple News. `$this->content_id` contains the post ID.
-
-`apply_filters( 'apple_news_get_errors', get_post_meta( $this->content_id, self::ERRORS_META_KEY ), $this->content_id )`
-
-Modifies the list of errors encountered during publishing. This would allow you to manipulate this list prior to them being used for validation against your [alert settings](Configuration#advanced-settings) and before they are displayed as notices in the dashboard.
