@@ -4,17 +4,112 @@ To get started, go to Customize JSON from the Apple News menu:
 
 ![Apple News Menu](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/apple-news-menu-json.png)
 
+Select the theme for which you want to customize JSON.
+
 Next, select the component you wish to edit from the dropdown:
 
 ![Component JSON dropdown](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/json-select-component.png)
 
-You will then see a form that shows the editable JSON specs for that component. 
+You will then see a form that shows the editable JSON specs for that component.
 
 ![Component JSON editing](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/json-edit-component.png)
 
-Some specs will include values in the format `#token#`. These are tokens that represent dynamic values that will be inserted into the JSON when the post is published to Apple News. These may be post-specific values or values that come from the theme. You may remove tokens if you want, but you cannot add new ones since there are a specific set of tokens that are supported by each spec.
+Some specs will include values in the format `#token#`. These are tokens that represent dynamic values that will be inserted into the JSON when the post is published to Apple News.
 
-When you have finished editing, click the Save JSON button. The new specs will now be used for that component when publishing posts to Apple News moving forward.
+There are three types of tokens:
+
+* Spec-specific: These will be included with the default spec, and can be removed, but cannot be added to different specs. They are computed at the time that the spec is translated to JSON, and are specific to a particular spec.
+* Postmeta: You can include postmeta values by including a token in the format `#postmeta.meta_key#` where `meta_key` is the key of the postmeta that you want to include. Note that this only works on single postmeta values (`get_post_meta` is called with the `$single` parameter set to `true`).
+* Settings: All of the theme settings are available to be included in custom JSON specs. To include a value for a theme setting, simply use `#setting_name#` where `setting_name` is the name of the setting you wish to include. The full list of available theme settings for use in tokens is as follows:
+    * `ad_frequency`
+    * `ad_margin`
+    * `blockquote_background_color`
+    * `blockquote_border_color`
+    * `blockquote_border_style`
+    * `blockquote_border_width`
+    * `blockquote_color`
+    * `blockquote_font`
+    * `blockquote_line_height`
+    * `blockquote_size`
+    * `blockquote_tracking`
+    * `body_background_color`
+    * `body_color`
+    * `body_font`
+    * `body_line_height`
+    * `body_link_color`
+    * `body_orientation`
+    * `body_size`
+    * `body_tracking`
+    * `byline_color`
+    * `byline_font`
+    * `byline_format`
+    * `byline_line_height`
+    * `byline_size`
+    * `byline_tracking`
+    * `caption_color`
+    * `caption_font`
+    * `caption_line_height`
+    * `caption_size`
+    * `caption_tracking`
+    * `dropcap_background_color`
+    * `dropcap_color`
+    * `dropcap_font`
+    * `dropcap_number_of_characters`
+    * `dropcap_number_of_lines`
+    * `dropcap_number_of_raised_lines`
+    * `dropcap_padding`
+    * `enable_advertisement`
+    * `gallery_type`
+    * `header1_color`
+    * `header1_font`
+    * `header1_line_height`
+    * `header1_size`
+    * `header1_tracking`
+    * `header2_color`
+    * `header2_font`
+    * `header2_line_height`
+    * `header2_size`
+    * `header2_tracking`
+    * `header3_color`
+    * `header3_font`
+    * `header3_line_height`
+    * `header3_size`
+    * `header3_tracking`
+    * `header4_color`
+    * `header4_font`
+    * `header4_line_height`
+    * `header4_size`
+    * `header4_tracking`
+    * `header5_color`
+    * `header5_font`
+    * `header5_line_height`
+    * `header5_size`
+    * `header5_tracking`
+    * `header6_color`
+    * `header6_font`
+    * `header6_line_height`
+    * `header6_size`
+    * `header6_tracking`
+    * `initial_dropcap`
+    * `layout_gutter`
+    * `layout_margin`
+    * `monospaced_color`
+    * `monospaced_font`
+    * `monospaced_line_height`
+    * `monospaced_size`
+    * `monospaced_tracking`
+    * `pullquote_border_color`
+    * `pullquote_border_style`
+    * `pullquote_border_width`
+    * `pullquote_color`
+    * `pullquote_font`
+    * `pullquote_hanging_punctuation`
+    * `pullquote_line_height`
+    * `pullquote_size`
+    * `pullquote_tracking`
+    * `pullquote_transform`
+
+When you have finished editing, click the Save JSON button. The new specs will now be used for that component when publishing posts to Apple News using the selected theme moving forward.
 
 The following components and JSON specs are supported:
 
