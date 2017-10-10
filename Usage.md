@@ -2,6 +2,7 @@
 1. [Publishing from the post edit screen](#publishing-from-the-post-edit-screen)
 1. [Tips](#tips)
 1. [Troubleshooting](#troubleshooting)
+1. [Getting Help](#getting-help)
 
 ## Publishing and managing articles from the Apple News list
 
@@ -224,3 +225,12 @@ If a post is stuck pending publishing to Apple News and no error notice was rece
 ### Post is stuck in pending
 
 See [resetting a stuck post](#resetting-a-stuck-post).
+
+## Getting Help
+
+If the above fails and you need to ask the developers for help, there are some steps you can take to provide us with all of the information we will need in order to diagnose and reproduce your issue:
+
+* Copy the contents of the Text tab in the WordPress editor for an article that is failing and put it in a [Pastebin](https://pastebin.com/). Include the link to the Pastebin in your issue report.
+* Export the JSON for the article that is failing from the main Apple News post list screen, paste the JSON into a Pastebin, and include the link to the Pastebin in your issue report.
+* Enable [debug mode](configuration#developer-tools) in the Developer Tools section of the Settings screen and attach the error report via a Pastebin link.
+* Include any PHP errors from your server that are related to Publish to Apple News in your issue report via a Pastebin link.
