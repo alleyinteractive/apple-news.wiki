@@ -89,3 +89,13 @@ If your images are not publicly accessible, such as in a local development envir
 To assist with troubleshooting, you can enable debugging. This will automatically send an email to the specified address every time a post is published with the full request and response from the Apple News API. When reporting an issue, this information can be invaluable for us to help you with troubleshooting.
 
 ![Developer Tools](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/settings-developer-tools.png)
+
+## Environmentally contextual publication
+
+If you are lucky enough to have test sites which are separate from your production site, you can prevent articles from your test site from publishing to Apple News by making use of the `apple_news_skip_push` filter. While the mechanism of determining if your site is the production site will vary on your particular installation, the basic structure will look something like 
+```
+function skip_apple_news( $post_id ) {
+	return !( is_this_your_production_site() ); 
+}
+add_filter( 'apple_news_skip_push', 'skip_apple_news', 10, 1 );
+```
