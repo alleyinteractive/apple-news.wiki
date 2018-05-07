@@ -451,6 +451,10 @@ Modifies available component text styles. For more information on component text
 
 This dynamic hook modifies the final JSON output produced by a specific component.
 
+`apply_filters( 'apple_news_' . $this->get_component_name() . '_html_enabled', $enabled )`
+
+This dynamic hook modifies the `html_enabled` property of a specific component. Introduced in v1.4.0.
+
 ### includes/apple-exporter/components/class-image.php
 
 `apply_filters( 'apple_news_build_image_src', $matches[1], $text )`
