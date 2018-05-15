@@ -354,6 +354,10 @@ Allows for filtering a postmeta value used in Apple News JSON.
 
 ### includes/apple-exporter/class-exporter.php
 
+`apply_filters( 'apple_news_exporter_language', get_bloginfo( 'language' ), $this->content_id() )`
+
+Allows the language to be filtered before being sent to Apple. The language is pulled from the WordPress settings. `$this->content_id()` contains the post ID. Introduced in v1.4.0.
+
 `apply_filters( 'apple_news_generate_json', $json, $this->content_id() )`
 
 One of the most powerful filters available. This allows you to change any aspect of the final JSON right before it is sent to Apple News. Some sites use this to replace the content with their own custom templates. `$json` actually contains a PHP array representation of the JSON right before it's encoded for easy editing. `$this->content_id()` contains the post ID.
