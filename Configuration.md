@@ -80,9 +80,11 @@ If your images are not publicly accessible, such as in a local development envir
 
 **Use Full-Bleed Images?** This setting overrides the normal display settings for images so that they span edge-to-edge without a gutter. This setting works best with landscape-oriented images.
 
+**Use Cover Art?** Enables the cover art feature, which requires additional image sizes to be created. To avoid adding a significant number of additional image crops to your uploads folder, we recommend using an on-demand image resizing service such as [Jetpack's Image CDN](https://jetpack.com/support/photon/).
+
 ### Formatting Settings
 
-**Enable HTML Support?** When this setting is enabled, body fields will use Apple News HTML format instead of Markdown, which allows for certain inline formatting options to be applied, such as &lt;code&gt; and &lt;pre&gt; tags.
+**Enable HTML Support?** When this setting is enabled, body, heading, and quote fields will use Apple News HTML format instead of Markdown, which allows for certain inline formatting options to be applied, such as &lt;code&gt; and &lt;pre&gt; tags.
 
 ## Developer Tools
 
@@ -98,4 +100,18 @@ function skip_apple_news( $post_id ) {
 	return !( is_this_your_production_site() ); 
 }
 add_filter( 'apple_news_skip_push', 'skip_apple_news', 10, 1 );
+```
+
+## Situationally contextual actions and filters
+
+To change the behavior of a custom filter depending on whether Publish to Apple News is exporting an article or not, you can use the `apple_news_is_exporting()` function:
+```
+function my_content_filter( $content ) {
+	if ( function_exists( 'apple_news_is_exporting' ) && apple_news_is_exporting() ) {
+		return my_custom_apple_news_content_filter( $content );
+	}
+
+	return $content;
+}
+add_filter( 'the_content', 'my_content_filter', 10, 1 );
 ```
