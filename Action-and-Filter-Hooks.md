@@ -378,6 +378,12 @@ Allows for filtering of the formatted content before return.
 
 Modifies the nodes that were parsed from the content into markdown format. `$this->parse_nodes( $nodes )` contains the resulting array of markdown. `$nodes` contains an array of the HTML nodes from the body content prior to markdown conversion.
 
+### includes/apple-exporter/class-theme.php
+
+`apply_filters( 'apple_news_fonts_list', self::$_fonts )`
+
+Modifies the list of fonts available for use in themes. Use this filter to add a custom font that has been loaded into your Apple News channel. The font must be available on your system. TrueType font names must be used (which may differ from the filename of the font itself). Introduced in v1.4.0.
+
 ### includes/apple-exporter/class-workspace.php
 
 `apply_filters( 'apple_news_bundle_source', $source, $filename, $this->content_id )`
@@ -417,6 +423,12 @@ Modifies the path to a bundled asset. `$source` contains the full path to the as
 `apply_filters( 'apple_news_component_layouts', $this->layouts )`
 
 Modifies available component layouts. For more information on component layouts, please read the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/ComponentLayout.html#//apple_ref/doc/uid/TP40015408-CH56-SW1).
+
+### includes/apple-exporter/builders/class-component-styles.php
+
+`apply_filters( 'apple_news_component_styles', $this->styles )`
+
+Modifies available component styles. Introduced in v1.4.0.
 
 ### includes/apple-exporter/builders/class-components.php
 
@@ -470,6 +482,12 @@ Modifies the path to a specific image. `$matches[1]` contains the image src and 
 `apply_filters( 'apple_news_apply_hanging_punctuation', $modified_text, $text )`
 
 Allows for modification of a quote with hanging punctuation enabled.
+
+### includes/apple-exporter/components/class-table.php
+
+`apply_filters( 'apple_news_build_table_html', $this->parser->parse( $html ) )`
+
+Allows for table HTML to be filtered before being applied. Introduced in v1.4.0.
 
 ### includes/apple-push-api/request/class-request.php
 
