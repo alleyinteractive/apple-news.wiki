@@ -108,6 +108,27 @@ There are three types of tokens:
     * `pullquote_size`
     * `pullquote_tracking`
     * `pullquote_transform`
+    * `table_border_color`
+    * `table_border_style`
+    * `table_border_width`
+    * `table_body_background_color`
+    * `table_body_color`
+    * `table_body_font`
+    * `table_body_horizontal_alignment`
+    * `table_body_line_height`
+    * `table_body_padding`
+    * `table_body_size`
+    * `table_body_tracking`
+    * `table_body_vertical_alignment`
+    * `table_header_background_color`
+    * `table_header_color`
+    * `table_header_font`
+    * `table_header_horizontal_alignment`
+    * `table_header_line_height`
+    * `table_header_padding`
+    * `table_header_size`
+    * `table_header_tracking`
+    * `table_header_vertical_alignment`
 
 When you have finished editing, click the Save JSON button. The new specs will now be used for that component when publishing posts to Apple News using the selected theme moving forward.
 
@@ -270,8 +291,19 @@ Main component JSON when borders are enabled for blockquotes in the [theme](Them
 ### Pull quote Layout
 The default blockquote layout.
 
-### Pull quote Styke
+### Pull quote Style
 The default blockquote style.
+
+## Table
+
+### JSON
+The main component JSON.
+
+### Table Layout
+The default component layout.
+
+### Table Style
+The default component style.
 
 ## Title
 
