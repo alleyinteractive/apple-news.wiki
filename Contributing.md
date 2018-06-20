@@ -6,17 +6,17 @@ All [PHP](https://make.wordpress.org/core/handbook/best-practices/coding-standar
 
 It's out of scope for us to tell you exactly how to set up your local development environment, but here are some minimum requirements:
 
-PHP 5.36 or greater
+PHP 5.6 or greater
 A web server like Apache or Nginx
 MySQL 5.0 or greater
 WordPress 4.0 or greater
 
 Our ideal recommendations for maximum performance are:
 
-PHP 7
+PHP 7.2
 Nginx
 MySQL 5.6 or greater
-WordPress 4.7 
+WordPress 4.9 
 
 We use Vagrant ourselves and [VVV](https://github.com/Varying-Vagrant-Vagrants/VVV) is an open source option that is used by many in the WordPress community.
 
