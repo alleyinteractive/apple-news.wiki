@@ -225,6 +225,50 @@ Blockquote also have a left border and background to make them stand out from th
 
 Read more about formatting blockquotes in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Quote.html#//apple_ref/doc/uid/TP40015408-CH32-SW1).
 
+### Table (requires HTML support)
+
+**Table border color**
+
+**Table border style**
+
+**Table border width**
+
+**Table body background color**
+
+**Table body font color**
+
+**Table body font face**
+
+**Table body horizontal alignment**
+
+**Table body line height**
+
+**Table body padding**
+
+**Table body font size**
+
+**Table body tracking**: (Percentage of font size)
+
+**Table body vertical alignment**
+
+**Table header background color**
+
+**Table header font color**
+
+**Table header font face**
+
+**Table header horizontal alignment**
+
+**Table header line height**
+
+**Table header padding**
+
+**Table header font size**
+
+**Table header tracking**: (Percentage of font size)
+
+**Table header vertical alignment**
+
 ### Monospaced (`<pre>`, `<code>`, `<samp>`)
 
 **Monospaced font face**
