@@ -41,3 +41,7 @@ To configure this, click the Sections submenu under the Apple News menu in the a
 In the rightmost column, you can select from all of the available themes. Any post matching only this Apple News section will now use the selected theme.
 
 When finished, click the Save Changes button at the bottom of the screen to save your new mappings.
+
+## Refreshing Sections
+
+If you update your sections list in iCloud and do not want to wait for the cached sections list to clear in WordPress, you can force the cache to clear by navigating to **Apple News > Sections**, then clicking the **Refresh Section List** button at the bottom.
