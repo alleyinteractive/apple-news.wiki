@@ -48,7 +48,7 @@ This action fires before a post is pushed to Apple News. `$this->id` is the Word
 
 This action fires after a post is pushed to Apple News. `$this->id` is the WordPress post ID and `$result` contains an array with the full API response from Apple News.
 
-### admin/partials/page_bulk_export.php
+### admin/partials/page-bulk-export.php
 
 `do_action( 'apple_news_before_bulk_export_table' )`
 
@@ -58,7 +58,7 @@ This allows you to insert content or take an action before the table on the bulk
 
 This allows you to insert content or take an action after the table on the bulk export screen.
 
-### admin/partials/page_index.php
+### admin/partials/page-index.php
 
 `do_action( 'apple_news_before_index_table' )`
 
@@ -68,7 +68,7 @@ This allows you to insert content or take an action before the Apple News list t
 
 This allows you to insert content or take an action after the Apple News list table.
 
-### admin/partials/page_options_section.php, admin/partials/page_options_section_hidden.php, and admin/partials/page_theme_edit.php
+### admin/partials/page-options-section.php, admin/partials/page-options-section-hidden.php, and admin/partials/page-theme-edit.php
 
 `do_action( 'apple_news_before_setting_group', $group )`
 
@@ -86,7 +86,7 @@ This allows you to insert content or take an action before a specific setting fi
 
 This allows you to insert content or take an action after a specific setting field on the Apple News settings page. `$setting_name` contains the name of the field and `$setting_meta` contains an array of information about the field.
 
-### admin/partials/page_single_push.php
+### admin/partials/page-single-push.php
 
 `do_action( 'apple_news_before_single_settings' )`
 
@@ -116,9 +116,9 @@ Filter hooks are used to modify a variable. The first parameter is always the da
 
 Modifies the capability required to bulk publish posts to Apple News. Defaults to `manage_options`.
 
-`apply_filters( 'apple_news_publish_capability', 'manage_options' )`
+`apply_filters( 'apple_news_publish_capability', self::get_capability_for_post_type( 'publish_posts', $post->post_type ) )`
 
-Modifies the capability required to publish a single post to Apple News. Defaults to `manage_options`.
+Modifies the capability required to publish a single post to Apple News. Defaults to the equivalent of `publish_posts` for the given post type.
 
 ### admin/class-admin-apple-index-page.php
 
@@ -217,13 +217,13 @@ Allows you to change any success, info or error notice that appears in the dashb
 
 ### admin/class-admin-apple-post-sync.php
 
-`apply_filters( 'apple_news_publish_capability', 'manage_options' )`
+`apply_filters( 'apple_news_publish_capability', Apple_News::get_capability_for_post_type( 'publish_posts', $post->post_type ) )`
 
 [See above](#adminclass-admin-apple-bulk-export-pagephp).
 
-`apply_filters( 'apple_news_delete_capability', 'manage_options' )`
+`apply_filters( 'apple_news_delete_capability', Apple_News::get_capability_for_post_type( 'delete_posts', $post->post_type ) )`
 
-Modifies the capability required to delete a single post from Apple News. Defaults to `manage_options`.
+Modifies the capability required to delete a single post from Apple News. Defaults to the equivalent of `delete_posts` for the post type in question.
 
 ### admin/class-admin-apple-sections.php
 
@@ -299,13 +299,13 @@ Modifies whether or not the post is in sync with Apple News. By default, the plu
 
 Allows you to stop publication of a post to Apple News based on your own custom logic. A common use case is to not publish posts with a certain category or tag. By default this is always `false` as all posts are published once they reach this step. `$this->id` contains the post ID.
 
-### admin/partials/metabox_publish.php
+### admin/partials/metabox-publish.php
 
-`apply_filters( 'apple_news_publish_capability', 'manage_options' )`
+`apply_filters( 'apple_news_publish_capability', Apple_News::get_capability_for_post_type( 'publish_posts', $post->post_type ) )`
 
-Modifies the capability required to publish a single post to Apple News. Defaults to `manage_options`.
+Modifies the capability required to publish a single post to Apple News. Defaults to the equivalent of `publish_posts` for the post type in question.
 
-### admin/partials/page_json.php
+### admin/partials/page-json.php
 
 `apply_filters( 'apple_news_json_editor_ace_theme', 'ace/theme/textmate', $component, $field_name );`
 
