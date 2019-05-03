@@ -1,3 +1,16 @@
+## 1.4.4
+* Enhancement: Added the `apple_news_notification_headers` filter to allow headers to be added to the notification email message. Props to @paulschreiber for the addition.
+* Bugfix: Improved handling of UTF-8 multibyte characters to provide better support for the French language.
+* Updated the description that appears below the section selection checkboxes to more accurately explain the current behavior.
+* Updated to the latest version of the phpcs and vipwpcs standards, resolving most issues, while whitelisting some rules for resolution in the next version. Props to @paulschreiber for doing most of the work here.
+
+## 1.4.3
+* Bugfix: Decodes HTML entities in URLs before performing remote file exists check for embedded media. Props to @kasparsd for the fix.
+
+## 1.4.2
+* Bugfix: Issues with making updates via the quick edit interface and on unsupported post types are now fixed, as the publish action bails out early if the nonce is not set, which occurs when the metabox does not load. Props to @danielbachhuber and @srtfisher for the fixes.
+* Added `apple_news_should_post_autopublish` filter to override automatic publish settings on a per-article basis. Props to @srtfisher for the update.
+
 ## 1.4.1
 * Bugfix: Post types that were not registered with Publish to Apple News were failing the nonce check on publish/update because the metabox was not present. Refined the save_post hook to register only for post types with Publish to Apple News support to avoid this situation.
 
