@@ -500,6 +500,10 @@ apply_filters( 'apple_news_request_args', array(
 
 Modifies the arguments sent to the WordPress HTTP API, which is used to communicate with Apple News. Please only modify these settings if you are certain and read the [core documentation on the HTTP API](https://codex.wordpress.org/HTTP_API).
 
+`apply_filters( 'apple_news_notification_headers', '' )`
+
+Add headers (such as From:) to notification messages. Introduced in v1.4.4.
+
 `apply_filters( 'apple_news_post_args', wp_parse_args( $args, $this->default_args ), $post_id )`
 
 Modifies the arguments sent to the WordPress HTTP API but only for POST requests.
