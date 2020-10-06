@@ -17,15 +17,17 @@ Once you've entered or updated settings, please remember to click the Save Chang
 
 ## API Settings
 
-To enable content from your WordPress blog to be published to your Apple News channel, you must obtain and enter your Apple News API credentials from Apple. These can be found in your [iCloud Publisher account](https://www.icloud.com/#newspublisher) under Channel Info > API Key.
+To enable content from your WordPress blog to be published to your Apple News channel, you must obtain and enter your Apple News API credentials from Apple. These can be found in your [iCloud Publisher account](https://www.icloud.com/#newspublisher) under Settings > Connect CMS > Get an API Key.
 
 ![iCloud API Key](images/icloud-api-key.png)
 
-Please note that once you obtain your secret, it cannot be obtained again unless you replace the API Key. Once you have these settings, copy them into the API Key, Secret, and Channel fields at the top of the Apple News settings page. 
+Please note that once you obtain your secret, it cannot be obtained again unless you replace the API Key—so store it in a safe place, like a password manager. Once you have these settings, copy them into the API Key, Secret, and Channel fields at the top of the Apple News settings page. 
 
 ![API Settings](images/settings-api-settings.png)
 
-Once entered and if your channel has been approved, you can begin publishing WordPress posts to Apple News.
+Once entered, and if your channel has been approved, you can begin publishing WordPress posts to Apple News.
+
+> If your channel is not yet approved, you can still configure the plugin, but you will need to push articles in preview mode. Apple will look at these sample articles when evaluating your channel for approval.
 
 You will also notice a few more general settings underneath these fields. This determines how content will be published to your Apple News channel from WordPress.
 
