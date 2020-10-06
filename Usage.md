@@ -10,11 +10,11 @@ Once the [configuration steps](configuration) are completed, you're ready to pub
 
 The Apple News menu in the dashboard takes you to a list of posts that are eligible for publishing to Apple News. Either click the top menu or the submenu labeled "Articles".
 
-![Apple News Menu](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/apple-news-menu-articles.png)
+![Apple News Menu](images/apple-news-menu-articles.png)
 
 It includes all posts of the types you've selected in [Post Type Options](configuration#post-type-options) that are published.
 
-![Apple News List](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/apple-news-list.png)
+![Apple News List](images/apple-news-list.png)
 
 The Apple News list gives you full control over all content in your Apple News channel. Let's look at all of the features available.
 
@@ -67,18 +67,18 @@ Using the checkboxes at the left and the bulk actions menu at the top left, you 
 
 1. Check off the posts you want to bulk publish or click the box at the very top to select all posts on that screen.
 1. Select "Publish" from the bulk actions menu in the top left.
-1. Click "Apply" next to the bulk publishing menu to start the process. You'll be taken to a screen where you can review the posts to be published. ![Bulk Publishing](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/bulk-export-pending.png)
-1. If all looks OK, click the Publish All button to get started. **Do not leave this screen until all posts are successfully published.** When bulk publishing is complete, posts will be marked as status Success and the Publish All button text will change to Done. ![Bulk Publishing Success](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/bulk-export-success.png)
+1. Click "Apply" next to the bulk publishing menu to start the process. You'll be taken to a screen where you can review the posts to be published. ![Bulk Publishing](images/bulk-export-pending.png)
+1. If all looks OK, click the Publish All button to get started. **Do not leave this screen until all posts are successfully published.** When bulk publishing is complete, posts will be marked as status Success and the Publish All button text will change to Done. ![Bulk Publishing Success](images/bulk-export-success.png)
 
 ### Publishing Individual Posts
 
 If you mouse over the row of any unpublished post in the table, you'll see an action for Publish.
 
-![Unpublished Row Actions](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/table-row-actions-unpublished.png)
+![Unpublished Row Actions](images/table-row-actions-unpublished.png)
 
 Clicking that link will start the process to publish an individual post. You'll be taken to a screen where you can set post specific options.
 
-![Publish Options](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/publish-from-list.png)
+![Publish Options](images/publish-from-list.png)
 
 **Sections**: These correspond to the sections that you've [defined in your Apple News channel]().
 
@@ -98,7 +98,7 @@ When you're ready to publish, just click Save Settings and Publish to Apple News
 
 If all goes well, you'll see the following success notice in the dashboard:
 
-![Success Notice](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/success-notice.png)
+![Success Notice](images/success-notice.png)
 
 Please note that if you are using asynchronous publishing, you may not see the message immediately.
 
@@ -112,7 +112,7 @@ Unfortunately, if you're [using bundled images](Configuration#image-settings), t
 
 Once a post is published to Apple News, the available row actions available change.
 
-![Published Row Actions](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/table-row-actions-published.png)
+![Published Row Actions](images/table-row-actions-published.png)
 
 If you are not using [automatic updates](Configuration#api-settings) you can simply click Publish again to update the post. If the post needs updating, it will be noted as "Needs to be updated" in the Sync Status column. If the post does not need to be updated, nothing will happen when you click Publish.
 
@@ -123,18 +123,18 @@ If you need to delete a published post from Apple News, simply click the Delete 
 ### Sharing posts
 If you click the "Copy News URL" link, the plugin will display the direct link to the post in Apple News. If accessed from a device with the app installed, your post will open in Apple News. If clicked from a desktop or incompatible device, it will automatically redirect back to the URL for the post on your website, referred to as the "canonical URL".
 
-![News URL](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/news-url.png)
+![News URL](images/news-url.png)
 
 ### Resetting a stuck post
 Occasionally, an error might cause a post to get stuck in pending status. If you're certain this has happened and the post isn't ever going to publish, you can click the Reset link for the post and then try to publish it again.
 
-![Apple News List](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/apple-news-list-reset.png)
+![Apple News List](images/apple-news-list-reset.png)
 
 ## Publishing from the post edit screen
 
 All of the functionality described [in the previous section](#publishing-individual-posts) for publishing articles is also available on the post edit screen. Please make sure you've [enabled the Apple News meta box](Configuration#post-type-options) in your settings. Since we've previously described these fields, we won't go into detail again but instead focus on the workflow from the post edit screen.
 
-![Apple News Meta Box](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/edit-post-metabox.png)
+![Apple News Meta Box](images/edit-post-metabox.png)
 
 Just as from the [Apple News list](#publishing-individual-posts), you can enter all the same post-specific information right here on the post edit screen. Just as with any other meta box, all of the information here saves when the post is saved, even if it's not yet published. This is especially useful if you're using automatic publishing. This allows you to preconfigure posts for Apple News before they go live.
 
@@ -144,7 +144,7 @@ If you're ready to publish the post to Apple News and it's already been publishe
 
 Once the post is published, the button will be replaced with information about the post in Apple News:
 
-![Publish Information](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/publish-information.png)
+![Publish Information](images/publish-information.png)
 
 ## Tips
 
@@ -200,15 +200,15 @@ Apple provides a handy tool called the [News Preview tool](https://developer.app
 
 To use the News Preview tool, open the tool and go to the News Preview menu and select Preferences.
 
-![News Preview Menu](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/news-preview-menu.png)
+![News Preview Menu](images/news-preview-menu.png)
 
 Enter your [channel ID](configuration#api-settings) which you can copy and paste from the [Apple News API Settings](configuration#api-settings).
 
-![News Preview Settings](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/news-preview-settings.png)
+![News Preview Settings](images/news-preview-settings.png)
 
 You can then simply drag and drop any exported JSON file from the Apple News plugin. Please remember to rename the file to exactly `article.json`. If you are using bundled images, you must manually export those from WordPress (right clicking and saving to your desktop works fine) and place all of the images and the `article.json` file into a folder before dragging onto the News Preview tool.
 
-![News Preview Tool](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/news-preview-tool.png)
+![News Preview Tool](images/news-preview-tool.png)
 
 If there are errors, the tool will let you know or simply display a check mark at the left if all is OK. You can then click on any of the available devices at the right to preview your content in that device. Note that if you make changes to the `article.json` file, the News Preview tool will automatically refresh the Simulator.
 

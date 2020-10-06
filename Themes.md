@@ -3,14 +3,14 @@ Themes allow you to create custom sets of formatting settings for your posts. Th
 
 To get started, click the Themes submenu under Apple News.
 
-![Apple News Menu](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/apple-news-menu-themes.png)
+![Apple News Menu](images/apple-news-menu-themes.png)
 
 
 ## Creating Themes
 
 Apple News automatically adds a Default theme as well as several example themes. If you were using the plugin prior to version 1.2.2 when themes were introduced, your current Formatting settings will automatically be imported into the Default theme. If you were using the plugin prior to version 1.3.0 when additional example themes were introduced, you can load them by using the Load Example Themes button on the Themes page.
 
-![Theme List](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/themes-list.png)
+![Theme List](images/themes-list.png)
 
 To create a new theme, simply click the Create New Theme button at the top of the theme list and follow the instructions under [Editing Themes](#editing-themes).
 
@@ -23,7 +23,7 @@ To create a new theme, simply click the Create New Theme button at the top of th
 1. Font dropdowns show a live preview of the font on macOS only.
 1. Starting with version 1.2.0, we've also introduced a live web preview that shows an approximation of what your content will look like in Apple News. If you're on macOS, you can also see a live preview of all fonts that you select.
 
-![Theme Edit](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/themes-edit.png)
+![Theme Edit](images/themes-edit.png)
 
 ### Theme Name
 
@@ -317,6 +317,6 @@ From the main theme list, click the Export button on any theme to download a JSO
 
 To import a theme from a JSON file, click the Import Theme button at the top of the main theme list. This will display a form where you can select the file to upload from your computer. Click the Upload button to import it.
 
-![Theme Upload](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/themes-upload.png)
+![Theme Upload](images/themes-upload.png)
 
 The new theme will then appear in the list and will be available for selection. Note that if you import a theme that has the same name as an existing theme, it will be overwritten.

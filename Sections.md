@@ -4,7 +4,7 @@ Sections allow you to publish posts to Apple News in different areas of interest
 
 Sections are created in [iCloud Publisher](https://www.icloud.com/#newspublisher). To create a new section, go to iCloud Publisher and navigate to Sections in the top nav.
 
-![iCloud Sections](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/icloud-sections.png)
+![iCloud Sections](images/icloud-sections.png)
 
 Click the blue Add Section link at the bottom to add new sections. Please note that although your default channel can be renamed, it can never be deleted. You can also reorder sections to change the order in which they appear both in your channel and within the Publish to Apple News plugin.
 
@@ -16,15 +16,15 @@ You can [manually choose sections](https://github.com/alleyinteractive/apple-new
 
 To configure this, click the Sections submenu under the Apple News menu in the admin dashboard.
 
-![Apple News Menu](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/apple-news-menu-sections.png)
+![Apple News Menu](images/apple-news-menu-sections.png)
 
 You will see a list of all the sections you've defined in iCloud Publisher. For each one, you can add one or more WordPress categories. When posts have these categories selected, they will automatically publish to these sections.
 
-![Sections List](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/sections-list.png)
+![Sections List](images/sections-list.png)
 
 Click the Add Category button next to the desired section and just start typing the name o the category. You will get an autocomplete list of matching sections. To add additional categories, click Add Category again.
 
-![Sections Search](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/sections-search.png)
+![Sections Search](images/sections-search.png)
 
 When finished, click the Save Changes button at the bottom of the screen to save your new mappings.
 
@@ -36,7 +36,7 @@ You can also map a theme to automatically be used for posts with a specific Appl
 
 To configure this, click the Sections submenu under the Apple News menu in the admin dashboard. You'll reach the same screen shown above for [mapping sections to categories](#mapping-sections-to-categories).
 
-![Select Theme for Section](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/section-select-theme.png)
+![Select Theme for Section](images/section-select-theme.png)
 
 In the rightmost column, you can select from all of the available themes. Any post matching only this Apple News section will now use the selected theme.
 

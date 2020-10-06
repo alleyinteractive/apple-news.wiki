@@ -9,7 +9,7 @@
 
 Once the Publish to Apple News plugin has been installed and activated, the next step is configuration. To begin, choose  Apple News > Settings from the WordPress Admin panel.
 
-![Apple News Settings Menu](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/apple-news-menu-settings.png)
+![Apple News Settings Menu](images/apple-news-menu-settings.png)
 
 This plugin is not responsible for setting up or managing your News Publisher channel with Apple, nor does using this plugin guarantee that Apple News will accept your content. Please see the [Apple Developer](https://developer.apple.com/) and [Apple News Publisher documentation](https://developer.apple.com/news-publisher/) and terms on [Apple's website](http://www.apple.com/) for complete information.
 
@@ -19,11 +19,11 @@ Once you've entered or updated settings, please remember to click the Save Chang
 
 To enable content from your WordPress blog to be published to your Apple News channel, you must obtain and enter your Apple News API credentials from Apple. These can be found in your [iCloud Publisher account](https://www.icloud.com/#newspublisher) under Channel Info > API Key.
 
-![iCloud API Key](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/icloud-api-key.png)
+![iCloud API Key](images/icloud-api-key.png)
 
 Please note that once you obtain your secret, it cannot be obtained again unless you replace the API Key. Once you have these settings, copy them into the API Key, Secret, and Channel fields at the top of the Apple News settings page. 
 
-![API Settings](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/settings-api-settings.png)
+![API Settings](images/settings-api-settings.png)
 
 Once entered and if your channel has been approved, you can begin publishing WordPress posts to Apple News.
 
@@ -40,7 +40,7 @@ This allows you to choose the post types that are eligible for publishing to App
 
 You can also choose whether or not you want a meta box for handling per post settings and publishing to Apple News on the post edit screen. We recommending setting this to 'yes' as it's the most convenient way to handle publishing to Apple News right where you're already editing.
 
-![Post Type Options](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/settings-post-type-options.png)
+![Post Type Options](images/settings-post-type-options.png)
 
 ## Formatting
 
@@ -50,7 +50,7 @@ Since version 1.2.2, formatting settings have been replaced by [Themes](themes).
 
 Advanced settings allow for control over additional options for global formatting and debugging.
 
-![Advanced Settings](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/settings-advanced-settings.png)
+![Advanced Settings](images/settings-advanced-settings.png)
 
 ### Alerts
 
@@ -70,7 +70,7 @@ Alerts can be enabled for two different types of issues:
 
 As of version 1.2.0, all warnings provide direct links to the support forums for the plugin on [WordPress.org](https://wordpress.org/support/plugin/publish-to-apple-news) and [github](https://github.com/alleyinteractive/apple-news/issues) so you can easily report issues.
 
-![Error Notice](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/error-notice.png)
+![Error Notice](images/error-notice.png)
 
 ### Image Settings
 
@@ -90,7 +90,7 @@ If your images are not publicly accessible, such as in a local development envir
 
 To assist with troubleshooting, you can enable debugging. This will automatically send an email to the specified address every time a post is published with the full request and response from the Apple News API. When reporting an issue, this information can be invaluable for us to help you with troubleshooting.
 
-![Developer Tools](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/settings-developer-tools.png)
+![Developer Tools](images/settings-developer-tools.png)
 
 ## Environmentally contextual publication
 

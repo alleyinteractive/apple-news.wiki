@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="bbb78ee0-1082-4ee7-a305-481947f55a69" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/Configuration.md" beforeDir="false" afterPath="$PROJECT_DIR$/Configuration.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Customizing-JSON.md" beforeDir="false" afterPath="$PROJECT_DIR$/Customizing-JSON.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Installation.md" beforeDir="false" afterPath="$PROJECT_DIR$/Installation.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Sections.md" beforeDir="false" afterPath="$PROJECT_DIR$/Sections.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Themes.md" beforeDir="false" afterPath="$PROJECT_DIR$/Themes.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Usage.md" beforeDir="false" afterPath="$PROJECT_DIR$/Usage.md" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="Remote PHP 7.3" />
+  <component name="ProjectId" id="1iU5Gk4QzF6jawUUTGi1ptGHvzn" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="nodejs_interpreter_path.stuck_in_default_project" value="undefined stuck path" />
+    <property name="nodejs_npm_path_reset_for_default_project" value="true" />
+    <property name="settings.editor.selected.configurable" value="project.propVCSSupport.Confirmation" />
+    <property name="vue.rearranger.settings.migration" value="true" />
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="bbb78ee0-1082-4ee7-a305-481947f55a69" name="Default Changelist" comment="" />
+      <created>1601949235572</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1601949235572</updated>
+      <workItem from="1601949236626" duration="221000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="RELOAD_CONTEXT" value="false" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="421" y="216" width="598" height="548" key="find.popup" timestamp="1601949578796">
+      <screen x="0" y="23" width="1440" height="877" />
+    </state>
+    <state x="421" y="216" width="598" height="548" key="find.popup/0.23.1440.877@0.23.1440.877" timestamp="1601949578796" />
+  </component>
+</project>

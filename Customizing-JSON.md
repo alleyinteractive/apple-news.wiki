@@ -2,17 +2,17 @@ For advanced users, the Apple News plugin allows you to customize JSON. Each App
 
 To get started, go to Customize JSON from the Apple News menu:
 
-![Apple News Menu](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/apple-news-menu-json.png)
+![Apple News Menu](images/apple-news-menu-json.png)
 
 Select the theme for which you want to customize JSON.
 
 Next, select the component you wish to edit from the dropdown:
 
-![Component JSON dropdown](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/json-select-component.png)
+![Component JSON dropdown](images/json-select-component.png)
 
 You will then see a form that shows the editable JSON specs for that component.
 
-![Component JSON editing](https://github.com/alleyinteractive/apple-news/blob/master/assets/images/json-edit-component.png)
+![Component JSON editing](images/json-edit-component.png)
 
 Some specs will include values in the format `#token#`. These are tokens that represent dynamic values that will be inserted into the JSON when the post is published to Apple News.
 
