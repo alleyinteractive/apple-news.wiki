@@ -40,7 +40,7 @@ You will also notice a few more general settings underneath these fields. This d
 
 This allows you to choose the post types that are eligible for publishing to Apple News. If you have multiple custom post types, you may not want them all to publish to Apple News and this gives you granular control. 
 
-You can also choose whether or not you want a meta box for handling per post settings and publishing to Apple News on the post edit screen. We recommending setting this to 'yes' as it's the most convenient way to handle publishing to Apple News right where you're already editing.
+If you are using the classic editor, you can also choose whether or not you want a meta box for handling per post settings and publishing to Apple News on the post edit screen. We recommending setting this to 'yes' as it's the most convenient way to handle publishing to Apple News right where you're already editing. If you are using the block editor, there is an Apple News plugin area in the top right that users can hide and show according to their own preferences.
 
 ![Post Type Options](images/settings-post-type-options.png)
 
@@ -82,11 +82,9 @@ If your images are not publicly accessible, such as in a local development envir
 
 **Use Full-Bleed Images?** This setting overrides the normal display settings for images so that they span edge-to-edge without a gutter. This setting works best with landscape-oriented images.
 
-**Use Cover Art?** Enables the cover art feature, which requires additional image sizes to be created. To avoid adding a significant number of additional image crops to your uploads folder, we recommend using an on-demand image resizing service such as [Jetpack's Image CDN](https://jetpack.com/support/photon/).
-
 ### Formatting Settings
 
-**Enable HTML Support?** When this setting is enabled, body, heading, and quote fields will use Apple News HTML format instead of Markdown, which allows for certain inline formatting options to be applied, such as &lt;code&gt; and &lt;pre&gt; tags.
+**Enable HTML Support?** When this setting is enabled, body, heading, and quote fields will use Apple News HTML format instead of Markdown, which allows for certain inline formatting options to be applied, such as &lt;code&gt; and &lt;pre&gt; tags. This setting is on by default and is strongly recommended for all users.
 
 ## Developer Tools
 
@@ -96,24 +94,26 @@ To assist with troubleshooting, you can enable debugging. This will automaticall
 
 ## Environmentally contextual publication
 
-If you are lucky enough to have test sites which are separate from your production site, you can prevent articles from your test site from publishing to Apple News by making use of the `apple_news_skip_push` filter. While the mechanism of determining if your site is the production site will vary on your particular installation, the basic structure will look something like 
+If you are lucky enough to have test sites which are separate from your production site, you can prevent articles from your test site from publishing to Apple News by making use of the `apple_news_skip_push` filter. While the mechanism of determining if your site is the production site will vary on your particular installation, the basic structure will look something like this: 
+
 ```
-function skip_apple_news( $post_id ) {
-	return !( is_this_your_production_site() ); 
+function my_site_skip_apple_news( $post_id ) {
+	return ! is_this_your_production_site(); 
 }
-add_filter( 'apple_news_skip_push', 'skip_apple_news', 10, 1 );
+add_filter( 'apple_news_skip_push', 'my_site_skip_apple_news', 10, 1 );
 ```
 
 ## Situationally contextual actions and filters
 
 To change the behavior of a custom filter depending on whether Publish to Apple News is exporting an article or not, you can use the `apple_news_is_exporting()` function:
+
 ```
-function my_content_filter( $content ) {
+function my_site_content_filter( $content ) {
 	if ( function_exists( 'apple_news_is_exporting' ) && apple_news_is_exporting() ) {
 		return my_custom_apple_news_content_filter( $content );
 	}
 
 	return $content;
 }
-add_filter( 'the_content', 'my_content_filter', 10, 1 );
+add_filter( 'the_content', 'my_site_content_filter', 10, 1 );
 ```
