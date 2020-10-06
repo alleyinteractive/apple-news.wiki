@@ -1,4 +1,4 @@
-For advanced users, the Apple News plugin allows you to customize JSON. Each Apple News component that is handled by the plugin has one or more JSON specs for the main component JSON, layouts and/or styles. Some components have multiple specs for each of those if they have different visual appearances in different contexts. Editing these specs allows you to implement more advanced features from [Apple News Format](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Component.html#//apple_ref/doc/uid/TP40015408-CH5-SW1) than can be handled via [theme settings](Themes).
+For advanced users, the Apple News plugin allows you to customize JSON. Each Apple News component that is handled by the plugin has one or more JSON specs for the main component JSON, layouts and/or styles. Some components have multiple specs for each of those if they have different visual appearances in different contexts. Editing these specs allows you to implement more advanced features from [Apple News Format](https://developer.apple.com/documentation/apple_news/apple_news_format) than can be handled via [theme settings](Themes).
 
 To get started, go to Customize JSON from the Apple News menu:
 
@@ -24,35 +24,46 @@ There are three types of tokens:
     * `ad_frequency`
     * `ad_margin`
     * `blockquote_background_color`
+    * `blockquote_background_color_dark`
     * `blockquote_border_color`
+    * `blockquote_border_color_dark`
     * `blockquote_border_style`
     * `blockquote_border_width`
     * `blockquote_color`
+    * `blockquote_color_dark`
     * `blockquote_font`
     * `blockquote_line_height`
     * `blockquote_size`
     * `blockquote_tracking`
     * `body_background_color`
+    * `body_background_color_dark`
     * `body_color`
+    * `body_color_dark`
     * `body_font`
     * `body_line_height`
     * `body_link_color`
+    * `body_link_color_dark`
     * `body_orientation`
     * `body_size`
     * `body_tracking`
     * `byline_color`
+    * `byline_color_dark`
     * `byline_font`
     * `byline_format`
     * `byline_line_height`
     * `byline_size`
     * `byline_tracking`
     * `caption_color`
+    * `caption_color_dark`
     * `caption_font`
     * `caption_line_height`
     * `caption_size`
     * `caption_tracking`
+    * `cover_caption`
     * `dropcap_background_color`
+    * `dropcap_background_color_dark`
     * `dropcap_color`
+    * `dropcap_color_dark`
     * `dropcap_font`
     * `dropcap_number_of_characters`
     * `dropcap_number_of_lines`
@@ -61,31 +72,37 @@ There are three types of tokens:
     * `enable_advertisement`
     * `gallery_type`
     * `header1_color`
+    * `header1_color_dark`
     * `header1_font`
     * `header1_line_height`
     * `header1_size`
     * `header1_tracking`
     * `header2_color`
+    * `header2_color_dark`
     * `header2_font`
     * `header2_line_height`
     * `header2_size`
     * `header2_tracking`
     * `header3_color`
+    * `header3_color_dark`
     * `header3_font`
     * `header3_line_height`
     * `header3_size`
     * `header3_tracking`
     * `header4_color`
+    * `header4_color_dark`
     * `header4_font`
     * `header4_line_height`
     * `header4_size`
     * `header4_tracking`
     * `header5_color`
+    * `header5_color_dark`
     * `header5_font`
     * `header5_line_height`
     * `header5_size`
     * `header5_tracking`
     * `header6_color`
+    * `header6_color_dark`
     * `header6_font`
     * `header6_line_height`
     * `header6_size`
@@ -93,26 +110,29 @@ There are three types of tokens:
     * `initial_dropcap`
     * `layout_gutter`
     * `layout_margin`
+    * `layout_width`
     * `monospaced_color`
+    * `monospaced_color_dark`
     * `monospaced_font`
     * `monospaced_line_height`
     * `monospaced_size`
     * `monospaced_tracking`
     * `pullquote_border_color`
+    * `pullquote_border_color_dark`
     * `pullquote_border_style`
     * `pullquote_border_width`
     * `pullquote_color`
+    * `pullquote_color_dark`
     * `pullquote_font`
     * `pullquote_hanging_punctuation`
     * `pullquote_line_height`
     * `pullquote_size`
     * `pullquote_tracking`
     * `pullquote_transform`
-    * `table_border_color`
-    * `table_border_style`
-    * `table_border_width`
     * `table_body_background_color`
+    * `table_body_background_color_dark`
     * `table_body_color`
+    * `table_body_color_dark`
     * `table_body_font`
     * `table_body_horizontal_alignment`
     * `table_body_line_height`
@@ -120,8 +140,14 @@ There are three types of tokens:
     * `table_body_size`
     * `table_body_tracking`
     * `table_body_vertical_alignment`
+    * `table_border_color`
+    * `table_border_color_dark`
+    * `table_border_style`
+    * `table_border_width`
     * `table_header_background_color`
+    * `table_header_background_color_dark`
     * `table_header_color`
+    * `table_header_color_dark`
     * `table_header_font`
     * `table_header_horizontal_alignment`
     * `table_header_line_height`
