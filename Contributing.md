@@ -18,7 +18,7 @@ Our ideal recommendations for maximum performance are:
 * MySQL 5.7 or greater
 * The latest version of WordPress 
 
-We use Vagrant ourselves and [VVV](https://github.com/Varying-Vagrant-Vagrants/VVV) is an open source option that is used by many in the WordPress community.
+We use Vagrant on this project. Consider [VVV](https://github.com/Varying-Vagrant-Vagrants/VVV), an open source option that is used by many in the WordPress community.
 
 ## Unit tests
 
@@ -32,7 +32,7 @@ To install dependencies that are required by the unit tests, simply run this com
 
 `composer install`
 
-After completing the above steps, to run tests, execute the command `phpunit` from the main plugin diew versrectory.
+After completing the above steps, to run tests, execute the command `phpunit` from the main plugin directory.
 
 ## Release schedule
 
