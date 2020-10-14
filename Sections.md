@@ -2,7 +2,7 @@ Sections allow you to publish posts to Apple News in different areas of interest
 
 ## Creating Sections
 
-Sections are created in [iCloud Publisher](https://www.icloud.com/#newspublisher). To create a new section, go to iCloud Publisher and navigate to Sections in the top nav.
+Sections are created in [iCloud Publisher](https://www.icloud.com/#newspublisher). To create a new section, go to iCloud Publisher and click on Edit Sections on the left side under Articles.
 
 ![iCloud Sections](images/icloud-sections.png)
 
@@ -12,7 +12,7 @@ For more information on iCloud Publisher, please visit [Apple News Support](http
 
 ## Mapping Sections to Categories
 
-You can [manually choose sections](https://github.com/alleyinteractive/apple-news/wiki/usage#publishing-individual-posts) when publishing, but if you would always like content from specific categories to publish to specific Apple News sections, you can configure this to happen automatically.
+You can [manually choose sections](/alleyinteractive/apple-news/wiki/usage#publishing-individual-posts) when publishing, but if you would always like content from specific categories to publish to specific Apple News sections, you can configure this to happen automatically.
 
 To configure this, click the Sections submenu under the Apple News menu in the admin dashboard.
 
