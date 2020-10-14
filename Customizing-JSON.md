@@ -170,6 +170,9 @@ The default component layout.
 
 ## Audio
 
+### JSON With Caption Text
+The main component JSON, which is used when a caption is present.
+
 ### JSON
 The main component JSON.
 
@@ -206,8 +209,14 @@ The default component layout.
 ### JSON
 The main component JSON.
 
+### JSON with Caption
+The main component JSON, which is used when a caption is present.
+
 ### Layout
 The default component layout.
+
+### Layout with Caption
+The default component layout, which is used when a caption is present.
 
 ### Below Text Layout
 The component layout to use when the cover is positioned below text.
@@ -220,10 +229,30 @@ The main component JSON.
 ### Layout
 The default component layout.
 
+## Embed Generic
+
+### JSON
+The main component JSON.
+
+### Layout
+The default component layout.
+
 ## Embed Web Video (Youtube/Vimeo)
 
 ### JSON
 The main component JSON.
+
+### Layout
+The default component layout.
+
+## End of Article
+This is a special component that is automatically inserted at the end of each article rendered by this theme. You can add whatever content you like, as long as it is valid Apple News Format. Typical use cases here would be calls to action for things like subscribing to newsletters.
+
+### JSON
+The main component JSON. Defaults to nothing, in which case no End of Article module will appear. You may insert whatever you like here.
+
+### Layout
+The default component layout. Defaults to nothing, in which case there will be no layout applied. You may insert whatever you like her.
 
 ## Facebook
 
@@ -294,6 +323,20 @@ The main component JSON.
 ### Style
 The default component style.
 
+## Link Button
+
+### JSON
+The main component JSON.
+
+### Button Layout
+The default component style.
+
+### Link Button Style
+Styles for the button itself.
+
+### Link Button Text Style
+Styles for the text in the button.
+
 ## Quote
 
 ### Blockquote Without Border JSON
@@ -325,6 +368,9 @@ The default blockquote style.
 ### JSON
 The main component JSON.
 
+### JSON With Caption Text
+The main component JSON, which is used when a caption is present.
+
 ### Table Layout
 The default component layout.
 
@@ -351,6 +397,9 @@ The main component JSON.
 The default component layout.
 
 ## Video
+
+### JSON With Caption Text
+The main component JSON, which is used when a caption is present.
 
 ### JSON
 The main component JSON.
