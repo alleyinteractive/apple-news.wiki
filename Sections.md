@@ -10,7 +10,7 @@ Click the blue Add Section link at the bottom to add new sections. Please note t
 
 For more information on iCloud Publisher, please visit [Apple News Support](https://newsresources.apple.com/en/overview).
 
-## Mapping Sections to Categories
+## Mapping Sections to Categories and Themes
 
 You can [manually choose sections](/alleyinteractive/apple-news/wiki/usage#publishing-individual-posts) when publishing, but if you would always like content from specific categories to publish to specific Apple News sections, you can configure this to happen automatically.
 
@@ -18,29 +18,23 @@ To configure this, click the Sections submenu under the Apple News menu in the a
 
 ![Apple News Menu](images/apple-news-menu-sections.png)
 
-You will see a list of all the sections you've defined in iCloud Publisher. For each one, you can add one or more WordPress categories. When posts have these categories selected, they will automatically publish to these sections.
+You will see a list of all the sections you've defined in iCloud Publisher. For each one, you can add one or more WordPress categories. When posts have these categories selected, they will automatically publish to these sections. 
+
+You can also set the same category to multiple sections. If the same category is set to multiple sections, posts with matching categories will be published to all sections mapped to that category.
 
 ![Sections List](images/sections-list.png)
 
-Click the Add Category button next to the desired section and just start typing the name o the category. You will get an autocomplete list of matching sections. To add additional categories, click Add Category again.
+Click the Add Category button next to the desired section and start typing the name of the category. You will get an autocomplete list of matching sections. To add additional categories, click Add Category again.
+
+Any posts without a matching category will be published to your primary channel.
+
+For each section, you can map a theme as well. Any articles published to that section will use the theme you specify. However, if a post will publish in multiple sections due to category mapping, which theme is used will be determined by the **Priority** setting. If an article will be published to multiple sections, the theme that it uses will be determined by the section with the highest priority value of the sections that it will post to. (Articles may appear in multiple sections, but each article can only be displayed with one theme.)
 
 ![Sections Search](images/sections-search.png)
 
 When finished, click the Save Changes button at the bottom of the screen to save your new mappings.
 
 For advanced developers, please note that the taxonomy used for mapping can be [filtered](Action-and-Filter-Hooks#adminclass-admin-apple-sectionsphp).
-
-## Mapping Themes to Sections
-
-You can also map a theme to automatically be used for posts with a specific Apple News section, if you want to use something other than the active theme. This will only work for posts with precisely one Apple News section to avoid conflicts.
-
-To configure this, click the Sections submenu under the Apple News menu in the admin dashboard. You'll reach the same screen shown above for [mapping sections to categories](#mapping-sections-to-categories).
-
-![Select Theme for Section](images/section-select-theme.png)
-
-In the rightmost column, you can select from all of the available themes. Any post matching only this Apple News section will now use the selected theme.
-
-When finished, click the Save Changes button at the bottom of the screen to save your new mappings.
 
 ## Refreshing Sections
 
