@@ -8,7 +8,7 @@ Sections are created in [iCloud Publisher](https://www.icloud.com/#newspublisher
 
 Click the blue Add Section link at the bottom to add new sections. Please note that although your default channel can be renamed, it can never be deleted. You can also reorder sections to change the order in which they appear both in your channel and within the Publish to Apple News plugin.
 
-For more information on iCloud Publisher, please visit [Apple News Support](https://newsresources.apple.com/en/overview).
+For more information on iCloud Publisher, please visit [Apple News Support](https://developer.apple.com/news-publisher/).
 
 ## Mapping Sections to Categories and Themes
 
