@@ -169,6 +169,10 @@ The following embeds in your WordPress content are supported by the plugin and a
 * Twitter
 * Facebook
 
+If you are using the Brightcove Video Connect plugin and you have contacted Apple to have them connect your Brightcove account to your Apple News channel, Brightcove videos embedded from either the Brightcove Gutenberg block or the Brightcove shortcode will be converted into embedded Brightcove videos. Note that Brightcove videos embedded in this way are not previewable using the News Preview tool and need to be published to your channel in order for video playback to work, since it needs to route through Apple's servers.
+
+All other embeds are displayed as a box with a link back to the original article.
+
 ### Advertisement
 
 While this plugin is not responsible for managing advertising options for your Apple News channel, it does provide simple settings to help you prepare your content for this. Please see the Apple News Publisher and iAds documentation and terms on Apple's website for more information about advertising options on Apple News.
@@ -199,7 +203,7 @@ If you are on a Mac, we strongly suggest you try to resolve problems using the N
 
 ### Resolving Image Issues
 
-Until recently, Apple News required all images to be bundled with the API request. Some hosts do not support allow_url_fopen, which is required for this functionality to work. Apple News now supports remote images so if you are experiencing any errors with images, please go to Settings > Apple News and set Use Remote Images to 'yes' under Advanced Settings. Please note that in order for this to work, your images must be publicly accessible which is the case for most sites. However, if you're testing on a local development site, your images are likely not accessible and therefore you should set this to 'no'.
+We strongly recommend setting the "Use Remote Images" setting to "yes," as it allows Apple News to pull the images from your site via URL, rather than having to bundle your image files and send them along with your article. Please note that in order for this to work, your images must be publicly accessible, which is the case for most sites. However, if you're testing on a local development site, your images are likely not accessible and therefore you should set this to 'no'.
 
 ### Checking for errors
 
