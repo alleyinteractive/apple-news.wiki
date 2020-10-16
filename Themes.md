@@ -35,11 +35,13 @@ Add or edit the name for the theme.
 
 **Layout gutter**: The spacing between columns of components.
 
-Read more about layout options in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Layout.html#//apple_ref/doc/uid/TP40015408-CH65-SW1).
+Read more about layout options in the [Apple News Format Reference](https://developer.apple.com/documentation/apple_news/apple_news_format/planning_the_layout_for_your_article).
 
 ### Body
 
 The body corresponds to the main paragraphs of text in your content. Anything enclosed in a `<p>` tag gets converted to a body component. You can format the body with the following options:
+
+**Body font face**
 
 **Body font size**
 
@@ -55,11 +57,17 @@ The body corresponds to the main paragraphs of text in your content. Anything en
 
 **Body orientation**: Can be left, right or center. Controls margins on larger screens. Left orientation includes one column of margin on the right, right orientation includes one column of margin on the left, and center orientation includes one column of margin on either side.
 
-Read more about formatting the body in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Body.html#//apple_ref/doc/uid/TP40015408-CH9-SW1).
+**Dark Mode: Body font color**: The color to be used if a user has enabled Dark Mode on their device.
+
+**Dark Mode: Body font hyperlink color**: The color to be used if a user has enabled Dark Mode on their device.
+
+**Dark Mode: Body background color**: The color to be used if a user has enabled Dark Mode on their device.
+
+Read more about formatting the body in the [Apple News Format Reference](https://developer.apple.com/documentation/apple_news/body).
 
 ### Dropcap
 
-The first letter at the beginning of your post can be converted to a drop cap, which is a large letter that span multiple paragraphs. It's a nice visual touch for your readers, though not required. You can format the drop cap with the following options:
+The first letter at the beginning of your post can be converted to a drop cap, which is a large letter that spans multiple lines. It's a nice visual touch for your readers, though not required. You can format the drop cap with the following options:
 
 **Use initial drop cap**: Turns the drop cap on and off.
 
@@ -77,87 +85,49 @@ The first letter at the beginning of your post can be converted to a drop cap, w
 
 **Drop cap padding**
 
-Read more about formatting the drop cap in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/DropCapStyle.html#//apple_ref/doc/uid/TP40015408-CH61-SW1).
+**Dark Mode: Drop cap background color**: The color to be used if a user has enabled Dark Mode on their device.
+
+**Dark Mode: Drop cap font color**: The color to be used if a user has enabled Dark Mode on their device.
+
+Read more about formatting the drop cap in the [Apple News Format Reference](https://developer.apple.com/documentation/apple_news/dropcapstyle).
 
 ### Byline
 
 The byline displays the article's author and publish date.
 
 **Byline font face**
-**Byline font size**
-**Byline line height**
-**Byline tracking**: Percentage of font size.
-**Byline font color**
-**Byline format**: Two tokens can be present, #author# to denote the location of the author name and a [PHP date format](http://php.net/manual/en/function.date.php) string also encapsulated by #. The default format is "by #author# | #M j, Y | g:i A#". Note that byline format updates only preview on save.
 
-Read more about formatting the byline in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Byline.html#//apple_ref/doc/uid/TP40015408-CH10-SW1).
+**Byline font size**
+
+**Byline line height**
+
+**Byline tracking**: Percentage of font size.
+
+**Byline font color**
+
+**Byline format**: Two tokens can be present: `author# to denote the location of the author name and a [PHP date format](http://php.net/manual/en/function.date.php) string also encapsulated by #. The default format is "by #author# | #M j, Y | g:i A#". Note that byline format updates only preview on save.
+
+**Dark Mode: Byline font color**: The color to be used if a user has enabled Dark Mode on their device.
+
+Read more about formatting the byline in the [Apple News Format Reference](https://developer.apple.com/documentation/apple_news/byline).
 
 ### Headings
 
-Headings are used for `<h1>` through `<h6>` tags that are present in your content.
+Headings are used for `<h1>` through `<h6>` tags that are present in your content. The following settings are available for every heading level from 1-6.
 
-**Header 1 font face**
+**Header # font face**
 
-**Header 1 font color**
+**Header # font color**
 
-**Header 1 font size**
+**Header # font size**
 
-**Header 1 line height**
+**Header # line height**
 
-**Header 1 tracking**: Percentage of font size.
+**Header # tracking**: Percentage of font size.
 
-**Header 2 font face**
+**Dark Mode: Header # font color**: The color to be used if a user has enabled Dark Mode on their device.
 
-**Header 2 font color**
-
-**Header 2 font size**
-
-**Header 2 line height**
-
-**Header 2 tracking**: Percentage of font size.
-
-**Header 3 font face**
-
-**Header 3 font color**
-
-**Header 3 font size**
-
-**Header 3 line height**
-
-**Header 3 tracking**: Percentage of font size.
-
-**Header 4 font face**
-
-**Header 4 font color**
-
-**Header 4 font size**
-
-**Header 4 line height**
-
-**Header 4 tracking**: Percentage of font size.
-
-**Header 5 font face**
-
-**Header 5 font color**
-
-**Header 5 font size**
-
-**Header 5 line height**
-
-**Header 5 tracking**: Percentage of font size.
-
-**Header 6 font face**
-
-**Header 6 font color**
-
-**Header 6 font size**
-
-**Header 6 line height**
-
-**Header 6 tracking**: Percentage of font size.
-
-
-Read more about formatting headings in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Heading.html#//apple_ref/doc/uid/TP40015408-CH19-SW1).
+Read more about formatting headings in the [Apple News Format Reference](https://developer.apple.com/documentation/apple_news/heading).
 
 ### Image caption
 
