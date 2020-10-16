@@ -28,32 +28,29 @@ The columns of the table provide the following information about each post:
 
 **Apple News Status**: This is the live status of the post in Apple News. It can be any of the following values:
 
-* PROCESSING: The article has been published and is going through processing.
-* LIVE: The article has been published, finished processing, and is visible in the News app.
-* PROCESSING_UPDATE: A previous version of the article is visible in the News app, and an update is currently in processing.
-* TAKEN_DOWN: The article was previously visible in the News app, but was taken down.
-* FAILED_PROCESSING: The article failed during processing and is not visible in the News app.
-* FAILED_PROCESSING_UPDATE: A previous version of the article is visible in the News app, but an update failed during processing.
+* `PROCESSING`: The article has been published and is in processing.
+* `LIVE`: The article has been published, has finished processing, and is visible in the News app.
+* `PROCESSING_UPDATE`: A previous version of the article is visible in the News app, and an update is currently in processing.
+* `TAKEN_DOWN`: The article was previously visible in the News app, but was taken down.
+* `FAILED_PROCESSING`: The article failed during processing and is not visible in the News app.
+* `FAILED_PROCESSING_UPDATE`: A previous version of the article is visible in the News app, but an update failed during processing.
+* `DUPLICATE`: The article is a duplicate of another article and is not visible in the News app.
 
-Please see the [Apple News API Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/News_API_Ref/ReadArticle.html#//apple_ref/doc/uid/TP40015409-CH13-SW1) for more information.
+[More about `Article` objects and status codes from the Apple News API Reference](https://developer.apple.com/documentation/apple_news/article).
 
 **Sync Status**: This indicates the status of the post as it is currently synced with Apple News. This can be any of the following values:
 
-* Not published: Never sent to Apple News.
-* Published: Live in Apple News.
-* Pending: Sent to Apple News, but pending going live.
-* Needs to be updated: Live in Apple News, but there are changes in WordPress that need to be sent to Apple News.
-* Deleted: Previously published, but now removed from Apple News.
+* `Not published`: Never sent to Apple News.
+* `Published`: Live in Apple News.
+* `Pending`: This status is used when the `Asynchronously publish to Apple News` setting is enabled and the WordPress cron job has not yet run and sent the article to Apple News. We recommend setting "Use Remote Images" to "yes" and setting "Asynchronously publish to Apple News" to "no" on the Settings screen for the best experience.
+* `Needs to be updated`: Live in Apple News, but there are changes in WordPress that need to be sent to Apple News.
+* `Deleted`: Previously published, but now removed from Apple News.
 
 ### Search and filter posts
+
 The fields at the top of the table can be used to filter posts by the following criteria:
 
-**Status**: This is the current status of the post in Apple News and can be one of the following:
-
-* Published: Published and live in your Apple News channel
-* Not Published: Never sent to Apple News.
-* Pending: Sent to Apple News, but not yet live.
-* Deleted: Deleted from your Apple News channel.
+**Status**: This is the current sync status of the post (see above).
 
 **Show Posts From** and **Show Posts To**: Use a date picker to select posts that were published only within a certain date range.
 
@@ -72,29 +69,9 @@ Using the checkboxes at the left and the bulk actions menu at the top left, you 
 
 ### Publishing Individual Posts
 
-If you mouse over the row of any unpublished post in the table, you'll see an action for Publish.
+If you mouse over the row of any unpublished post in the table, you'll see an action for Publish. If you click the Publish link, it will immediately publish your article to Apple News.
 
 ![Unpublished Row Actions](images/table-row-actions-unpublished.png)
-
-Clicking that link will start the process to publish an individual post. You'll be taken to a screen where you can set post specific options.
-
-![Publish Options](images/publish-from-list.png)
-
-**Sections**: These correspond to the sections that you've [defined in your Apple News channel]().
-
-**Preview**: Whether or not to publish this as a draft. These will appear in the list of "Drafts from CMS" in iCloud Publisher. Please note that if your channel is not yet approved by Apple, you can only publish as draft.
-
-**Sponsored**: Whether or not this is a sponsored post. Apple News will display a small indicator that this is a sponsored post in your channel. Sponsored posts are not allowed without this designation.
-
-**Maturity Rating**: This allows you to set an optional maturity rating on the post. Values can be Kids, Mature or General. For more information on maturity ratings, please read the [Create Article endpoint documentation in the Apple News API Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/News_API_Ref/CreateArticle.html#//apple_ref/doc/uid/TP40015409-CH14-SW1).
-
-**Pull quote**: This is where you can defined a pull quote to appear in the middle of your article. See [Formatting Options](configuration#pull-quote) and the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Pullquote.html#//apple_ref/doc/uid/TP40015408-CH31-SW1) for more information.
-
-**Pull quote position**: This determines whether the pull quote appears in the top third, middle or bottom third of the post content.
-
-**Cover art**: You can set one or more cover art images below. Only one image is required in order to enable cover art functionality. The image you provide will be cropped and/or resized to the minimum dimensions listed, and smaller versions will be created by Apple News as necessary. You can read more about how cover art is used in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/CoverArt.html#//apple_ref/doc/uid/TP40015408-CH108-SW1).
-
-When you're ready to publish, just click Save Settings and Publish to Apple News. All settings entered are stored with the post and can be edited later from the [Apple News meta box on the post edit screen](#publishing-from-the-post-edit-screen).
 
 If all goes well, you'll see the following success notice in the dashboard:
 
@@ -104,9 +81,9 @@ Please note that if you are using asynchronous publishing, you may not see the m
 
 ### Downloading posts
 
-You can download the [Apple News format JSON file](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/AppleNewsFormat.html#//apple_ref/doc/uid/TP40015408-CH79-SW1) for any post whether published or not by clicking on the Download link pictured above. This will create a file named like `article-1234.json` where 1234 is the actual post ID. Please note that if you're using these files with the [News Preview tool](#using-the-news-preview-tool), you have to rename them to `article.json`. The post ID is included by default in case you want to export multiple files so they won't overwrite each other.
+You can download the [Apple News format JSON file](https://developer.apple.com/documentation/apple_news/apple_news_format/json_concepts_and_article_structure) for any post, whether published or not, by clicking on the Download link pictured above. This will create a file with a name like `article-1234.json` where 1234 is the actual post ID. Please note that if you're using these files with the [News Preview tool](#using-the-news-preview-tool), you have to rename them to `article.json`. The post ID is included by default in case you want to export multiple files so they won't overwrite each other.
 
-Unfortunately, if you're [using bundled images](Configuration#image-settings), they don't export with the JSON file. This is in order to maintain compatibility with the widest range of web hosts since some won't allow us to dynamically produce a ZIP file containing all the post content.
+Unfortunately, if you're [using bundled images](Configuration#image-settings), they don't export with the JSON file. This is in order to maintain compatibility with the widest range of web hosts since some won't allow us to dynamically produce a ZIP file containing all the post content. We recommend that you use Remote Images whenever possible, but it may be necessary to use bundled images when testing on a local webserver during the development process. To ensure that the article can open in the News Preview tool, simply put a copy of any referenced images in the same directory as the `article.json` file prior to opening it in News Preview.
 
 ### Updating posts
 
@@ -121,22 +98,26 @@ If you are not using [automatic updates](Configuration#api-settings) you can sim
 If you need to delete a published post from Apple News, simply click the Delete link next to that post and confirm that you want to delete it. Apple News will display a placeholder indicating that the post is no longer available.
 
 ### Sharing posts
+
 If you click the "Copy News URL" link, the plugin will display the direct link to the post in Apple News. If accessed from a device with the app installed, your post will open in Apple News. If clicked from a desktop or incompatible device, it will automatically redirect back to the URL for the post on your website, referred to as the "canonical URL".
 
 ![News URL](images/news-url.png)
 
 ### Resetting a stuck post
+
 Occasionally, an error might cause a post to get stuck in pending status. If you're certain this has happened and the post isn't ever going to publish, you can click the Reset link for the post and then try to publish it again.
 
 ![Apple News List](images/apple-news-list-reset.png)
 
 ## Publishing from the post edit screen
 
-All of the functionality described [in the previous section](#publishing-individual-posts) for publishing articles is also available on the post edit screen. Please make sure you've [enabled the Apple News meta box](Configuration#post-type-options) in your settings. Since we've previously described these fields, we won't go into detail again but instead focus on the workflow from the post edit screen.
+Additional options for publishing articles are available on the post edit screen. If you are using the classic editor (not the new block editor, codenamed Gutenberg) please make sure you've [enabled the Apple News meta box](Configuration#post-type-options) in your settings.
 
-![Apple News Meta Box](images/edit-post-metabox.png)
+![Apple News Meta Box](images/edit-post-pluginsidebar.png)
 
-Just as from the [Apple News list](#publishing-individual-posts), you can enter all the same post-specific information right here on the post edit screen. Just as with any other meta box, all of the information here saves when the post is saved, even if it's not yet published. This is especially useful if you're using automatic publishing. This allows you to preconfigure posts for Apple News before they go live.
+Here, you can enter post-specific information. Just as with any other plugin sidebar (Gutenberg) or metabox (classic editor), all of the information here saves when the post is saved, even if it's not yet published. This is especially useful if you're using automatic publishing. This allows you to preconfigure posts for Apple News before they go live.
+
+> **Note: You must ensure that your post has been saved after making changes to these fields before publishing to Apple News, otherwise some information about your post may be missing when the plugin tries to push it to Apple's servers. The best workflow here is to ensure that you click the "Save Draft" link immediately before clicking the "Publish" button if automatic publishing is enabled, or clicking the "Update" button before clicking the "Publish" button in the Apple News sidebar.**
 
 Please note that some of the fields are collapsed by default in order to not clutter the interface. Simply click on the desired section and the fields will be exposed, similar to the WordPress customizer.
 
@@ -156,23 +137,25 @@ By default, images inserted in your content will be placed inline, and will foll
 
 Note that images smaller than the body width on a given device will always be aligned. If you want to display an image without alignment, make sure it's big enough to be full width.
 
-### Cover Art
+### Cover Images
 
 The featured image on your post will be used as the default Apple News cover image. The image will displayed full width at the top of the selected post. If no featured image is found, the first available image in the post will be used as the cover and will be automatically removed from the body in order to avoid duplication.
 
-You can also specify specific cover art images when publishing both from the [post edit screen](usage#publishing-from-the-post-edit-screen) and the [Apple News list](usage#publishing-and-managing-articles-from-the-apple-news-list).
-
-You can read more about how cover art is used in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/CoverArt.html#//apple_ref/doc/uid/TP40015408-CH108-SW1).
+You can also specify a specific cover image and caption on the post edit screen.
 
 ### Video in Feed
 
-Apple News also support videos in the Apple News feed provided to readers in the app. If you have an HTML5 compatible MP4 `<video>` in your post, the first one that is detected will automatically be added to the Apple News meta data for use by Apple News. If your video includes a poster image, it will also automatically be provided to Apple News as the stillURL for that video.
+Apple News also supports videos in the Apple News feed provided to readers in the app. If you have an HTML5 compatible MP4 `<video>` in your post, the first one that is detected will automatically be added to the Apple News meta data for use by Apple News. If your video includes a poster image, it will also automatically be provided to Apple News as the `stillURL` for that video.
 
-For more information on how videos are used in the Apple News feed, please refer to the documentation for videoURL in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Metadata.html).
+[More information on how videos are used in the Apple News feed](https://developer.apple.com/documentation/apple_news/apple_news_format/changing_the_appearance_of_your_article_tile_in_feeds)
 
 ### Image Galleries
 
-You can add image galleries the same way you do in WordPress, by using the “Add Media” button in the WordPress editor. Once there, navigate to “Create Gallery” and choose any images you want. By default, galleries will be shown as a horizontal slide. If desired, you can change this to “Mosaic” style in the plugin settings. Captions in galleries are also automatically included in Apple News. For more information on galleries, see the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Gallery.html#//apple_ref/doc/uid/TP40015408-CH17-SW1).
+You can add image galleries the same way you do in WordPress, by using the “Add Media” button in the WordPress editor. Once there, navigate to “Create Gallery” and choose any images you want. By default, galleries will be shown as a horizontal slide. If desired, you can change this to “Mosaic” style in the plugin settings. Captions in galleries are also automatically included in Apple News.
+
+[More about horizontal galleries in the Apple News Format Reference](https://developer.apple.com/documentation/apple_news/gallery).
+
+[More about tiled mosaic galleries in the Apple News Format Reference](https://developer.apple.com/documentation/apple_news/mosaic).
 
 ### Embeds
 
