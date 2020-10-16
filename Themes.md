@@ -1,10 +1,8 @@
 Themes allow you to create custom sets of formatting settings for your posts. The Publish to Apple News plugin creates a set of default themes for Apple News. You can choose one of the example themes as a starting point, and can customize individual component settings so you can create your own unique design for your Apple News content.
 
-
 To get started, click the Themes submenu under Apple News.
 
 ![Apple News Menu](images/apple-news-menu-themes.png)
-
 
 ## Creating Themes
 
@@ -35,7 +33,7 @@ Add or edit the name for the theme.
 
 **Layout gutter**: The spacing between columns of components.
 
-Read more about layout options in the [Apple News Format Reference](https://developer.apple.com/documentation/apple_news/apple_news_format/planning_the_layout_for_your_article).
+[More about layout options in the Apple News Format Reference](https://developer.apple.com/documentation/apple_news/apple_news_format/planning_the_layout_for_your_article).
 
 ### Body
 
@@ -63,7 +61,7 @@ The body corresponds to the main paragraphs of text in your content. Anything en
 
 **Dark Mode: Body background color**: The color to be used if a user has enabled Dark Mode on their device.
 
-Read more about formatting the body in the [Apple News Format Reference](https://developer.apple.com/documentation/apple_news/body).
+[More about `Body` in the Apple News Format Reference](https://developer.apple.com/documentation/apple_news/body).
 
 ### Dropcap
 
@@ -89,7 +87,7 @@ The first letter at the beginning of your post can be converted to a drop cap, w
 
 **Dark Mode: Drop cap font color**: The color to be used if a user has enabled Dark Mode on their device.
 
-Read more about formatting the drop cap in the [Apple News Format Reference](https://developer.apple.com/documentation/apple_news/dropcapstyle).
+[More about `DropCapStyle` in the Apple News Format Reference](https://developer.apple.com/documentation/apple_news/dropcapstyle).
 
 ### Byline
 
@@ -109,7 +107,7 @@ The byline displays the article's author and publish date.
 
 **Dark Mode: Byline font color**: The color to be used if a user has enabled Dark Mode on their device.
 
-Read more about formatting the byline in the [Apple News Format Reference](https://developer.apple.com/documentation/apple_news/byline).
+[More about `Byline` in the Apple News Format Reference](https://developer.apple.com/documentation/apple_news/byline).
 
 ### Headings
 
@@ -127,7 +125,7 @@ Headings are used for `<h1>` through `<h6>` tags that are present in your conten
 
 **Dark Mode: Header # font color**: The color to be used if a user has enabled Dark Mode on their device.
 
-Read more about formatting headings in the [Apple News Format Reference](https://developer.apple.com/documentation/apple_news/heading).
+[More about `Heading` in the Apple News Format Reference](https://developer.apple.com/documentation/apple_news/heading).
 
 ### Image caption
 
@@ -144,6 +142,8 @@ Read more about formatting headings in the [Apple News Format Reference](https:/
 **Caption font color**
 
 **Dark Mode: Caption font color**: The color to be used if a user has enabled Dark Mode on their device.
+
+[More about `Caption` in the Apple News Format Reference](https://developer.apple.com/documentation/apple_news/caption).
 
 ### Pull quote
 
@@ -175,7 +175,7 @@ Pull quotes also have a top and bottom border to make them stand out from the co
 
 **Dark Mode: Pull quote border color**: The color to be used if a user has enabled Dark Mode on their device.
 
-Read more about formatting pull quotes in the [Apple News Format Reference](https://developer.apple.com/documentation/apple_news/pullquote).
+[More about `Pullquote` in the Apple News Format Reference](https://developer.apple.com/documentation/apple_news/pullquote).
 
 ### Blockquote
 
@@ -207,7 +207,7 @@ Blockquote also have a left border and background to make them stand out from th
 
 **Dark Mode: Blockquote background color**: The color to be used if a user has enabled Dark Mode on their device.
 
-Read more about formatting blockquotes in the [Apple News Format Reference](https://developer.apple.com/documentation/apple_news/quote).
+[More about `Quote` in the Apple News Format Reference](https://developer.apple.com/documentation/apple_news/quote).
 
 ### Table (requires HTML support)
 
@@ -253,6 +253,18 @@ Read more about formatting blockquotes in the [Apple News Format Reference](http
 
 **Table header vertical alignment**
 
+**Dark Mode: Table border color**: The color to be used if a user has enabled Dark Mode on their device.
+
+**Dark Mode: Table body background color**: The color to be used if a user has enabled Dark Mode on their device.
+
+**Dark Mode: Table body font color**: The color to be used if a user has enabled Dark Mode on their device.
+
+**Dark Mode: Table header background color**: The color to be used if a user has enabled Dark Mode on their device.
+
+**Dark Mode: Table header font color**: The color to be used if a user has enabled Dark Mode on their device.
+
+[More about `HTMLTable` in the Apple News Format Reference](https://developer.apple.com/documentation/apple_news/htmltable).
+
 ### Monospaced (`<pre>`, `<code>`, `<samp>`)
 
 **Monospaced font face**
@@ -265,11 +277,15 @@ Read more about formatting blockquotes in the [Apple News Format Reference](http
 
 **Monospaced font color**
 
+**Dark Mode: Monospaced font color**: The color to be used if a user has enabled Dark Mode on their device.
+
 ### Gallery
 
 **Gallery type**: Can either be a standard gallery, or mosaic.
 
-Read more about formatting galleries in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Gallery.html#//apple_ref/doc/uid/TP40015408-CH17-SW1).
+[More about `Gallery` in the Apple News Format Reference](https://developer.apple.com/documentation/apple_news/gallery).
+
+[More about `Mosaic` in the Apple News Format Reference](https://developer.apple.com/documentation/apple_news/mosaic).
 
 ### Advertisement
 
@@ -279,11 +295,11 @@ Read more about formatting galleries in the [Apple News Format Reference](https:
 
 **Ad Margin**: The margin to use above and below inserted ads.
 
-Read more about advertisements in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/BannerAdvertisement.html#//apple_ref/doc/uid/TP40015408-CH8-SW1).
+[More about `AdvertisementAutoPlacement` in the Apple News Format Reference](https://developer.apple.com/documentation/apple_news/advertisementautoplacement).
 
 ### Component order
 
-Drag these to change the order of the cover (i.e. your featured image), title and byline at the top of the article. Note that if you don't set a featured image, Apple News will automatically promote the first image in your post content to this location. If you want to remove any or all of these components, drag them to the Inactive column on the right.
+Drag these to change the order of the cover image, title, intro, and byline at the top of the article. Note that if you don't specify a cover image in the Apple News settings for your article, your article's featured image will be used. If you do not specify a cover image or a featured image, Apple News will automatically promote the first image in your post content to this location. If you want to remove any or all of these components, drag them to the Inactive column on the right.
 
 ### Screenshots
 
