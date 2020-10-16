@@ -131,6 +131,8 @@ Read more about formatting headings in the [Apple News Format Reference](https:/
 
 ### Image caption
 
+**Enable caption on the Cover component**: Whether to display a caption below the cover image. Defaults to "no." Only applies if you have the Cover component active in your theme.
+
 **Caption font face**
 
 **Caption font size**
@@ -140,6 +142,8 @@ Read more about formatting headings in the [Apple News Format Reference](https:/
 **Caption tracking**: Percentage of font size.
 
 **Caption font color**
+
+**Dark Mode: Caption font color**: The color to be used if a user has enabled Dark Mode on their device.
 
 ### Pull quote
 
@@ -167,7 +171,11 @@ Pull quotes also have a top and bottom border to make them stand out from the co
 
 **Pull quote transformation**: this can automatically uppercase the pull quote content.
 
-Read more about formatting pull quotes in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Pullquote.html#//apple_ref/doc/uid/TP40015408-CH31-SW1).
+**Dark Mode: Pull quote color**: The color to be used if a user has enabled Dark Mode on their device.
+
+**Dark Mode: Pull quote border color**: The color to be used if a user has enabled Dark Mode on their device.
+
+Read more about formatting pull quotes in the [Apple News Format Reference](https://developer.apple.com/documentation/apple_news/pullquote).
 
 ### Blockquote
 
@@ -193,7 +201,13 @@ Blockquote also have a left border and background to make them stand out from th
 
 **Blockquote background color**
 
-Read more about formatting blockquotes in the [Apple News Format Reference](https://developer.apple.com/library/content/documentation/General/Conceptual/Apple_News_Format_Ref/Quote.html#//apple_ref/doc/uid/TP40015408-CH32-SW1).
+**Dark Mode: Blockquote color**: The color to be used if a user has enabled Dark Mode on their device.
+
+**Dark Mode: Blockquote border color**: The color to be used if a user has enabled Dark Mode on their device.
+
+**Dark Mode: Blockquote background color**: The color to be used if a user has enabled Dark Mode on their device.
+
+Read more about formatting blockquotes in the [Apple News Format Reference](https://developer.apple.com/documentation/apple_news/quote).
 
 ### Table (requires HTML support)
 
