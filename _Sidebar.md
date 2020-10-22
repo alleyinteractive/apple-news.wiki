@@ -1,3 +1,12 @@
-[Home](/alleyinteractive/apple-news/wiki)
+* [Installation](Installation)
+* [Configuration](Configuration)
+* [Usage](Usage)
+* [Themes](Themes)
+* [Sections](Sections)
 
-[Installation](Installation)
+Advanced
+
+[Customizing JSON](Customizing-JSON)
+[Action & Filter Hooks](Action-and-Filter-Hooks)
+[Changelog](Changelog)
+[Contributing](Contributing)
