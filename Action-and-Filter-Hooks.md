@@ -6,9 +6,10 @@ We're providing documentation here on these hooks so everyone is aware of what's
 
 Action hooks are used to trigger custom functions that rely on knowing when a specific piece of code executes or to insert additional content on template pages. They sometimes are accompanied by parameters that are relevant to the specific action.
 
-* [apple_news_after_async_push](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_async_push)
-* [apple_news_after_bulk_export_table](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_bulk_export_table)
-* [apple_news_before_async_push](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_async_push)
+* [`apple_news_after_async_push`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_async_push) - Optional actions to be taken after an async push completes.
+* [`apple_news_after_bulk_export_table`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_bulk_export_table) - Allows for custom HTML to be printed after the bulk export table.
+* [`apple_news_after_clean_up`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_clean_up) - Actions to be taken after postmeta is cleaned up for a post.
+* [`apple_news_before_async_push`](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_async_push) - Optional actions to be taken before an async push starts.
 
 ### admin/class-admin-apple-news-list-table.php
 
@@ -91,10 +92,6 @@ This allows you to insert content or take an action at the bottom of the single 
 `do_action( 'apple_news_before_clean_up' );`
 
 This action fires before the workspace is cleaned up. The workspace is simply a set of meta values that store information about the post, such as images and errors that occur during publishing. It's no longer needed once the post is published so this information is removed to not clutter your database. This hook might be useful if you wanted to do something with this information prior to clean up.
-
-`do_action( 'apple_news_after_clean_up' );`
-
-This action fires after the workspace is cleaned up and the above meta values are deleted.
 
 ## Filter hooks
 
