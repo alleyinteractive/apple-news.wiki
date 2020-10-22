@@ -1,10 +1,12 @@
+**General**
+
 * [Installation](Installation)
 * [Configuration](Configuration)
 * [Usage](Usage)
 * [Themes](Themes)
 * [Sections](Sections)
 
-Advanced
+**Advanced**
 
 * [Customizing JSON](Customizing-JSON)
 * [Action & Filter Hooks](Action-and-Filter-Hooks)
