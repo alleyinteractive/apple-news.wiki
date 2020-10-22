@@ -1,2 +1,3 @@
-* [Home](/alleyinteractive/apple-news/wiki)
-* [Installation](Installation)
+[Home](/alleyinteractive/apple-news/wiki)
+
+[Installation](Installation)
