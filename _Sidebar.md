@@ -6,7 +6,7 @@
 
 Advanced
 
-[Customizing JSON](Customizing-JSON)
-[Action & Filter Hooks](Action-and-Filter-Hooks)
-[Changelog](Changelog)
-[Contributing](Contributing)
+* [Customizing JSON](Customizing-JSON)
+* [Action & Filter Hooks](Action-and-Filter-Hooks)
+* [Changelog](Changelog)
+* [Contributing](Contributing)
