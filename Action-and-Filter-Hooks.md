@@ -4,28 +4,87 @@ We're providing documentation here on these hooks so everyone is aware of what's
 
 ## Action hooks
 
-Action hooks are used to trigger custom functions that rely on knowing when a specific piece of code executes or to insert additional content on template pages. They sometimes are accompanied by parameters that are relevant to the specific action.
+Action hooks are used to trigger custom functions that rely on knowing when a specific piece of code executes or to insert additional content on template pages. They sometimes are accompanied by parameters that are relevant to the specific action. Click on the name of an action hook for more information about that specific hook.
 
-* [`apple_news_after_async_push`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_async_push) - Optional actions to be taken after an async push completes.
-* [`apple_news_after_bulk_export_table`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_bulk_export_table) - Allows for custom HTML to be printed after the bulk export table.
-* [`apple_news_after_clean_up`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_clean_up) - Actions to be taken after postmeta is cleaned up for a post.
-* [`apple_news_after_delete`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_delete) - Actions to be taken after an article is deleted via the API.
-* [`apple_news_after_index_table`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_index_table) - Allows for custom HTML to be printed after the article list table.
-* [`apple_news_after_push`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_push) - Actions to be taken after an article was pushed to Apple News.
-* [`apple_news_after_setting`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_setting) - Allows custom HTML to be printed after the end of an individual setting on the theme edit page.
-* [`apple_news_after_setting_group`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_setting_group) - Allows custom HTML to be printed after the end of a setting group on the theme edit page.
-* [`apple_news_after_single_settings`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_single_settings) - Allows custom HTML to be printed after the publish single article form.
-* [`apple_news_before_async_push`](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_async_push) - Optional actions to be taken before an async push starts.
-* [`apple_news_before_bulk_export_table`](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_bulk_export_table) - Allows for custom HTML to be printed before the bulk export table.
-* [`apple_news_before_clean_up`](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_clean_up) - Actions to be taken before postmeta is cleaned up for a post.
-* [`apple_news_before_delete`](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_delete) - Actions to be taken before an article is deleted via the API.
-* [`apple_news_before_index_table`](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_index_table) - Allows for custom HTML to be printed before the article list table.
-* [`apple_news_before_push`](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_push) - Actions to be taken before an article is pushed to Apple News.
-* [`apple_news_before_setting`](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_setting) - Allows custom HTML to be printed before the start of an individual setting on the theme edit page.
-* [`apple_news_before_setting_group`](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_setting_group) - Allows custom HTML to be printed before the start of a setting group on the theme edit page.
-* [`apple_news_before_single_settings`](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_single_settings) - Allows custom HTML to be printed before the publish single article form.
-* [`apple_news_do_fetch_exporter`](/alleyinteractive/apple-news/wiki/Action:-apple_news_do_fetch_exporter) - Actions to be fired before the Exporter class is created and returned.
-* [`apple_news_extra_tablenav`](/alleyinteractive/apple-news/wiki/Action:-apple_news_extra_tablenav) - Allows theme and plugin authors to add additional Apple News list table filters.
+### [`apple_news_after_async_push`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_async_push)
+
+Optional actions to be taken after an async push completes.
+
+### [`apple_news_after_bulk_export_table`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_bulk_export_table)
+
+Allows for custom HTML to be printed after the bulk export table.
+
+### [`apple_news_after_clean_up`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_clean_up)
+
+Actions to be taken after postmeta is cleaned up for a post.
+
+### [`apple_news_after_delete`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_delete)
+
+Actions to be taken after an article is deleted via the API.
+
+### [`apple_news_after_index_table`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_index_table)
+
+Allows for custom HTML to be printed after the article list table.
+
+### [`apple_news_after_push`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_push)
+
+Actions to be taken after an article was pushed to Apple News.
+
+### [`apple_news_after_setting`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_setting)
+
+Allows custom HTML to be printed after the end of an individual setting on the theme edit page.
+
+### [`apple_news_after_setting_group`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_setting_group)
+
+Allows custom HTML to be printed after the end of a setting group on the theme edit page.
+
+### [`apple_news_after_single_settings`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_single_settings)
+
+Allows custom HTML to be printed after the publish single article form.
+
+### [`apple_news_before_async_push`](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_async_push)
+
+Optional actions to be taken before an async push starts.
+
+### [`apple_news_before_bulk_export_table`](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_bulk_export_table)
+
+Allows for custom HTML to be printed before the bulk export table.
+
+### [`apple_news_before_clean_up`](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_clean_up)
+
+Actions to be taken before postmeta is cleaned up for a post.
+
+### [`apple_news_before_delete`](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_delete)
+
+Actions to be taken before an article is deleted via the API.
+
+### [`apple_news_before_index_table`](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_index_table)
+
+Allows for custom HTML to be printed before the article list table.
+
+### [`apple_news_before_push`](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_push)
+
+Actions to be taken before an article is pushed to Apple News.
+
+### [`apple_news_before_setting`](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_setting)
+
+Allows custom HTML to be printed before the start of an individual setting on the theme edit page.
+
+### [`apple_news_before_setting_group`](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_setting_group)
+
+Allows custom HTML to be printed before the start of a setting group on the theme edit page.
+
+### [`apple_news_before_single_settings`](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_single_settings)
+
+Allows custom HTML to be printed before the publish single article form.
+
+### [`apple_news_do_fetch_exporter`](/alleyinteractive/apple-news/wiki/Action:-apple_news_do_fetch_exporter)
+
+Actions to be fired before the Exporter class is created and returned.
+
+### [`apple_news_extra_tablenav`](/alleyinteractive/apple-news/wiki/Action:-apple_news_extra_tablenav)
+
+Allows theme and plugin authors to add additional Apple News list table filters.
 
 ## Filter hooks
 
@@ -40,12 +99,6 @@ Modifies the capability required to bulk publish posts to Apple News. Defaults t
 `apply_filters( 'apple_news_publish_capability', self::get_capability_for_post_type( 'publish_posts', $post->post_type ) )`
 
 Modifies the capability required to publish a single post to Apple News. Defaults to the equivalent of `publish_posts` for the given post type.
-
-### admin/class-admin-apple-index-page.php
-
-`apply_filters( 'apple_news_list_capability', 'manage_options' )`
-
-Modifies the capability required to view the Apple News list. Defaults to `manage_options`.
 
 ### admin/class-admin-apple-json.php
 
