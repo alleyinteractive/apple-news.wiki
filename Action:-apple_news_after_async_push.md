@@ -8,7 +8,7 @@ None.
 
 ## More Information
 
-This hook could be used to undo changes that were made in the [`apple_news_before_async_push` action](hook_before_async_push).
+This hook could be used to undo changes that were made in the [`apple_news_before_async_push` action](Action:-apple_news_before_async_push).
 
 ## Source
 

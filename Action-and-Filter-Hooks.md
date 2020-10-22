@@ -1,20 +1,14 @@
 There are numerous action and filter hooks throughout the plugin to allow for advanced users to customize virtually any aspect of the article before it's sent to Apple News. Many larger publishers have used these hooks to create detailed custom templates or modify the post content specifically for Apple News. If you're unfamiliar with hooks in WordPress, the core documentation on [actions](https://developer.wordpress.org/reference/functions/add_action/) and [filters](https://developer.wordpress.org/reference/functions/add_filter/) is a great place to start.
 
-We're providing documentation here on these hooks so everyone is aware of what's available, but as always it's best to view them in the source code and see them in action if you need more clarity on how they can be used. We've listed all hooks below by file to make it easy for you to find them if needed.
+We're providing documentation here on these hooks so everyone is aware of what's available, but as always it's best to view them in the source code and see them in action if you need more clarity on how they can be used. We've listed all hooks below alphabetically, but if you click through for more details on a hook, there is a link to the source file to make it easy for you to find them if needed.
 
 ## Action hooks
 
 Action hooks are used to trigger custom functions that rely on knowing when a specific piece of code executes or to insert additional content on template pages. They sometimes are accompanied by parameters that are relevant to the specific action.
 
-### admin/class-admin-apple-async.php
-
-`do_action( 'apple_news_before_async_push' );`
-
-This action fires before an article is pushed to Apple News in asynchronous mode.
-
-`do_action( 'apple_news_after_async_push' );`
-
-This action fires after an article is pushed to Apple News in asynchronous mode.
+* [apple_news_after_async_push](Action:-apple_news_after_async_push)
+* [apple_news_after_bulk_export_table](Action:-apple_news_after_bulk_export_table)
+* [apple_news_before_async_push](Action:-apple_news_before_async_push)
 
 ### admin/class-admin-apple-news-list-table.php
 
@@ -53,10 +47,6 @@ This action fires after a post is pushed to Apple News. `$this->id` is the WordP
 `do_action( 'apple_news_before_bulk_export_table' )`
 
 This allows you to insert content or take an action before the table on the bulk export screen.
-
-`do_action( 'apple_news_after_bulk_export_table' )`
-
-This allows you to insert content or take an action after the table on the bulk export screen.
 
 ### admin/partials/page-index.php
 
