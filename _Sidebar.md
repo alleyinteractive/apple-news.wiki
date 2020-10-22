@@ -8,7 +8,7 @@
 
 **Advanced**
 
-* [Customizing JSON](Customizing-JSON)
 * [Action & Filter Hooks](Action-and-Filter-Hooks)
-* [Changelog](Changelog)
+* [Customizing JSON](Customizing-JSON)
 * [Contributing](Contributing)
+* [Changelog](Changelog)

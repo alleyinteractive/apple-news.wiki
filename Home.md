@@ -28,7 +28,7 @@ Welcome to the Publish to Apple News Plugin wiki. Looking for one of the followi
     1. [Creating Sections](sections#creating-sections)
     1. [Mapping Sections to Categories](sections#mapping-sections-to-categories)
     1. [Mapping Themes to Sections](sections#mapping-themes-to-sections)
-1. [Action and filter hooks](action-and-filter-hooks)
+1. [Action & Filter Hooks](action-and-filter-hooks)
     1. [Action Hooks](action-and-filter-hooks#action-hooks)
     1. [Filter Hooks](action-and-filter-hooks#filter-hooks)
 1. [Customizing JSON](customizing-json)
