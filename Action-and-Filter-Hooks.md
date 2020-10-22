@@ -9,6 +9,7 @@ Action hooks are used to trigger custom functions that rely on knowing when a sp
 * [`apple_news_after_async_push`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_async_push) - Optional actions to be taken after an async push completes.
 * [`apple_news_after_bulk_export_table`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_bulk_export_table) - Allows for custom HTML to be printed after the bulk export table.
 * [`apple_news_after_clean_up`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_clean_up) - Actions to be taken after postmeta is cleaned up for a post.
+* [`apple_news_after_delete`](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_delete) - Actions to be taken after an article is deleted via the API.
 * [`apple_news_before_async_push`](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_async_push) - Optional actions to be taken before an async push starts.
 
 ### admin/class-admin-apple-news-list-table.php
@@ -22,10 +23,6 @@ This action allows you to add additional filter or navigational options to the A
 `do_action( 'apple_news_before_delete', $remote_id, $this->id );`
 
 This action fires before an article is deleted from Apple News. `$remote_id` is the Apple News ID and `$this->id` corresponds to the WordPress post ID.
-
-`do_action( 'apple_news_after_delete', $remote_id, $this->id );`
-
-This action fires after an article is deleted from Apple News. `$remote_id` is the Apple News ID and `$this->id` is the WordPress post ID.
 
 ### admin/apple-actions/index/class-export.php
 
