@@ -6,9 +6,9 @@ We're providing documentation here on these hooks so everyone is aware of what's
 
 Action hooks are used to trigger custom functions that rely on knowing when a specific piece of code executes or to insert additional content on template pages. They sometimes are accompanied by parameters that are relevant to the specific action.
 
-* [apple_news_after_async_push](Action:-apple_news_after_async_push)
-* [apple_news_after_bulk_export_table](Action:-apple_news_after_bulk_export_table)
-* [apple_news_before_async_push](Action:-apple_news_before_async_push)
+* [apple_news_after_async_push](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_async_push)
+* [apple_news_after_bulk_export_table](/alleyinteractive/apple-news/wiki/Action:-apple_news_after_bulk_export_table)
+* [apple_news_before_async_push](/alleyinteractive/apple-news/wiki/Action:-apple_news_before_async_push)
 
 ### admin/class-admin-apple-news-list-table.php
 
