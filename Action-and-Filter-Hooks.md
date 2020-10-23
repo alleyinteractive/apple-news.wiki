@@ -93,3 +93,7 @@ Filter hooks are used to modify a variable. The first parameter is always the da
 ### [`apple_news_api_post_meta`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_api_post_meta)
 
 Filters custom metadata for the article before being sent to Apple.
+
+### [`apple_news_block_editor_is_active`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_block_editor_is_active)
+
+Overrides whether Apple News thinks the block editor is active or not.
