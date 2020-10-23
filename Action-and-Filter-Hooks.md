@@ -113,3 +113,7 @@ Add headers (such as From:) to notification messages.
 ### [`apple_news_publish_capability`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_publish_capability)
 
 Filters the publish capability required to publish posts to Apple News.
+
+### [`apple_news_request_args`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_request_args)
+
+Sets the default arguments for requests of any type.
