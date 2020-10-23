@@ -105,3 +105,7 @@ Filters the capability required to be able to access the Bulk Export page.
 ### [`apple_news_list_capability`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_list_capability)
 
 Modifies the capability required to view the list of Apple News articles.
+
+### [`apple_news_notification_headers`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_notification_headers)
+
+Add headers (such as From:) to notification messages.
