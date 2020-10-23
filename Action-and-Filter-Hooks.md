@@ -166,6 +166,10 @@ Filters the cover image URL of an article before it is sent to Apple News.
 
 Filters the title of an article before it is sent to Apple News.
 
+### [`apple_news_field_description_output_html`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_field_description_output_html)
+
+Modifies the HTML output for the description of any field.
+
 ### [`apple_news_generate_json`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_generate_json)
 
 Filters the final article JSON before being sent to Apple News.
@@ -189,6 +193,10 @@ Modifies the capability required to view the list of Apple News articles.
 ### [`apple_news_loaded_settings`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_loaded_settings)
 
 Allows for filtering of the merged settings before returning.
+
+### [`apple_news_post_types`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_post_types)
+
+Modifies the post types available for selection on the settings page.
 
 ### [`apple_news_publish_meta_box_context`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_publish_meta_box_context)
 
@@ -221,6 +229,14 @@ Filters the publish capability required to publish posts to Apple News.
 ### [`apple_news_request_args`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_request_args)
 
 Sets the default arguments for requests of any type.
+
+### [`apple_news_section_groups`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_section_groups)
+
+Modifies the groups for the settings page.
+
+### [`apple_news_section_settings`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_section_settings)
+
+Modifies the setting values for the settings page.
 
 ### [`apple_news_section_taxonomy`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_section_taxonomy)
 
