@@ -117,3 +117,7 @@ Filters the publish capability required to publish posts to Apple News.
 ### [`apple_news_request_args`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_request_args)
 
 Sets the default arguments for requests of any type.
+
+### [`apple_news_{$verb}_args`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_{$verb}_args)
+
+Allow filtering of the default arguments for the request.
