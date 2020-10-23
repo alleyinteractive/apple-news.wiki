@@ -178,6 +178,10 @@ Filters the sections for a post.
 
 Allows for custom logic to determine if a post is in sync or not.
 
+### [`apple_news_json_editor_ace_theme`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_json_editor_ace_theme)
+
+Modifies the JSON editor theme.
+
 ### [`apple_news_list_capability`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_list_capability)
 
 Modifies the capability required to view the list of Apple News articles.
