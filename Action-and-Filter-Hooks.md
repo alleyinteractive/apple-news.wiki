@@ -170,13 +170,33 @@ Filters the title of an article before it is sent to Apple News.
 
 Modifies the HTML output for the description of any field.
 
+### [`apple_news_fonts_list`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_fonts_list)
+
+Allows the font list to be filtered, so that any custom fonts that have been approved by Apple and added to your channel will be able to be added to the list for selection.
+
 ### [`apple_news_generate_json`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_generate_json)
 
 Filters the final article JSON before being sent to Apple News.
 
+### [`apple_news_get_bundles`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_get_bundles)
+
+Modifies the list of bundled assets. This is an array of images that  were located in the post and need to be sent to Apple News.
+
+### [`apple_news_get_errors`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_get_errors)
+
+Modifies the list of errors encountered during publishing.
+
+### [`apple_news_get_json`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_get_json)
+
+Similar to `apple_news_generate_json`, but modifies the JSON as it's retrieved from the workspace.
+
 ### [`apple_news_get_sections_for_post`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_get_sections_for_post)
 
 Filters the sections for a post.
+
+### [`apple_news_initialize_components`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_initialize_components)
+
+Allows you to add custom component classes to the plugin.
 
 ### [`apple_news_is_post_in_sync`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_is_post_in_sync)
 
@@ -194,9 +214,41 @@ Modifies the capability required to view the list of Apple News articles.
 
 Allows for filtering of the merged settings before returning.
 
+### [`apple_news_markdown_hyperlink`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_markdown_hyperlink)
+
+Modifies the URL for a specific hyperlink if for some reason it needed to be reformatted for Apple News, such as to add tracking parameters to track traffic originating from Apple News.
+
+### [`apple_news_notice_message`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_notice_message)
+
+Allows you to change any success, info, or error notice that appears in the dashboard.
+
+### [`apple_news_notification_headers`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_notification_headers)
+
+Add headers (such as From:) to notification messages.
+
+### [`apple_news_parse_html`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_apple_news_parse_html)
+
+Allows for filtering of the formatted content before return.
+
+### [`apple_news_parse_markdown`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_parse_markdown)
+
+Allows for filtering of the formatted content before return.
+
+### [`apple_news_post_status_cache_expiration`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_post_status_cache_expiration)
+
+Filters the cache lifetime for API responses.
+
 ### [`apple_news_post_types`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_post_types)
 
 Modifies the post types available for selection on the settings page.
+
+### [`apple_news_postmeta_json_token`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_postmeta_json_token)
+
+Allows for filtering a postmeta value used in Apple News JSON.
+
+### [`apple_news_publish_capability`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_publish_capability)
+
+Filters the publish capability required to publish posts to Apple News.
 
 ### [`apple_news_publish_meta_box_context`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_publish_meta_box_context)
 
@@ -210,21 +262,9 @@ Changes the priority (i.e. vertical location) where the Apple News meta box appe
 
 Filters the list of publish statuses available in the article list table.
 
-### [`apple_news_notice_message`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_notice_message)
+### [`apple_news_register_component`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_register_component)
 
-Allows you to change any success, info, or error notice that appears in the dashboard.
-
-### [`apple_news_notification_headers`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_notification_headers)
-
-Add headers (such as From:) to notification messages.
-
-### [`apple_news_post_status_cache_expiration`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_post_status_cache_expiration)
-
-Filters the cache lifetime for API responses.
-
-### [`apple_news_publish_capability`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_publish_capability)
-
-Filters the publish capability required to publish posts to Apple News.
+Allows you to modify a specific component class before it's registered.
 
 ### [`apple_news_request_args`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_request_args)
 
@@ -261,3 +301,7 @@ Filters whether the post should be skipped and not pushed to Apple News.
 ### [`apple_news_{$verb}_args`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_{$verb}_args)
 
 Allow filtering of the default arguments for the request.
+
+### [`apple_news_write_json`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_write_json)
+
+Similar to `apple_news_generate_json`, but modifies the JSON before it's written to the workspace.
