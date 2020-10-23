@@ -126,6 +126,10 @@ Filters the cover caption.
 
 Filters the excerpt of an article before it is sent to Apple News.
 
+### [`apple_news_exporter_language`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_exporter_language)
+
+Filters the language of the article.
+
 ### [`apple_news_exporter_post_thumb`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_exporter_post_thumb)
 
 Filters the cover image URL of an article before it is sent to Apple News.
@@ -133,6 +137,10 @@ Filters the cover image URL of an article before it is sent to Apple News.
 ### [`apple_news_exporter_title`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_exporter_title)
 
 Filters the title of an article before it is sent to Apple News.
+
+### [`apple_news_generate_json`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_generate_json)
+
+Filters the final article JSON before being sent to Apple News.
 
 ### [`apple_news_is_post_in_sync`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_is_post_in_sync)
 
