@@ -134,6 +134,10 @@ Filters the cover image URL of an article before it is sent to Apple News.
 
 Filters the title of an article before it is sent to Apple News.
 
+### [`apple_news_is_post_in_sync`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_is_post_in_sync)
+
+Allows for custom logic to determine if a post is in sync or not.
+
 ### [`apple_news_list_capability`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_list_capability)
 
 Modifies the capability required to view the list of Apple News articles.
@@ -157,6 +161,10 @@ Filters the publish capability required to publish posts to Apple News.
 ### [`apple_news_request_args`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_request_args)
 
 Sets the default arguments for requests of any type.
+
+### [`apple_news_skip_push`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_skip_push)
+
+Filters whether the post should be skipped and not pushed to Apple News.
 
 ### [`apple_news_{$verb}_args`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_{$verb}_args)
 
