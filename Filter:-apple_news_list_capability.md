@@ -1,4 +1,4 @@
-## `apply_filters( 'apple_news_list_capability', $capability )`
+## `apply_filters( 'apple_news_list_capability', string $capability )`
 
 Modifies the capability required to view the list of Apple News articles.
 

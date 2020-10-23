@@ -1,4 +1,4 @@
-## `apply_filters( 'apple_news_bulk_export_capability', $capability )`
+## `apply_filters( 'apple_news_bulk_export_capability', string $capability )`
 
 Filters the capability required to be able to access the Bulk Export page.
 

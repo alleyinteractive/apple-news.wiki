@@ -1,4 +1,4 @@
-## `apply_filters( 'apple_news_block_editor_is_active', $active )`
+## `apply_filters( 'apple_news_block_editor_is_active', bool $active )`
 
 Overrides whether Apple News thinks the block editor is active or not.
 

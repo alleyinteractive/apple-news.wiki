@@ -1,4 +1,4 @@
-## `apply_filters( 'apple_news_api_post_meta', $meta, $post_id )`
+## `apply_filters( 'apple_news_api_post_meta', array $meta, int $post_id )`
 
 Filters custom metadata for the article before being sent to Apple.
 

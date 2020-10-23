@@ -1,4 +1,4 @@
-## `apply_filters( 'apple_news_notification_headers', $headers )`
+## `apply_filters( 'apple_news_notification_headers', string|array $headers )`
 
 Add headers (such as From:) to notification messages.
 
