@@ -90,6 +90,10 @@ Allows theme and plugin authors to add additional Apple News list table filters.
 
 Filter hooks are used to modify a variable. The first parameter is always the data to be modified and additional parameters may also be provided that are relevant to that specific filter. If you're hooking a filter your function must return the data, even if unmodified, or it will simply delete the value. Click on the name of a filter hook for more information about that specific hook.
 
+### [`apple_news_advertising_settings`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_advertising_settings)
+
+Filters the advertisement settings.
+
 ### [`apple_news_api_post_meta`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_api_post_meta)
 
 Filters custom metadata for the article before being sent to Apple.
@@ -106,6 +110,14 @@ Allows you to add, edit or delete available bulk actions on the Apple News list 
 
 Filters the capability required to be able to access the Bulk Export page.
 
+### [`apple_news_bundle_source`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_bundle_source)
+
+Allows for modification of bundle URLs before processing.
+
+### [`apple_news_characters_per_line_anchored`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_characters_per_line_anchored)
+
+Allows for filtering of the estimated characters per line.
+
 ### [`apple_news_column_default`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_column_default)
 
 Filters the default value for a column in the article list table.
@@ -113,6 +125,18 @@ Filters the default value for a column in the article list table.
 ### [`apple_news_column_title`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_column_title)
 
 Filters the HTML of the `title` column in the article list table.
+
+### [`apple_news_component_layouts`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_component_layouts)
+
+Modifies available component layouts.
+
+### [`apple_news_component_styles`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_component_styles)
+
+Modifies available component styles.
+
+### [`apple_news_component_text_styles`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_component_text_styles)
+
+Modifies available component text styles.
 
 ### [`apple_news_content_settings`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_content_settings)
 
@@ -206,6 +230,10 @@ Allows for custom logic to determine if a post is in sync or not.
 
 Modifies the JSON editor theme.
 
+### [`apple_news_layout`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_layout)
+
+Modifies the layout settings from the Apple News formatting options.
+
 ### [`apple_news_list_capability`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_list_capability)
 
 Modifies the capability required to view the list of Apple News articles.
@@ -217,6 +245,10 @@ Allows for filtering of the merged settings before returning.
 ### [`apple_news_markdown_hyperlink`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_markdown_hyperlink)
 
 Modifies the URL for a specific hyperlink if for some reason it needed to be reformatted for Apple News, such as to add tracking parameters to track traffic originating from Apple News.
+
+### [`apple_news_metadata`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_metadata)
+
+Modifies the metadata for a post.
 
 ### [`apple_news_notice_message`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_notice_message)
 
@@ -297,6 +329,10 @@ Ability to override the autopublishing of posts on a per-post level.
 ### [`apple_news_skip_push`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_skip_push)
 
 Filters whether the post should be skipped and not pushed to Apple News.
+
+### [`apple_news_text_styles`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_text_styles)
+
+Allows for filtering of global text styles.
 
 ### [`apple_news_{$verb}_args`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_{$verb}_args)
 
