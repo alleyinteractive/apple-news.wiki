@@ -1,4 +1,4 @@
-# `do_action( 'apple_news_before_setting', string $setting_key, mixed $setting_value )`
+## `do_action( 'apple_news_before_setting', string $setting_key, mixed $setting_value )`
 
 Allows custom HTML to be printed before the start of an
 individual setting on the theme edit page.

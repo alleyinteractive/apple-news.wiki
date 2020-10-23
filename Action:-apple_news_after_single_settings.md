@@ -1,4 +1,4 @@
-# `do_action( 'apple_news_after_single_settings' )`
+## `do_action( 'apple_news_after_single_settings' )`
 
 Allows custom HTML to be printed after the publish single article form.
 

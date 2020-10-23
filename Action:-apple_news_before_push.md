@@ -1,4 +1,4 @@
-# `do_action( 'apple_news_before_push', int $post_id )`
+## `do_action( 'apple_news_before_push', int $post_id )`
 
 Actions to be taken before an article is pushed to Apple News.
 

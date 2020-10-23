@@ -1,4 +1,4 @@
-# `do_action( 'apple_news_before_index_table' )`
+## `do_action( 'apple_news_before_index_table' )`
 
 Allows for custom HTML to be printed before the article list table.
 

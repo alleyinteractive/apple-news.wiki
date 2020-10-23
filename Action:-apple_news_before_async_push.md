@@ -1,4 +1,4 @@
-# `do_action( 'apple_news_before_async_push' )`
+## `do_action( 'apple_news_before_async_push' )`
 
 Optional actions to be taken before an async push starts.
 

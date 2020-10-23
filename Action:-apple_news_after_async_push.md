@@ -1,4 +1,4 @@
-# `do_action( 'apple_news_after_async_push' )`
+## `do_action( 'apple_news_after_async_push' )`
 
 Optional actions to be taken after an async push completes.
 

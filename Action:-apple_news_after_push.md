@@ -1,4 +1,4 @@
-# `do_action( 'apple_news_after_push', int $post_id, object $result )`
+## `do_action( 'apple_news_after_push', int $post_id, object $result )`
 
 Actions to be taken after an article was pushed to Apple News.
 

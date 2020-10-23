@@ -1,4 +1,4 @@
-# `do_action( 'apple_news_do_fetch_exporter', int $post_id )`
+## `do_action( 'apple_news_do_fetch_exporter', int $post_id )`
 
 Actions to be fired before the Exporter class is created and returned.
 

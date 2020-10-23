@@ -1,4 +1,4 @@
-# `do_action( 'apple_news_before_delete', string $remote_id, int $post_id )`
+## `do_action( 'apple_news_before_delete', string $remote_id, int $post_id )`
 
 Actions to be taken before an article is deleted via the API.
 

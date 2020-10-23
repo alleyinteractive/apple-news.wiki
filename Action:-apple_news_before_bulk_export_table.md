@@ -1,4 +1,4 @@
-# `do_action( 'apple_news_before_bulk_export_table' )`
+## `do_action( 'apple_news_before_bulk_export_table' )`
 
 Allows for custom HTML to be printed before the bulk export table.
 

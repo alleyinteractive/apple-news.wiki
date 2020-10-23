@@ -1,4 +1,4 @@
-# `do_action( 'apple_news_extra_tablenav' )`
+## `do_action( 'apple_news_extra_tablenav' )`
 
 Allows theme and plugin authors to add additional Apple News list table
 filters.

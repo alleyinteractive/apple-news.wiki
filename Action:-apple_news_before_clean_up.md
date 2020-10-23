@@ -1,4 +1,4 @@
-# `do_action( 'apple_news_before_clean_up' )`
+## `do_action( 'apple_news_before_clean_up' )`
 
 Actions to be taken before postmeta is cleaned up for a post.
 

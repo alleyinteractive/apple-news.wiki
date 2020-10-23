@@ -1,4 +1,4 @@
-# `do_action( 'apple_news_after_delete', string $remote_id, int $post_id )`
+## `do_action( 'apple_news_after_delete', string $remote_id, int $post_id )`
 
 Actions to be taken after an article is deleted via the API.
 

@@ -1,4 +1,4 @@
-# `do_action( 'apple_news_before_setting_group', array $group, bool $hidden )`
+## `do_action( 'apple_news_before_setting_group', array $group, bool $hidden )`
 
 Allows custom HTML to be printed before the start of a setting
 group on the theme edit page.
