@@ -97,3 +97,7 @@ Filters custom metadata for the article before being sent to Apple.
 ### [`apple_news_block_editor_is_active`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_block_editor_is_active)
 
 Overrides whether Apple News thinks the block editor is active or not.
+
+### [`apple_news_bulk_export_capability`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_bulk_export_capability)
+
+Filters the capability required to be able to access the Bulk Export page.
