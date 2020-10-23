@@ -118,6 +118,10 @@ Filters the HTML of the `title` column in the article list table.
 
 Filters the `Exporter_Content_Settings` object for this article.
 
+### [`apple_news_delete_capability`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_delete_capability)
+
+Filters the delete capability required to delete posts from Apple News.
+
 ### [`apple_news_export_list_columns`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_export_list_columns)
 
 Allows you to add, edit or delete the columns on the Apple News list table.
@@ -166,6 +170,10 @@ Filters the title of an article before it is sent to Apple News.
 
 Filters the final article JSON before being sent to Apple News.
 
+### [`apple_news_get_sections_for_post`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_get_sections_for_post)
+
+Filters the sections for a post.
+
 ### [`apple_news_is_post_in_sync`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_is_post_in_sync)
 
 Allows for custom logic to determine if a post is in sync or not.
@@ -173,6 +181,10 @@ Allows for custom logic to determine if a post is in sync or not.
 ### [`apple_news_list_capability`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_list_capability)
 
 Modifies the capability required to view the list of Apple News articles.
+
+### [`apple_news_loaded_settings`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_loaded_settings)
+
+Allows for filtering of the merged settings before returning.
 
 ### [`apple_news_publish_meta_box_context`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_publish_meta_box_context)
 
@@ -186,9 +198,17 @@ Changes the priority (i.e. vertical location) where the Apple News meta box appe
 
 Filters the list of publish statuses available in the article list table.
 
+### [`apple_news_notice_message`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_notice_message)
+
+Allows you to change any success, info, or error notice that appears in the dashboard.
+
 ### [`apple_news_notification_headers`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_notification_headers)
 
 Add headers (such as From:) to notification messages.
+
+### [`apple_news_post_status_cache_expiration`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_post_status_cache_expiration)
+
+Filters the cache lifetime for API responses.
 
 ### [`apple_news_publish_capability`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_publish_capability)
 
@@ -197,6 +217,22 @@ Filters the publish capability required to publish posts to Apple News.
 ### [`apple_news_request_args`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_request_args)
 
 Sets the default arguments for requests of any type.
+
+### [`apple_news_section_taxonomy`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_section_taxonomy)
+
+Allows for modification of the taxonomy used for section mapping.
+
+### [`apple_news_settings_capability`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_settings_capability)
+
+Modifies the capability required to edit Apple News settings. Defaults to `manage_options`.
+
+### [`apple_news_settings_sections`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_settings_sections)
+
+Modifies the available sections on the settings page.
+
+### [`apple_news_should_post_autopublish`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_should_post_autopublish)
+
+Ability to override the autopublishing of posts on a per-post level.
 
 ### [`apple_news_skip_push`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_skip_push)
 
