@@ -101,3 +101,7 @@ Overrides whether Apple News thinks the block editor is active or not.
 ### [`apple_news_bulk_export_capability`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_bulk_export_capability)
 
 Filters the capability required to be able to access the Bulk Export page.
+
+### [`apple_news_list_capability`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_list_capability)
+
+Modifies the capability required to view the list of Apple News articles.
