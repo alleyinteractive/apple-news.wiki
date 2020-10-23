@@ -98,13 +98,37 @@ Filters custom metadata for the article before being sent to Apple.
 
 Overrides whether Apple News thinks the block editor is active or not.
 
+### [`apple_news_bulk_actions`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_bulk_actions)
+
+Allows you to add, edit or delete available bulk actions on the Apple News list table.
+
 ### [`apple_news_bulk_export_capability`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_bulk_export_capability)
 
 Filters the capability required to be able to access the Bulk Export page.
 
+### [`apple_news_column_default`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_column_default)
+
+Filters the default value for a column in the article list table.
+
+### [`apple_news_column_title`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_column_title)
+
+Filters the HTML of the `title` column in the article list table.
+
 ### [`apple_news_content_settings`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_content_settings)
 
 Filters the `Exporter_Content_Settings` object for this article.
+
+### [`apple_news_export_list_columns`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_export_list_columns)
+
+Allows you to add, edit or delete the columns on the Apple News list table.
+
+### [`apple_news_export_table_get_posts_args`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_export_table_get_posts_args)
+
+Allows you to manipulate the `$args` sent to WP_Query to populate the posts on the Apple News list table.
+
+### [`apple_news_export_table_pagination_args`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_export_table_pagination_args)
+
+Allows you to manipulate the arguments for paginating the Apple News list table.
 
 ### [`apple_news_exporter_byline`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_exporter_byline)
 
@@ -157,6 +181,10 @@ Changes the context (i.e. column) where the Apple News meta box appears by defau
 ### [`apple_news_publish_meta_box_priority`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_publish_meta_box_priority)
 
 Changes the priority (i.e. vertical location) where the Apple News meta box appears by default on the post edit screen. Defaults to 'high'.
+
+### [`apple_news_publish_statuses`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_publish_statuses)
+
+Filters the list of publish statuses available in the article list table.
 
 ### [`apple_news_notification_headers`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_notification_headers)
 
