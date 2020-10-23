@@ -98,9 +98,21 @@ Filters the advertisement settings.
 
 Filters custom metadata for the article before being sent to Apple.
 
+### [`apple_news_apply_hanging_punctuation`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_apply_hanging_punctuation)
+
+Allows for modification of a quote with hanging punctuation enabled.
+
 ### [`apple_news_block_editor_is_active`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_block_editor_is_active)
 
 Overrides whether Apple News thinks the block editor is active or not.
+
+### [`apple_news_build_image_src`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_build_image_src)
+
+Allows for an image src value to be filtered before being applied.
+
+### [`apple_news_build_table_html`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_build_table_html)
+
+Allows for table HTML to be filtered before being applied.
 
 ### [`apple_news_bulk_actions`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_bulk_actions)
 
@@ -125,6 +137,14 @@ Filters the default value for a column in the article list table.
 ### [`apple_news_column_title`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_column_title)
 
 Filters the HTML of the `title` column in the article list table.
+
+### [`apple_news_{$component_name}_html_enabled`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_{$component_name}_html_enabled)
+
+Lets themes and plugins override HTML settings for a component.
+
+### [`apple_news_{$component_name}_json`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_{$component_name}_json)
+
+Filters the final JSON for a specific component.
 
 ### [`apple_news_component_layouts`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_component_layouts)
 
