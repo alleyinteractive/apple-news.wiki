@@ -102,6 +102,38 @@ Overrides whether Apple News thinks the block editor is active or not.
 
 Filters the capability required to be able to access the Bulk Export page.
 
+### [`apple_news_content_settings`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_content_settings)
+
+Filters the `Exporter_Content_Settings` object for this article.
+
+### [`apple_news_exporter_byline`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_exporter_byline)
+
+Filters the byline of an article before it is sent to Apple News.
+
+### [`apple_news_exporter_content`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_exporter_content)
+
+Filters the HTML of a post after `the_content` filter is called, but before the HTML is parsed into Apple News Format.
+
+### [`apple_news_exporter_content_pre`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_exporter_content_pre)
+
+Filters the HTML of a post before `the_content` filter is called, and before the HTML is parsed into Apple News Format.
+
+### [`apple_news_exporter_cover_caption`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_exporter_cover_caption)
+
+Filters the cover caption.
+
+### [`apple_news_exporter_excerpt`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_exporter_excerpt)
+
+Filters the excerpt of an article before it is sent to Apple News.
+
+### [`apple_news_exporter_post_thumb`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_exporter_post_thumb)
+
+Filters the cover image URL of an article before it is sent to Apple News.
+
+### [`apple_news_exporter_title`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_exporter_title)
+
+Filters the title of an article before it is sent to Apple News.
+
 ### [`apple_news_list_capability`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_list_capability)
 
 Modifies the capability required to view the list of Apple News articles.
