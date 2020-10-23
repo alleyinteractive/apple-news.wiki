@@ -106,6 +106,14 @@ Filters the capability required to be able to access the Bulk Export page.
 
 Modifies the capability required to view the list of Apple News articles.
 
+### [`apple_news_publish_meta_box_context`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_publish_meta_box_context)
+
+Changes the context (i.e. column) where the Apple News meta box appears by default on the post edit screen. Defaults to 'side'. 
+
+### [`apple_news_publish_meta_box_priority`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_publish_meta_box_priority)
+
+Changes the priority (i.e. vertical location) where the Apple News meta box appears by default on the post edit screen. Defaults to 'high'.
+
 ### [`apple_news_notification_headers`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_notification_headers)
 
 Add headers (such as From:) to notification messages.
