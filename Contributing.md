@@ -52,4 +52,5 @@ When a new version is in the works, there will be an accompanying feature branch
 * If all is well, edit the automatically created release and uncheck the "Prerelease" option.
 * Log in to DeployBot and manually trigger the Publish to WordPress.org step.
 * Once deployment to WordPress.org is complete and successful, load the latest version of the plugin in a local environment from the plugin repository and test to make sure all is working as expected.
+* Copy over the changelog for the new version to the [Changelog page on the wiki](https://github.com/alleyinteractive/apple-news/wiki/Changelog).
 * Celebrate!
