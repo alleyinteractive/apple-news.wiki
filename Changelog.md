@@ -1,3 +1,21 @@
+## 2.2.0
+* Enhancement: Added support for HLS video (.m3u8) in thumbnails.
+* Enhancement: Added support for custom article metadata.
+* Enhancement: Added a slug component (props to @hughiemolloy for the initial work).
+* Enhancement: Added support for HTML in headings.
+* Enhancement: Added support for uploading .papi files to configure channel credentials.
+
+## 2.1.3
+* Enhancement: Added article authors to the `metadata.authors` property so they display in the article listing view on Apple News.
+* Enhancement: Added a new filter for whether to enable Co-Authors Plus support, which defaults to `true` if the `coauthors` function is defined (the same as the previous behavior, but now the setting is filterable).
+* Enhancement: Updated the plugin description to more clearly articulate its purpose and intended users.
+* Bugfix: Fixed a bug with applying automatic section mappings based on taxonomy in a Gutenberg context.
+* Bugfix: Fixed a bug with video metadata parsing related to having a `video` element with a `src` attribute rather than `source` inner elements.
+
+## 2.1.2
+* Bugfix: Fixed an error that would occur if sections could not be fetched from the API, where the function being called to handle the error didn't exist.
+* Bugfix: Removed unnecessary argument to `libxml_clear_errors` which was causing an error in PHP 8.
+
 ## 2.1.1
 * Enhancement: Clarifies source of admin messages coming from the plugin to ensure that they say "Apple News."
 * Enhancement: Adds checks for plugin initialization before making REST responses.
