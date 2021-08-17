@@ -206,6 +206,10 @@ Filters the language of the article.
 
 Filters the cover image URL of an article before it is sent to Apple News.
 
+### [`apple_news_exporter_slug`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_exporter_slug)
+
+Filters the slug of an article before it is sent to Apple News.
+
 ### [`apple_news_exporter_title`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_exporter_title)
 
 Filters the title of an article before it is sent to Apple News.
@@ -304,7 +308,7 @@ Filters the publish capability required to publish posts to Apple News.
 
 ### [`apple_news_publish_meta_box_context`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_publish_meta_box_context)
 
-Changes the context (i.e. column) where the Apple News meta box appears by default on the post edit screen. Defaults to 'side'. 
+Changes the context (i.e. column) where the Apple News meta box appears by default on the post edit screen. Defaults to 'side'.
 
 ### [`apple_news_publish_meta_box_priority`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_publish_meta_box_priority)
 
