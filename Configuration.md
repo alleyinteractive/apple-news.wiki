@@ -21,11 +21,15 @@ To enable content from your WordPress blog to be published to your Apple News ch
 
 ![iCloud API Key](images/icloud-api-key.png)
 
-Please note that once you obtain your secret, it cannot be obtained again unless you replace the API Key—so store it in a safe place, like a password manager. Once you have these settings, copy them into the API Key, Secret, and Channel fields at the top of the Apple News settings page. 
+Please note that once you obtain your secret, it cannot be obtained again unless you replace the API Key—so store it in a safe place, like a password manager. Once you have these settings, you can use them to create a `.papi` file and verify your connection to the Apple News API using the Apple News CLI tool.
+
+Navigate to the [Getting Ready to Publish and Manage Your Articles section of the Apple News API documentation](https://developer.apple.com/documentation/apple_news/apple_news_api/getting_ready_to_publish_and_manage_your_articles) and scroll to the section marked **Get the Apple News API**. Click on the link to download the **Apple News API Client Utility** and follow the instructions in the README to set up the CLI, create your `.papi` file, and verify your connection.
+
+Once you have verified your connection, you can upload your `.papi` file to your WordPress site to grant the plugin access to publish, update, and delete articles on your channel. Navigate to **Apple News > Settings** and click **Choose File** next to **Upload Channel Configuration File**. Find and select your `.papi` file, which should be in your home directory. (On a Mac, you may need to press command + shift + period to view files that begin with a dot.) Select the file and click **Save Changes**.
 
 ![API Settings](images/settings-api-settings.png)
 
-Once entered, and if your channel has been approved, you can begin publishing WordPress posts to Apple News.
+Once configured, if your channel has been approved, you can begin publishing WordPress posts to Apple News.
 
 > If your channel is not yet approved, you can still configure the plugin, but you will need to push articles in preview mode. Apple will look at these sample articles when evaluating your channel for approval.
 
@@ -38,7 +42,7 @@ You will also notice a few more general settings underneath these fields. This d
 
 ## Post Type Options
 
-This allows you to choose the post types that are eligible for publishing to Apple News. If you have multiple custom post types, you may not want them all to publish to Apple News and this gives you granular control. 
+This allows you to choose the post types that are eligible for publishing to Apple News. If you have multiple custom post types, you may not want them all to publish to Apple News and this gives you granular control.
 
 If you are using the classic editor, you can also choose whether or not you want a meta box for handling per post settings and publishing to Apple News on the post edit screen. We recommending setting this to 'yes' as it's the most convenient way to handle publishing to Apple News right where you're already editing. If you are using the block editor, there is an Apple News plugin area in the top right that users can hide and show according to their own preferences.
 
@@ -94,11 +98,11 @@ To assist with troubleshooting, you can enable debugging. This will automaticall
 
 ## Environmentally contextual publication
 
-If you are lucky enough to have test sites which are separate from your production site, you can prevent articles from your test site from publishing to Apple News by making use of the `apple_news_skip_push` filter. While the mechanism of determining if your site is the production site will vary on your particular installation, the basic structure will look something like this: 
+If you are lucky enough to have test sites which are separate from your production site, you can prevent articles from your test site from publishing to Apple News by making use of the `apple_news_skip_push` filter. While the mechanism of determining if your site is the production site will vary on your particular installation, the basic structure will look something like this:
 
 ```
 function my_site_skip_apple_news( $post_id ) {
-	return ! is_this_your_production_site(); 
+	return ! is_this_your_production_site();
 }
 add_filter( 'apple_news_skip_push', 'my_site_skip_apple_news', 10, 1 );
 ```
