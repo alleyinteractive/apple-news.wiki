@@ -2,7 +2,7 @@ There are two ways to install the plugin, automatically or manually.
 
 ## Minimum requirements
 1. WordPress 4.0 or greater
-2. PHP 5.3.6 or greater
+2. PHP 5.6 or greater
 
 ## Automatic Installation
 
