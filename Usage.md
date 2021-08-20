@@ -6,7 +6,7 @@
 
 ## Publishing and managing articles from the Apple News list
 
-Once the [configuration steps](configuration) are completed, you're ready to publish content to Apple News. If you've chosen to automatically publish your blog content to Apple News, all posts will automatically be pushed to your Apple News channel when published.
+Once the [configuration steps](configuration) are completed, you're ready to publish content to Apple News. If you've chosen to automatically publish your content to Apple News, all posts will automatically be pushed to your Apple News channel when published.
 
 The Apple News menu in the dashboard takes you to a list of posts that are eligible for publishing to Apple News. Either click the top menu or the submenu labeled "Articles".
 

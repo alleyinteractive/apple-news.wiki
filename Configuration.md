@@ -17,7 +17,7 @@ Once you've entered or updated settings, please remember to click the Save Chang
 
 ## API Settings
 
-To enable content from your WordPress blog to be published to your Apple News channel, you must obtain and enter your Apple News API credentials from Apple. These can be found in your [iCloud Publisher account](https://www.icloud.com/#newspublisher) under Settings > Connect CMS > Get an API Key.
+To enable content from your WordPress site to be published to your Apple News channel, you must obtain and enter your Apple News API credentials from Apple. These can be found in your [iCloud Publisher account](https://www.icloud.com/#newspublisher) under Settings > Connect CMS > Get an API Key.
 
 ![iCloud API Key](images/icloud-api-key.png)
 
@@ -68,11 +68,7 @@ Alerts allow you to be notified of issues while publishing content. They can be 
 
 **fail**: Generate an alert and halt publishing to Apple News when an issue is encountered.
 
-Alerts can be enabled for two different types of issues:
-
-**Component Alerts**: These are generated when something is detected in your post content that cannot be published to Apple News, such as an unsupported HTML tag or embed. Although the plugin automatically removes these components, it may make your content look broken in Apple News. Therefore, you can use this settings to be alerted or automatically halt publishing.
-
-**JSON Alerts**: If the plugin detects something that appears to be invalid in the final JSON document before pushing your content to Apple News, such as an exposed unicode character, this setting can be used to get a warning or halt publishing.
+Alerts can be enabled for components. These are generated when something is detected in your post content that cannot be published to Apple News, such as an unsupported HTML tag or embed. Although the plugin automatically removes these components, it may make your content look broken in Apple News. Therefore, you can use this setting to be alerted or automatically halt publishing.
 
 As of version 1.2.0, all warnings provide direct links to the support forums for the plugin on [WordPress.org](https://wordpress.org/support/plugin/publish-to-apple-news) and [github](https://github.com/alleyinteractive/apple-news/issues) so you can easily report issues.
 
