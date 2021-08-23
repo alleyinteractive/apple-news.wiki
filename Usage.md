@@ -141,7 +141,7 @@ add_theme_support( 'html5', ['caption'] );
 
 You can specify support for more HTML5 features beyond just captions, which is fine. However, support for captions, at a minimum, is required in order for the plugin to properly convert image captions.
 
-ref: [add_theme_support](https://developer.wordpress.org/reference/functions/add_theme_support/#html5)
+You can read more about [HTML5 support on the add_theme_support page on WordPress.org](https://developer.wordpress.org/reference/functions/add_theme_support/#html5).
 
 ### Controlling Image Placement
 
