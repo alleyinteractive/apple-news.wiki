@@ -131,6 +131,18 @@ Once the post is published, the button will be replaced with information about t
 
 In general, little effort should be required to prepare your content itself for publishing to Apple News once you've configured this plugin to your desired settings. Even so, these simple tips will help your content look its best:
 
+### Image Captions
+
+The Publish to Apple News plugin relies on HTML5 markup for image captions in order to associate a caption with an image. If HTML5 support for image captions is not enabled in your theme, WordPress will print the caption as a plain paragraph, and there is no way for the plugin to distinguish the caption from any other paragraph text. The following code is required in your theme in order to use image captions with the plugin:
+
+```php
+add_theme_support( 'html5', ['caption'] );
+```
+
+You can specify support for more HTML5 features beyond just captions, which is fine. However, support for captions, at a minimum, is required in order for the plugin to properly convert image captions.
+
+ref: [add_theme_support](https://developer.wordpress.org/reference/functions/add_theme_support/#html5)
+
 ### Controlling Image Placement
 
 By default, images inserted in your content will be placed inline, and will follow WordPress placement rules. You may find your images will be presented better within Apple News if you take the time to set the appearance of each image. To do this, in the WordPress text editor, click on an image, which will display a contextual alignment menu. This will provide you with a series of simple granular controls, allowing you to determine more precisely where each image will be displayed when your post appears in Apple News.
