@@ -225,6 +225,10 @@ If a post is stuck pending publishing to Apple News and no error notice was rece
 
 See [resetting a stuck post](#resetting-a-stuck-post).
 
+### Auto-Sync and WP-CLI/WordPress Cron
+
+If you have the auto-sync options enabled (auto-publish when published in WordPress, auto-update when updated in WordPress, auto-delete when deleted in WordPress) note that the automatic synchronization will not work if the updates are made via WP-CLI or via a custom WordPress cron event. This is for two reasons: first, it is not only possible, but very easy, to update a significant number of posts at once using WP-CLI commands, which could result in a massive number of API requests being sent to Apple. Second, publishing to Apple News is restricted by user role, and commands run via WP-CLI or a custom cron event do not run in the context of a particular user, so this check cannot run. If you make changes via a WP-CLI command or custom cron task and want to send that data to Apple, you will need to manually publish or update those posts either via the post edit screen or via the bulk publishing interface on the Apple News post list.
+
 ## Getting Help
 
 If the above fails and you need to ask the developers for help, there are some steps you can take to provide us with all of the information we will need in order to diagnose and reproduce your issue:
