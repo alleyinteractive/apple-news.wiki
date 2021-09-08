@@ -23,7 +23,45 @@ To enable content from your WordPress site to be published to your Apple News ch
 
 Please note that once you obtain your secret, it cannot be obtained again unless you replace the API Key—so store it in a safe place, like a password manager. Once you have these settings, you can use them to create a `.papi` file and verify your connection to the Apple News API using the Apple News CLI tool.
 
-Navigate to the [Getting Ready to Publish and Manage Your Articles section of the Apple News API documentation](https://developer.apple.com/documentation/apple_news/apple_news_api/getting_ready_to_publish_and_manage_your_articles) and scroll to the section marked **Get the Apple News API**. Click on the link to download the **Apple News API Client Utility** and follow the instructions in the README to set up the CLI, create your `.papi` file, and verify your connection.
+Navigate to the [Getting Ready to Publish and Manage Your Articles section of the Apple News API documentation](https://developer.apple.com/documentation/apple_news/apple_news_api/getting_ready_to_publish_and_manage_your_articles) and scroll to the section marked **Get the Apple News API**. Click on the link to download the **Apple News API Client Utility** and follow the instructions in the README to set up the CLI and create your `.papi` file. The `.papi` file's format is explained in the README, but here it is again for reference:
+
+```
+# Your Channel Name Here
+endpoint: https://news-api.apple.com
+channel_id: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+key: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+secret: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+```
+
+Next, you need to verify your connection to the Apple News API using the CLI and the `.papi` file you just created. To do this, run the following command in a terminal:
+
+```bash
+papi-client channel get
+```
+
+If the Apple News API CLI was correctly installed, and your `.papi` file was created correctly, you will see a message like this:
+
+```
+===SUCCESS===
+
+{
+  "data": {
+    "createdAt": "2016-01-01T00:00:00Z",
+    "modifiedAt": "2021-09-08T11:12:00Z",
+    "id": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
+    "type": "channel",
+    "shareUrl": "https://apple.news/xxxxxxxxxxxxxxxxxxxxxxx",
+    "links": {
+      "defaultSection": "https://news-api.apple.com/sections/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
+      "self": "https://news-api.apple.com/channels/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+    },
+    "name": "Your Channel Name Here",
+    "website": "https://example.com"
+  }
+}
+```
+
+If you do not get a success message, you will need to ensure that the Apple News API CLI is installed correctly and that your `.papi` file is configured properly. If you cannot connect via the Apple News API CLI, you cannot connect via the Publish to Apple News plugin, so it is important to get this step working before proceeding to configuring the plugin. If you have any difficulty with making a connection via the CLI, you will need to follow up with Apple support.
 
 Once you have verified your connection, you can upload your `.papi` file to your WordPress site to grant the plugin access to publish, update, and delete articles on your channel. Navigate to **Apple News > Settings** and click **Choose File** next to **Upload Channel Configuration File**. Find and select your `.papi` file, which should be in your home directory. (On a Mac, you may need to press command + shift + period to view files that begin with a dot.) Select the file and click **Save Changes**.
 
