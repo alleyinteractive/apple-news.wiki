@@ -354,6 +354,10 @@ Ability to override the autopublishing of posts on a per-post level.
 
 Filters whether the post should be skipped and not pushed to Apple News.
 
+### [`apple_news_skip_push_term_ids`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_skip_push_term_ids)
+
+Filters whether the post should be skipped and not pushed to Apple News based on taxonomy term IDs that are associated with the post.
+
 ### [`apple_news_text_styles`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_text_styles)
 
 Allows for filtering of global text styles.
