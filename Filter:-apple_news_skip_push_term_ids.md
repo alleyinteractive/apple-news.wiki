@@ -1,4 +1,4 @@
-## `apply_filters( 'apple_news_skip_push_term_ids', bool $skip_term_ids, int $post_id )`
+## `apply_filters( 'apple_news_skip_push_term_ids', int[] $skip_term_ids, int $post_id )`
 
 Filters whether the post should be skipped and not pushed to Apple News based on taxonomy term IDs that are associated with the post.
 
@@ -6,11 +6,11 @@ Filters whether the post should be skipped and not pushed to Apple News based on
 
 **`$skip_term_ids`**
 
-*(bool)* Whether the post should be skipped. Defaults to `false`.
+*(int[])* The list of term IDs that should trigger a skipped push. Defaults to the term IDs set in plugin options.
 
 **`$post_id`**
 
-*(int)* The ID of the post.
+*(int)* The ID of the post being exported.
 
 ## More Information
 
