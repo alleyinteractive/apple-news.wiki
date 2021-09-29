@@ -102,6 +102,10 @@ Filters custom metadata for the article before being sent to Apple.
 
 Allows for modification of a quote with hanging punctuation enabled.
 
+### [`apple_news_author_byline_link`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_author_byline_link)
+
+Allows for modification of the byline link used by WordPress authors and CoAuthors Plus.
+
 ### [`apple_news_block_editor_is_active`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_block_editor_is_active)
 
 Overrides whether Apple News thinks the block editor is active or not.
