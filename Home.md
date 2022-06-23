@@ -2,11 +2,9 @@
 
 Need help? Start here:
 
-[Troubleshooting](https://github.com/alleyinteractive/apple-news/wiki/Usage#troubleshooting)
-
-[Diagnosing Errors](https://github.com/alleyinteractive/apple-news/wiki/Usage#diagnosing-errors)
-
-[Getting Help](https://github.com/alleyinteractive/apple-news/wiki/Usage#troubleshooting)
+- [Troubleshooting](https://github.com/alleyinteractive/apple-news/wiki/Usage#troubleshooting)
+- [Diagnosing Errors](https://github.com/alleyinteractive/apple-news/wiki/Usage#diagnosing-errors)
+- [Getting Help](https://github.com/alleyinteractive/apple-news/wiki/Usage#troubleshooting)
 
 ## Table of Contents
 
