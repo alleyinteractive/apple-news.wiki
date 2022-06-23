@@ -1,6 +1,12 @@
 # Publish to Apple News Plugin Wiki
 
-Welcome to the Publish to Apple News Plugin wiki. Looking for one of the following?
+Need help? Start here:
+
+[Troubleshooting](https://github.com/alleyinteractive/apple-news/wiki/Usage#troubleshooting)
+[Diagnosing Errors](https://github.com/alleyinteractive/apple-news/wiki/Usage#diagnosing-errors)
+[Getting Help](https://github.com/alleyinteractive/apple-news/wiki/Usage#troubleshooting)
+
+## Table of Contents
 
 1. [Installation](installation)
     1. [Minimum Requirements](installation#minimum-requirements)
@@ -18,6 +24,8 @@ Welcome to the Publish to Apple News Plugin wiki. Looking for one of the followi
     1. [Publishing from the post edit screen](usage#publishing-from-the-post-edit-screen)
     1. [Tips](usage#tips)
     1. [Troubleshooting](usage#troubleshooting)
+    1. [Diagnosing Errors](usage#diagnosing-errors)
+    1. [Getting Help](usage#getting-help)
 1. [Themes](themes)
     1. [Creating Themes](themes#creating-themes)
     1. [Editing Themes](themes#editing-themes)
