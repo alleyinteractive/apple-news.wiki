@@ -7,7 +7,12 @@
 
 ## Getting Started
 
-Once the Publish to Apple News plugin has been installed and activated, the next step is configuration. To begin, choose  Apple News > Settings from the WordPress Admin panel.
+Before you can use this plugin, you need to create an Apple News channel and complete an application for Apple to review. More information on this process is available from Apple at the following links:
+
+- [Getting Started as an Apple News Publisher](https://developer.apple.com/documentation/apple_news/getting_started_as_an_apple_news_publisher)
+- [Apply to Publish to Apple News](https://support.apple.com/guide/news-publisher/apply-to-publish-to-apple-news-apde42330c66/1.0/icloud/1.0)
+
+Once you have started the application process with Apple, you will need to install and activate the Publish to Apple News plugin. To configure plugin settings, choose  Apple News > Settings from the WordPress Admin panel.
 
 ![Apple News Settings Menu](images/apple-news-menu-settings.png)
 
