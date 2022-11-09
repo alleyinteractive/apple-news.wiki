@@ -354,6 +354,14 @@ Modifies the available sections on the settings page.
 
 Ability to override the autopublishing of posts on a per-post level.
 
+### [`apple_news_should_post_delete_on_trash`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_should_post_delete_on_trash)
+
+Determines whether to delete an article via the Apple News API if it is moved from publish status to the trash in WordPress.
+
+### [`apple_news_should_post_delete_on_unpublish`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_should_post_delete_on_unpublish)
+
+Determines whether to delete an article via the Apple News API if it is unpublished in WordPress (defined as moving a post from the `publish` status to any other status, including `trash`).
+
 ### [`apple_news_skip_push`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_skip_push)
 
 Filters whether the post should be skipped and not pushed to Apple News.
