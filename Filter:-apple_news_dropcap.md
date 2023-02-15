@@ -7,17 +7,18 @@ Allows the active theme to be filtered during export on a per-post basis.
 **`$use_dropcap`**
 
 *(bool)* Whether to apply a dropcap to this paragraph or not.
+
 **`$html`**
 
-*(int)* The ID of the post being exported.
+*(string)* The post content to filter.
 
 **`$theme`**
 
-*(string)* The ID of the post being exported.
+*(\Apple_Exporter\Theme)* The theme whose dropcap options are used.
 
 **`$post_id`**
 
-*(int)* The ID of the post being exported.
+*(int)* The id of the post whose content we're parsing.
 
 ## Source
 
