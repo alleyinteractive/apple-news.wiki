@@ -1,4 +1,4 @@
-## `apply_filters( 'apple_news_active_theme', array $active_theme )`
+## `apply_filters( 'apple_news_active_theme', string $theme_name, int $post_id )`
 
 Allows the active theme to be filtered during export on a per-post basis.
 
@@ -6,7 +6,11 @@ Allows the active theme to be filtered during export on a per-post basis.
 
 **`$active_theme`**
 
-*(array)* The active theme to be modified.
+*(string)* The name of the theme to use.
+
+**`$post_id`**
+
+*(int)* The ID of the post being exported.
 
 ## Source
 
