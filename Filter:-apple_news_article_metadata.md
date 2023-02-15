@@ -1,4 +1,4 @@
-## `apply_filters( 'apple_news_article_metadata', array $metadata, int $post_id )`
+## `apply_filters( 'apple_news_article_metadata', string $metadata, int $post_id )`
 
 Allows article metadata to be filtered.
 
