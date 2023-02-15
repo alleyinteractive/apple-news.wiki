@@ -1,4 +1,4 @@
-## `apply_filters( 'apple_news_dropcap', $use_dropcap, $html, $theme, $post_id )`
+## `apply_filters( 'apple_news_dropcap', bool $use_dropcap, string $html, \Apple_Exporter\Theme $theme, int $post_id )`
 
 Allows for filtering of the dropcap content before return.
 
