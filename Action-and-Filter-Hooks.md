@@ -90,6 +90,10 @@ Allows theme and plugin authors to add additional Apple News list table filters.
 
 Filter hooks are used to modify a variable. The first parameter is always the data to be modified and additional parameters may also be provided that are relevant to that specific filter. If you're hooking a filter your function must return the data, even if unmodified, or it will simply delete the value. Click on the name of a filter hook for more information about that specific hook.
 
+### [`apple_news_active_theme`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_active_theme)
+
+Filters the active theme.
+
 ### [`apple_news_advertising_settings`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_advertising_settings)
 
 Filters the advertisement settings.
