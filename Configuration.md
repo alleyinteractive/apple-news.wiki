@@ -70,7 +70,7 @@ If you do not get a success message, you will need to ensure that the Apple News
 
 Once you have verified your connection, you can upload your `.papi` file to your WordPress site to grant the plugin access to publish, update, and delete articles on your channel. Navigate to **Apple News > Settings** and click **Choose File** next to **Upload Channel Configuration File**. Find and select your `.papi` file, which should be in your home directory. (On a Mac, you may need to press command + shift + period to view files that begin with a dot.) Select the file and click **Save Changes**.
 
-![API Settings](images/settings-api-settings.png)
+![API Settings](https://user-images.githubusercontent.com/57693937/219062897-071f2101-f49c-47c4-91f6-f77a0d6228b2.png)
 
 Once configured, if your channel has been approved, you can begin publishing WordPress posts to Apple News.
 
@@ -81,6 +81,8 @@ You will also notice a few more general settings underneath these fields. This d
 1. **Automatically publish to Apple News when published in WordPress**: Set this to 'yes' to automatically publish every post to your Apple News channel when it's published in WordPress.
 1. **Automatically update in Apple News when updated in WordPress**: Set this to 'yes' to automatically update every published post in Apple News when it's updated in WordPress.
 1. **Automatically delete from Apple News when deleted in WordPress**: Set this to 'yes' to automatically delete posts from Apple News when they're deleted in WordPress.
+1. **Automatically delete from Apple News when unpublished in WordPress**: Set this to 'yes' to automatically delete posts from Apple News when they're unpublished in WordPress.
+1. **Automatically delete from Apple News when moved to the trash in WordPress**: Set this to 'yes' to automatically delete posts from Apple News when they're moved to the trash in WordPress.
 1. **Asynchronously publish to Apple News**: Publish to Apple News using a single scheduled event rather than on publish. This is generally only necessary if you're forced to use bundled images and you're having issues with timeouts on publish. We generally recommend leaving this set to 'no' and [using remote images](#image-settings).
 
 ## Post Type Options
