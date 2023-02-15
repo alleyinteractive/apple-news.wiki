@@ -110,6 +110,14 @@ Allows for modification of a quote with hanging punctuation enabled.
 
 Allows for modification of the byline link used by WordPress authors and CoAuthors Plus.
 
+### [`apple_news_automation_rules`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_automation_rules)
+
+Allows the automation rules to be filtered and set via code.
+
+### [`apple_news_article_metadata`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_article_metadata)
+
+Filters the article metadata.
+
 ### [`apple_news_block_editor_is_active`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_block_editor_is_active)
 
 Overrides whether Apple News thinks the block editor is active or not.
@@ -173,6 +181,10 @@ Filters the `Exporter_Content_Settings` object for this article.
 ### [`apple_news_delete_capability`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_delete_capability)
 
 Filters the delete capability required to delete posts from Apple News.
+
+### [`apple_news_dropcap`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_dropcap)
+
+Filters the dropcap content.
 
 ### [`apple_news_export_list_columns`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_export_list_columns)
 
