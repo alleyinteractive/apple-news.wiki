@@ -1,6 +1,6 @@
 ## `apply_filters( 'apple_news_active_theme', array $active_theme )`
 
-Filters the active theme.
+Allows the active theme to be filtered during export on a per-post basis.
 
 ## Parameters
 
@@ -10,4 +10,4 @@ Filters the active theme.
 
 ## Source
 
-[`includes/apple-exporter/builders/class-advertising-settings.php`](/alleyinteractive/apple-news/blob/develop/includes/apple-exporter/builders/class-advertising-settings.php)
+[`admin/apple-actions/index/class-export.php`](/alleyinteractive/apple-news/blob/develop/admin/apple-actions/index/class-export.php)
