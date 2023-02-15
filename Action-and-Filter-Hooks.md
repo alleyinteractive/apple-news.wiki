@@ -92,7 +92,7 @@ Filter hooks are used to modify a variable. The first parameter is always the da
 
 ### [`apple_news_active_theme`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_active_theme)
 
-Filters the active theme.
+Allows the active theme to be filtered during export on a per-post basis.
 
 ### [`apple_news_advertising_settings`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_advertising_settings)
 
