@@ -4,7 +4,7 @@
 * [Configuration](Configuration)
 * [Usage](Usage)
 * [Themes](Themes)
-* [Sections](Sections)
+* [Automation](Automation)
 
 **Advanced**
 
