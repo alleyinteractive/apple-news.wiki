@@ -1,3 +1,16 @@
+## 2.4.1
+* Fix phpunit bootstrapping issues by @attackant in https://github.com/alleyinteractive/apple-news/pull/1023
+* Add workflow to deploy plugin to WordPress.org by @attackant in https://github.com/alleyinteractive/apple-news/pull/1025
+* Date data should be in UTC before passing to strtotime() by @BrookeDot in https://github.com/alleyinteractive/apple-news/pull/1007
+* Fix: Get Unit tests passing for 2.4.1 by @srtfisher in https://github.com/alleyinteractive/apple-news/pull/1029
+* Fixes update_post_metadata Filter Can Crash on PHP 8 #1034 by @attackant in https://github.com/alleyinteractive/apple-news/pull/1037
+* Release: v2.4.1 by @attackant in https://github.com/alleyinteractive/apple-news/pull/1019
+* Update author URI in apple-news.php by @attackant in https://github.com/alleyinteractive/apple-news/pull/1038
+* @attackant made their first contribution in https://github.com/alleyinteractive/apple-news/pull/1023
+* @BrookeDot made their first contribution in https://github.com/alleyinteractive/apple-news/pull/1007
+* Thanks to @lamedapost for finding a bug and testing a fix
+* Full Changelog: https://github.com/alleyinteractive/apple-news/compare/v2.4.0...v2.4.1
+
 ## 2.2.2
 * Bugfix: Moved custom metadata fields to the request level rather than the article level to align them with existing metadata properties like isPaid and isHidden.
 * Bugfix: Removed JSON alerts setting, as it no longer does anything.
