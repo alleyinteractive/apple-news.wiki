@@ -82,7 +82,13 @@ Please note that if you are using asynchronous publishing, you may not see the m
 
 ### Downloading posts
 
-You can download the [Apple News format JSON file](https://developer.apple.com/documentation/apple_news/apple_news_format/json_concepts_and_article_structure) for any post, whether published or not, by clicking on the Download link pictured above. This will create a file with a name like `article-1234.json` where 1234 is the actual post ID. Please note that if you're using these files with the [News Preview tool](#using-the-news-preview-tool), you have to rename them to `article.json`. The post ID is included by default in case you want to export multiple files so they won't overwrite each other.
+
+You can download the [Apple News format JSON file](https://developer.apple.com/documentation/apple_news/apple_news_format/json_concepts_and_article_structure) for any post, whether published or not, by clicking on the Download link pictured above. This will create a file with a name like article-1234.json where 1234 is the actual post ID.
+
+If you're using these files with the [News Preview tool](https://github.com/alleyinteractive/apple-news/wiki/Usage#using-the-news-preview-tool):
+
+1. Rename the file to `article.json`. The post ID is included by default in case you want to export multiple files so they won't overwrite each other, but News Preview requires all ANF files to be named exactly `article.json`
+2. Save the file its own empty directory. News Preview will attempt to recursively register file observers and directory observers for every file and directory that is in the same directory as your `article.json` file. If you save your `article.json` to a well-populated directory like `~` or a directory with interesting permissions like `/tmp`, News Preview will fail to register all the observers, and then will refuse to load the article.
 
 Unfortunately, if you're [using bundled images](Configuration#image-settings), they don't export with the JSON file. This is in order to maintain compatibility with the widest range of web hosts since some won't allow us to dynamically produce a ZIP file containing all the post content. We recommend that you use Remote Images whenever possible, but it may be necessary to use bundled images when testing on a local webserver during the development process. To ensure that the article can open in the News Preview tool, simply put a copy of any referenced images in the same directory as the `article.json` file prior to opening it in News Preview.
 
