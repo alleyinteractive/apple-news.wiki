@@ -38,3 +38,9 @@ changes.
 > "Exclusive" to any post with a tag of "Exclusive." If you had a post with both the category "News" and the tag
 > "Exclusive," the slug for that post would be "Exclusive," because the tag rule is lower down on the list, and affects
 > the same field, so it overrides the previous match.
+
+## QA Notes on Automation
+
+Apple only updates articles when you push an updated version of the article to Apple News. Making changes to automation rules, themes, customizations, etc. will not be retroactive. To apply changes to older articles, you need to send updated versions of those articles to Apple.
+
+Some information like section is not included in the downloaded JSON but is part of the larger API request sent to Apple on publish/update. To check mappings for information like section, examine what is sent in the API request metadata, not just the article contents.
