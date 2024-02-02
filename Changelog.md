@@ -1,3 +1,6 @@
+## See the Tag Archive for recent changes:
+- [Changelog](https://github.com/alleyinteractive/apple-news/tags)
+
 ## 2.4.1
 * Fix phpunit bootstrapping issues by @attackant in https://github.com/alleyinteractive/apple-news/pull/1023
 * Add workflow to deploy plugin to WordPress.org by @attackant in https://github.com/alleyinteractive/apple-news/pull/1025
