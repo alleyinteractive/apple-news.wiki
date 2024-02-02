@@ -1,4 +1,4 @@
-## See the Tag Archive for recent changes:
+# See the Tag Archive for recent changes:
 - [Changelog](https://github.com/alleyinteractive/apple-news/tags)
 
 ## 2.4.1
