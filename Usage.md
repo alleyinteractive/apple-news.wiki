@@ -245,8 +245,8 @@ If there is an error when publishing, the Apple News API will tell you the error
 
 The API request can be output to the browser without sending it to Apple News to help debugging from the `/wp-admin/admin.php?page=apple_news_index` screen by pressing the "Debug" link. This will show the Article request object, and any Bundles, and Meta. 
 
-![Debug link](images/news-preview-tool.png)
-![Debug output](images/news-preview-tool.png)
+![Debug link](images/debug2.png)
+![Debug output](images/debug.png)
 
 ## Getting Help
 
