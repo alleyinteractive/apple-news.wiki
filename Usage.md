@@ -3,7 +3,7 @@
 1. [Tips](#tips)
 1. [Troubleshooting](#troubleshooting)
 1. [Diagnosing Errors](#diagnosing-errors)
-1. [Debugging API Requests](#debug)
+1. [Debugging API Requests](#debug-api-requests)
 1. [Getting Help](#getting-help)
 
 ## Publishing and managing articles from the Apple News list
