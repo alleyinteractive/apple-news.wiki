@@ -3,6 +3,7 @@
 1. [Tips](#tips)
 1. [Troubleshooting](#troubleshooting)
 1. [Diagnosing Errors](#diagnosing-errors)
+1. [Debugging API Requests](#debug)
 1. [Getting Help](#getting-help)
 
 ## Publishing and managing articles from the Apple News list
@@ -239,6 +240,13 @@ If you have the auto-sync options enabled (auto-publish when published in WordPr
 ## Diagnosing Errors
 
 If there is an error when publishing, the Apple News API will tell you the error message, and typically the location of the error in the article content. You can download the article content by going to Apple News > Articles in WordPress and clicking Download on the article that is having the issue. You will likely want to run the JSON for the article through a formatter (e.g., https://jsonformatter.org/) to make it easier to read. For example, if the API is telling you that the URL to your image is bad, and it gives a component path of `components[0].components[1]`, you will need to look in the JSON under the `components` key, then the first item (arrays are zero-indexed, so 0 is the first item), then the `components` key within that item, and the second item in that array (index 1 is the second item). That will let you see exactly what part of the generated JSON Apple's API is having trouble with and should point you in the direction of what you need to fix or what might be being interpreted incorrectly by the plugin.
+
+## Debug API Requests
+
+The API request can be output to the browser without sending it to Apple News to help debugging from the `/wp-admin/admin.php?page=apple_news_index` screen by pressing the "Debug" link. This will show the Article request object, and any Bundles, and Meta. 
+
+![Debug link](images/news-preview-tool.png)
+![Debug output](images/news-preview-tool.png)
 
 ## Getting Help
 
