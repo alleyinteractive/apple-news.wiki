@@ -127,9 +127,15 @@ If your images are not publicly accessible, such as in a local development envir
 
 **Use Full-Bleed Images?** This setting overrides the normal display settings for images so that they span edge-to-edge without a gutter. This setting works best with landscape-oriented images.
 
-### Formatting Settings
+### Format Settings
 
 **Enable HTML Support?** When this setting is enabled, body, heading, and quote fields will use Apple News HTML format instead of Markdown, which allows for certain inline formatting options to be applied, such as &lt;code&gt; and &lt;pre&gt; tags. This setting is on by default and is strongly recommended for all users.
+
+### Recipe Component
+
+**Recipe Content CSS Class**: Enter a CSS class name where recipes can be found within post content, and these will be converted to dedicated Apple News Recipe components. Each recipe matched by the CSS class must contain the name of the recipe (like "Mom's Apple Pie"). Each recipe must also have publicly accessible representation in JSON-LD format using Schema.org using the "Recipe" type. The post content and the markup found at the post's permalink will be automatically checked for this structured data. Use the `apple_news_recipe_schema_permalink` filter to have the markup at a different URL be checked. The content of the Recipe component sent to Apple News, such as the recipe description, cooking time, and instructions, will be populated using this JSON-LD data. Recipe components can be styled [using the plugin theme editor](https://github.com/alleyinteractive/apple-news/wiki/themes#recipe). [The JSON customizer](https://github.com/alleyinteractive/apple-news/wiki/customizing-json) can be used for full control of the exact of JSON generated for each recipe.
+
+**Build Recipe Component From Structured Data**: Set this option to "no" if your site already converts recipes from post content into Apple News components, and you don't want to switch to having Recipe components built directly from the JSON-LD data. When set to "no," recipes will still be matched using the CSS class name, but the HTML will be processed into Apple News components normally. The resulting components will be nested in a Recipe component, allowing Apple News to still recognize the recipes programmatically.
 
 ## Developer Tools
 
