@@ -129,6 +129,60 @@ There are three types of tokens:
     * `pullquote_size`
     * `pullquote_tracking`
     * `pullquote_transform`
+    * `recipe_background_color`
+    * `recipe_background_color_dark`
+    * `recipe_body_background_color`
+    * `recipe_body_background_color_dark`
+    * `recipe_body_color`
+    * `recipe_body_color_dark`
+    * `recipe_body_font`
+    * `recipe_body_line_height`
+    * `recipe_body_link_color`
+    * `recipe_body_link_color_dark`
+    * `recipe_body_size`
+    * `recipe_body_tracking`
+    * `recipe_caption_color`
+    * `recipe_caption_color_dark`
+    * `recipe_caption_font`
+    * `recipe_caption_line_height`
+    * `recipe_caption_link_color`
+    * `recipe_caption_link_color_dark`
+    * `recipe_caption_size`
+    * `recipe_caption_tracking`
+    * `recipe_details_background_color`
+    * `recipe_details_background_color_dark`
+    * `recipe_details_color`
+    * `recipe_details_color_dark`
+    * `recipe_details_font`
+    * `recipe_details_line_height`
+    * `recipe_details_link_color`
+    * `recipe_details_link_color_dark`
+    * `recipe_details_size`
+    * `recipe_details_tracking`
+    * `recipe_header2_color`
+    * `recipe_header2_color_dark`
+    * `recipe_header2_font`
+    * `recipe_header2_line_height`
+    * `recipe_header2_size`
+    * `recipe_header2_tracking`
+    * `recipe_header3_color`
+    * `recipe_header3_color_dark`
+    * `recipe_header3_font`
+    * `recipe_header3_line_height`
+    * `recipe_header3_size`
+    * `recipe_header3_tracking`
+    * `recipe_header4_color`
+    * `recipe_header4_color_dark`
+    * `recipe_header4_font`
+    * `recipe_header4_line_height`
+    * `recipe_header4_size`
+    * `recipe_header4_tracking`
+    * `recipe_title_color`
+    * `recipe_title_color_dark`
+    * `recipe_title_font`
+    * `recipe_title_line_height`
+    * `recipe_title_size`
+    * `recipe_title_tracking`
     * `table_body_background_color`
     * `table_body_background_color_dark`
     * `table_body_color`
@@ -362,6 +416,53 @@ The default blockquote layout.
 
 ### Pull quote Style
 The default blockquote style.
+
+## Recipe
+
+### JSON
+The main component JSON for Recipe components generated from JSON-LD data.
+
+### Recipe Body Layout
+Layout for recipe body text.
+
+### Recipe Body Text Style
+Style for recipe body text.
+
+### Recipe Header 2 Layout
+Layout for subheadings in recipes.
+
+### Recipe Header 2 Text Style
+Style for subheadings in recipes.
+
+### Recipe Header 3 Layout
+Layout for subheadings in recipes.
+
+### Recipe Header 3 Text Style
+Style for subheadings in recipes.
+
+### Recipe Header 4 Layout
+Layout for subheadings in recipes.
+
+### Recipe Header 4 Text Style
+Style for subheadings in recipes.
+
+### Recipe Details Layout
+Layout for recipe details like prep time.
+
+### Recipe Details Text Style
+Layout for recipe details like prep time.
+
+### JSON for a Section of Recipe Instructions
+Component JSON for a single section of instructions in a multi-section set of instructions.
+
+### JSON for a Step Within a Section of Recipe Instructions
+Component JSON for a single step in a multi-section set of instructions.
+
+### JSON for a Standalone Step in Recipe Instructions
+Component JSON for a single step in a flat list of instructions.
+
+### JSON for a Wrapper Only
+Component JSON used when "Build Recipe Component From Structured Data" is set to "no."
 
 ## Table
 
