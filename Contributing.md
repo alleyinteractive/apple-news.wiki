@@ -44,13 +44,6 @@ When a new version is in the works, there will be an accompanying feature branch
 
 * Ensure that the feature branch (e.g., feature/v2.1.1) contains all features ready for release.
 * Issue a final PR to the feature branch that bumps the version number in `readme.txt` (stable tag), `apple-news.php` (in the comment at the top of the file) and `includes/class-apple-news.php` (`public static $version`), adds a changelog entry for the release to `readme.txt`, and bumps the "tested up to" value in `readme.txt` to the latest version of WordPress.
-* Merge the feature branch to the head branch.
-* Create a new release for the version. The release should [use version 2.1.0 as a model](https://github.com/alleyinteractive/apple-news/releases/tag/v2.1.0). The release should be titled `vX.Y.Z`, following semantic versioning (e.g., `v2.1.1`). Include the changelog in the release comments. Create a new tag for the release and ensure the tag is also named `vX.Y.Z` (e.g., `v2.1.1`). The tag should point at the head branch, which contains all of the changes that were just merged from the feature branch.
-* By creating the release and the tag, a GitHub Actions workflow is automatically triggered that runs the build via DeployBot. 
-* The DeployBot build step will push the built version as a tag, which will automatically trigger the next GitHub action, which creates the release based on the tag.
-* Check out the tagged, built release version locally and test to ensure that the plugin works as expected.
-* If all is well, edit the automatically created release and uncheck the "Prerelease" option.
-* Log in to DeployBot and manually trigger the Publish to WordPress.org step.
-* Once deployment to WordPress.org is complete and successful, load the latest version of the plugin in a local environment from the plugin repository and test to make sure all is working as expected.
-* Copy over the changelog for the new version to the [Changelog page on the wiki](https://github.com/alleyinteractive/apple-news/wiki/Changelog).
+* Do a prerelease test by running `composer test-release` on your feature branch. It will create a version on the desktop based on the contents of the current working directory which will let you ensure that it has the right files and all functionality is working correctly. 
+* After testing the release, merge the feature branch into develop, and a release will happen automatically, including a release to WordPress.org
 * Celebrate!
