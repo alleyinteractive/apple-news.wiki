@@ -338,6 +338,10 @@ Changes the priority (i.e. vertical location) where the Apple News meta box appe
 
 Filters the list of publish statuses available in the article list table.
 
+### [`apple_news_recipe_schema_permalink`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_recipe_schema_permalink)
+
+Filters the URL for an article that will be fetched and searched for JSON-LD Recipe items.
+
 ### [`apple_news_register_component`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_register_component)
 
 Allows you to modify a specific component class before it's registered.
