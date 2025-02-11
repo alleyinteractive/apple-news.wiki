@@ -211,6 +211,51 @@ Blockquote also have a left border and background to make them stand out from th
 
 [More about `Mosaic` in the Apple News Format Reference](https://developer.apple.com/documentation/apple_news/mosaic).
 
+### Recipe
+
+- **Recipe background color**
+- **Recipe body background color**
+- **Recipe body font color**
+- **Recipe body font face**
+- **Recipe body font hyperlink color**
+- **Recipe body font size**
+- **Recipe body line height**
+- **Recipe body tracking**
+- **Recipe caption background color**
+- **Recipe caption font color**
+- **Recipe caption font face**
+- **Recipe caption font hyperlink color**
+- **Recipe caption font size**
+- **Recipe caption line height**
+- **Recipe caption tracking**
+- **Recipe details background color**
+- **Recipe details font color**
+- **Recipe details font face**
+- **Recipe details font hyperlink color**
+- **Recipe details font size**
+- **Recipe details line height**
+- **Recipe details tracking**
+- **Recipe header 2 font color**
+- **Recipe header 2 font face**
+- **Recipe header 2 font size**
+- **Recipe header 2 line height**
+- **Recipe header 2 tracking**
+- **Recipe header 3 font color**
+- **Recipe header 3 font face**
+- **Recipe header 3 font size**
+- **Recipe header 3 line height**
+- **Recipe header 3 tracking**
+- **Recipe header 4 font color**
+- **Recipe header 4 font face**
+- **Recipe header 4 font size**
+- **Recipe header 4 line height**
+- **Recipe header 4 tracking**
+- **Recipe title font color**
+- **Recipe title font face**
+- **Recipe title font size**
+- **Recipe title line height**
+- **Recipe title tracking**
+
 ### Advertisement
 
 - **Enable advertisements**
