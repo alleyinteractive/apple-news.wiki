@@ -214,6 +214,10 @@ Filters the HTML of a post before `the_content` filter is called, and before the
 
 Filters the cover caption.
 
+### [`apple_news_exporter_cover_url`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_exporter_cover_url)
+
+Filters the URL to the cover media of an article before it is sent to Apple News.
+
 ### [`apple_news_exporter_excerpt`](/alleyinteractive/apple-news/wiki/Filter:-apple_news_exporter_excerpt)
 
 Filters the excerpt of an article before it is sent to Apple News.
