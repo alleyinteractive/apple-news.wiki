@@ -38,4 +38,3 @@ Need help? Start here:
     1. [Filter Hooks](action-and-filter-hooks#filter-hooks)
 1. [Customizing JSON](customizing-json)
 1. [Contributing](contributing)
-1. [Changelog](changelog)
