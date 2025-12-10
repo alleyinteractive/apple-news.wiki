@@ -11,4 +11,3 @@
 * [Action & Filter Hooks](Action-and-Filter-Hooks)
 * [Customizing JSON](Customizing-JSON)
 * [Contributing](Contributing)
-* [Changelog](Changelog)
